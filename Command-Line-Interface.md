@@ -1,0 +1,44 @@
+# Common Commands:
+To clear your command line history: Command + K
+To get to a clear screen without losing command history: command+R
+List all the file details: ls -l
+Go to the home directory: ~
+Open a folder: open JavaScript
+Ctrl+R -> Allows to search for recently typed commands
+
+## ZSH supported Command:
+take test1 -> creates a folder and then cd to that newly created folder 
+
+## Install iTerm2:
+https://iterm2.com/downloads.html
+
+## Install ZSH:
+https://ohmyz.sh/
+ 
+## Setting up custom profile:
+iTerm2 -> Preferences -> Profiles -> Add new profile -> Set as default profile
+
+### Recommended Theme: https://github.com/wesbos/Cobalt2-iterm
+### Powerline Fonts: https://github.com/powerline/fonts
+### Recommended: Inconsolata
+
+## Jump around folders using z:
+https://github.com/rupa/z
+## Install ZSH:
+https://ohmyz.sh/
+
+## Install trash:
+npm install --global trash-cli
+
+## Setting up plugins:
+Open .zrch file
+nano ~/.zshrc  
+
+## Folder with ZSH Themes & Templates:
+open ~/.oh-my-zsh
+
+## A video series for web developers on learning a modern command line:
+https://commandlinepoweruser.com/
+
+
+
