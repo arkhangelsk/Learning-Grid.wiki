@@ -1,4 +1,4 @@
-# Common Commands:
+## Common Commands:
 To clear your command line history: Command + K
 To get to a clear screen without losing command history: command+R
 List all the file details: ls -l
