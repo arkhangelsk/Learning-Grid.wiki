@@ -31,9 +31,13 @@ nano ~/.zshrc
 
 ### Powerline Fonts: https://github.com/powerline/fonts
 ### Recommended: Inconsolata
+git clone https://github.com/powerline/fonts
+cd fonts
+./install.sh
 
 ## Jump around folders using z:
 https://github.com/rupa/z
+
 ## Install ZSH:
 https://ohmyz.sh/
 
