@@ -26,14 +26,17 @@ https://ohmyz.sh/
 iTerm2 -> Preferences -> Profiles -> Add new profile -> Set as default profile
 
 ### Recommended Theme: https://github.com/wesbos/Cobalt2-iterm
+Under the Colors tab import the cobalt2.itermcolors file via the Load Presets drop-down.
 Open up your ZSH preferences at ~/.zshrc and change the theme variable to ZSH_THEME=cobalt2
-nano ~/.zshrc  
+open file using: nano ~/.zshrc  
 
 ### Powerline Fonts: https://github.com/powerline/fonts
 ### Recommended: Inconsolata
 git clone https://github.com/powerline/fonts
 cd fonts
 ./install.sh
+
+Access the Preferences pane on the Profiles tab -> Under the Text tab change the font for each type (Regular and Non-ASCII) to 'Inconsolata for Powerline'. 
 
 ## Jump around folders using z:
 https://github.com/rupa/z
