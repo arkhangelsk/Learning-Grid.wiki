@@ -26,6 +26,8 @@ https://ohmyz.sh/
 iTerm2 -> Preferences -> Profiles -> Add new profile -> Set as default profile
 
 ### Recommended Theme: https://github.com/wesbos/Cobalt2-iterm
+Open up your ZSH preferences at ~/.zshrc and change the theme variable to ZSH_THEME=cobalt2
+
 ### Powerline Fonts: https://github.com/powerline/fonts
 ### Recommended: Inconsolata
 
