@@ -61,9 +61,25 @@ https://nodejs.org/en/docs/guides/timers-in-node/
 
 https://nodejs.org/api/cli.html
 
+**Examples:**
+
+> node -p "os.cpus().length"
+
+> $node -p "process.versions.v8"
+
+Check the full list of available options by using below command:
+
+> $node -h | less
+
 ## Process Object - Node built-in bridge to the O/S
 
 https://nodejs.org/api/process.html
+
+**Examples:**
+
+> $process.env.USER 
+
+Note: Process environment value can be passed through command line or by exporting as environment variable.
 
 ## Resources:
 
