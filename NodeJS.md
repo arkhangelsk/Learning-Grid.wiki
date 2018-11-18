@@ -26,7 +26,7 @@
 
 ## REPL:
 
-**Open NODE REPL:**
+**Open Node REPL:**
 
 > $node
 
