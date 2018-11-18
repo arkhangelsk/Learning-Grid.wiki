@@ -53,6 +53,18 @@ Start node in REPL mode and type below line of code in node interactive session.
 
 Ref: https://gist.github.com/samerbuna/8d9d36576df425181e70e50b3cb35f3a
 
+## Timer Commands:
+
+https://nodejs.org/en/docs/guides/timers-in-node/
+
+## Node CLI
+
+https://nodejs.org/api/cli.html
+
+## Process Object - Node built-in bridge to the O/S
+
+https://nodejs.org/api/process.html
+
 ## Resources:
 
 https://github.com/jscomplete/ngs
