@@ -1,6 +1,14 @@
 ## Check Node Installation & install Path:
 
-**Node/npm/npx version:**
+**Install Node:**
+
+$brew install node
+
+**Upgrade Node Version:**
+
+$brew upgrade node
+
+**Check Node/npm/npx version:**
 
 $node -v
 
@@ -8,7 +16,7 @@ $npm -v
 
 $npx -v
 
-**Node/npm/npx installation path:**
+**Check Node/npm/npx installation path:**
 
 $which node 
 
