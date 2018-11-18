@@ -1,22 +1,30 @@
 ## Check Node Installation & install Path:
 
 **Node/npm/npx version:**
-node -v
-npm -v
-npx -v
+
+$node -v
+
+$npm -v
+
+$npx -v
 
 **Node/npm/npx installation path:**
-which node 
-which npm
-which npx
+
+$which node 
+
+$which npm
+
+$which npx
 
 ## Check if your version of node supports modern JavaScript:
 Start node and type below line of code in node interactive session. If you get an error, means you need to upgrade your node version:
 
-**Modern JS Test**
+**Modern JS Test:**
+
 (async (a = 1, ...b) => ({ ...b, a, [a]: `${a}` }))()
 
-**New Promise APIs**
+**New Promise APIs:**
+
 util.promisify
 require('fs').promises
 
