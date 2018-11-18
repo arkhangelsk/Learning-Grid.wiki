@@ -38,3 +38,7 @@ require('fs').promises
 
 Ref: https://gist.github.com/samerbuna/8d9d36576df425181e70e50b3cb35f3a
 
+## Resources:
+
+https://github.com/jscomplete/ngs
+
