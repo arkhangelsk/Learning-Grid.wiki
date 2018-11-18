@@ -24,8 +24,18 @@
 
 > $which npx
 
+## REPL:
+
+**Open NODE REPL:**
+
+> $node
+
+## Open multi-line editor in REPL:
+
+> $. editor
+
 ## Check if your version of node supports modern JavaScript:
-Start node and type below line of code in node interactive session. If you get an error, means you need to upgrade your node version:
+Start node in REPL mode and type below line of code in node interactive session. If you get an error, means you need to upgrade your node version:
 
 **Modern JS Test:**
 
@@ -38,16 +48,6 @@ Start node and type below line of code in node interactive session. If you get a
 > require('fs').promises
 
 Ref: https://gist.github.com/samerbuna/8d9d36576df425181e70e50b3cb35f3a
-
-## REPL:
-
-**Open NODE REPL:**
-
-> $node
-
-## Open multi-line editor in REPL:
-
-> $. editor
 
 ## Resources:
 
