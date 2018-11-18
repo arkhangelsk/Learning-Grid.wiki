@@ -30,9 +30,13 @@
 
 > $node
 
-## Open multi-line editor in REPL:
+**Open multi-line editor in REPL:**
 
-> $. editor
+> $.editor
+
+**Check commands available in REPL:**
+
+> $.help
 
 ## Check if your version of node supports modern JavaScript:
 Start node in REPL mode and type below line of code in node interactive session. If you get an error, means you need to upgrade your node version:
