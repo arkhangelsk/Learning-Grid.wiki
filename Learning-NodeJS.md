@@ -1,4 +1,4 @@
-# Check Node Installation & install Path:
+## Check Node Installation & install Path:
 
 **Node/npm/npx version:**
 node -v
@@ -10,7 +10,7 @@ which node
 which npm
 which npx
 
-# Check if your version of node supports modern JavaScript:
+## Check if your version of node supports modern JavaScript:
 Start node and type below line of code in node interactive session. If you get an error, means you need to upgrade your node version:
 
 **Modern JS Test**
