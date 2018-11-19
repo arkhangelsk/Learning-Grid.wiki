@@ -35,6 +35,14 @@ https://medium.com/beginners-guide-to-mobile-web-development/why-package-json-np
 
 https://medium.com/coinmonks/everything-you-wanted-to-know-about-package-lock-json-b81911aa8ab8
 
+## Semantic Versioning (SemVer)
+
+Major.Minor.Patch (4.5.0)
+
+* Major: Breaking Changes
+* Minor: Backward Compatible
+* Patch: Bug Fixes 
+
 ## Common Issues:
 
 **Issue:**
