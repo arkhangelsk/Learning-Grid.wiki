@@ -14,9 +14,26 @@ This file:
 * Manages dependencies of your project
 * Contains scripts that help in generating builds, running tests and some other stuff
 
+Run the command **npm install** to install dependencies from an existing project using Package.JSON
+
+**Adding dependencies to Package.JSON**
+
+> npm install packagename --save //install as devDependency
+
+> npm install -D packagename //install as dependency
+
+> npm help install //to check help for npm install command
+
+## Package-lock.JSON
+
+* Automatically generated for any operations where npm modifies either the node_modules tree, or package.json.
+* As the package-lock specifies a version, location and integrity hash for every module and each of its dependencies, the install it creates will be the same, every single time. 
+
 **References:**
 
 https://medium.com/beginners-guide-to-mobile-web-development/why-package-json-npm-basics-cab3e8cd150
+
+https://medium.com/coinmonks/everything-you-wanted-to-know-about-package-lock-json-b81911aa8ab8
 
 ## Common Issues:
 
