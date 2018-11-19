@@ -1,4 +1,4 @@
-**CLI**
+**[CLI](https://github.com/arkhangelsk/STT-Notes/wiki/Command-Line-Interface)**
 
 **Node.js**
 
