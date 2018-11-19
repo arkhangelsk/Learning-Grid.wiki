@@ -2,6 +2,18 @@
 
 Run npm help to get a list of available commands.
 
+## Package.JSON
+
+Run the command **npm init** to create the file while answering some questions about your project.
+
+Run the command **npm init -y** to create the file with default values without a need to answer any question.
+
+This file:
+
+* Contains meta-data about your project
+* Manages dependencies of your project
+* Contains scripts that help in generating builds, running tests and some other stuff
+
 ## Common Issues:
 
 **Issue:**
@@ -18,7 +30,7 @@ If the above solution doesn't work, check out: https://gist.github.com/DanHerber
 
 OR run $brew uninstall --force node
 
-then visit https://nodejs.org/en/ and download the LTS version and install, the error will be gone.
+then visit https://nodejs.org/en/ and download the LTS version and install and the error will be gone.
 
 **Issue:**
 
