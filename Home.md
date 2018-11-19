@@ -5,3 +5,4 @@ Welcome to the STT-Notes wiki!
 3. Node.js
 * [Node.js Setup](https://github.com/arkhangelsk/STT-Notes/wiki/Node.js-Setup)
 * [Node Package Manager](https://github.com/arkhangelsk/STT-Notes/wiki/Node-Package-Manager)
+* [Node: Common Commands](https://github.com/arkhangelsk/STT-Notes/wiki/Node:-Common-Commands)
