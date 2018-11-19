@@ -1,5 +1,5 @@
-Node.js
+**Node.js**
 
-* [Node Setup](https://github.com/arkhangelsk/STT-Notes/wiki/NodeJS)
+* [Node.js Setup](https://github.com/arkhangelsk/STT-Notes/wiki/NodeJS)
 * [Node Package Manager](https://github.com/arkhangelsk/STT-Notes/wiki/Node-Package-Manager)
 
