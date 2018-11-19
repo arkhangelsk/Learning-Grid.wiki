@@ -1,5 +1,7 @@
 **[CLI](https://github.com/arkhangelsk/STT-Notes/wiki/Command-Line-Interface)**
 
+**[JavaScript](https://github.com/arkhangelsk/STT-Notes/wiki/JavaScript)**
+
 **Node.js**
 
 * [Node.js Setup](https://github.com/arkhangelsk/STT-Notes/wiki/Node.js-Setup)
