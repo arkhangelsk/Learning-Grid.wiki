@@ -20,9 +20,19 @@ Run the command **npm install** to install dependencies from an existing project
 
 > npm install packagename --save //install as devDependency
 
+Note: As of npm 5.0.0, installed modules are added as a dependency by default, so the --save option is no longer needed. 
+
 > npm install -D packagename //install as dependency
 
 > npm help install //to check help for npm install command
+
+**Installing npm packages locally or globally**
+
+$npm install packagename //installs locally. The command will be available to run from the folder where it is installed.
+
+$npm install -g packagename //installs globally.The command will be available to run from anywhere.
+
+npm packages can be installed locally or globally.
 
 ## Package-lock.JSON
 
@@ -42,6 +52,12 @@ Major.Minor.Patch (4.5.0)
 * Major: Breaking Changes
 * Minor: Backward Compatible
 * Patch: Bug Fixes 
+
+**Symbols used in SemVer:**
+
+~ means update can install the most recent patch version (e.g. ~4.5.0) - matches any 4.5.x version.
+
+^ means update can install most recent minor version (e.g. ^4.5.0) - matches any 4.x.y version.
 
 ## Common Issues:
 
