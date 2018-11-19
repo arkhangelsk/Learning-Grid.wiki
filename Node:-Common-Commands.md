@@ -14,9 +14,9 @@ https://nodejs.org/api/cli.html
 
 Check the full list of available options by using below command:
 
-$node -h | less
+> $node -h | less
 
-**Process Object - Node built-in bridge to the O/S**
+## Process Object - Node built-in bridge to the O/S
 
 https://nodejs.org/api/process.html
 
@@ -26,5 +26,6 @@ https://nodejs.org/api/process.html
 
 Note: Process environment value can be passed through the command line or by exporting as an environment variable.
 
-Resources:
+## Resources:
+
 https://github.com/jscomplete/ngs
