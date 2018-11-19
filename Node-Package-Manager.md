@@ -14,6 +14,10 @@ This file:
 * Manages dependencies of your project
 * Contains scripts that help in generating builds, running tests and some other stuff
 
+**References:**
+
+https://medium.com/beginners-guide-to-mobile-web-development/why-package-json-npm-basics-cab3e8cd150
+
 ## Common Issues:
 
 **Issue:**
