@@ -6,7 +6,7 @@ This command is to get a list of all available npm commands.
 
 > npm ls
 
-This command will print all the versions of installed packages and their dependencies in a tree-structure.
+This command will print all top-level installed packages and their dependencies in a tree structure.
 
 ## npm run scripts:
 
