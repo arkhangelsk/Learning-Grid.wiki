@@ -2,11 +2,11 @@
 
 > npm install package-name 
 
-This command will install the package & add to the package.json
+This command will install the package-name & add to the package.json
 
 > npm uninstall package-name
 
-This command will remove or uninstall the package from node_modules & package.json
+This command will remove or uninstall the package-name from node_modules & package.json
 
 > npm help
 
@@ -15,6 +15,22 @@ This command is to get a list of all available npm commands.
 > npm ls
 
 This command will print all top-level installed packages and their dependencies in a tree structure.
+
+> npm show package-name
+
+This command will show all the information about the given package-name 
+
+> npm outdated
+
+This command will show all outdated packages in the current folder.
+
+> npm update
+
+This command will update the outdated packages in current folder
+
+> npm install package-name@latest
+
+This command will install latest version of given package-name
 
 ## npm run scripts:
 
