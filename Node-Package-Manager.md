@@ -1,5 +1,13 @@
 ## npm Commands:
 
+> npm install package-name 
+
+This command will install the package & add to the package.json
+
+> npm uninstall package-name
+
+This command will remove or uninstall the package from node_modules & package.json.
+
 > npm help
 
 This command is to get a list of all available npm commands.
