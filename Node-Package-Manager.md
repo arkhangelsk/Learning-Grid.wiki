@@ -2,6 +2,8 @@
 
 Run npm help to get a list of available commands.
 
+Run npm help npm-scripts to get information about npm scripts
+
 ## Package.JSON
 
 Run the command **npm init** to create the file while answering some questions about your project.
