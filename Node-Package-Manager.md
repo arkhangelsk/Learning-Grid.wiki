@@ -1,10 +1,18 @@
-## npm Command:
+## npm Commands:
 
-Run npm help to get a list of available commands.
+> npm help
+
+This command is to get a list of all available npm commands.
+
+> npm ls
+
+This command will print all the versions of installed packages and their dependencies in a tree-structure.
 
 ## npm run scripts:
 
-Run npm help npm-scripts to know how npm handles the "scripts" field
+> npm help npm-scripts
+
+This command will provide information on how npm handles the "scripts" field
 
 ## Package.JSON
 
