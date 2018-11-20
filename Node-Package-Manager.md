@@ -2,7 +2,7 @@
 
 Run npm help to get a list of available commands.
 
-Run npm help npm-scripts to get information about npm scripts
+Run npm help npm-scripts to know how npm handles the "scripts" field
 
 ## Package.JSON
 
