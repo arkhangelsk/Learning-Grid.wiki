@@ -7,3 +7,4 @@
 * [Node.js Setup](https://github.com/arkhangelsk/STT-Notes/wiki/Node.js-Setup)
 * [Node Package Manager](https://github.com/arkhangelsk/STT-Notes/wiki/Node-Package-Manager)
 * [Node: Common Commands](https://github.com/arkhangelsk/STT-Notes/wiki/Node:-Common-Commands)
+* [Node Modules](https://github.com/arkhangelsk/STT-Notes/wiki/Node-Modules)
