@@ -50,9 +50,9 @@ Learn more: [https://yangsu.github.io/pull-request-tutorial/](https://yangsu.git
 
 ***
 
-## Writing & Formatting on Github
+## Creating Github Documentation
 
-[Writing Github documentation](https://help.github.com/categories/writing-on-github/) 
+[Writing & Formatting on Github](https://help.github.com/categories/writing-on-github/) 
 
 [Github Pages](https://pages.github.com/) - Creating websites for you & your projects directly from your github repository.
 
