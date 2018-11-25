@@ -10,4 +10,4 @@
 * [Node Modules](https://github.com/arkhangelsk/STT-Notes/wiki/Node-Modules)
 * [Debugging Node Applications](https://github.com/arkhangelsk/STT-Notes/wiki/Debugging-Node-Application)
 
-**[Git & Github](https://github.com/arkhangelsk/STT-Notes/wiki/Git-%26--Github/_edit)**
+**[Git & Github](https://github.com/arkhangelsk/STT-Notes/wiki/Git-%26--Github)**
