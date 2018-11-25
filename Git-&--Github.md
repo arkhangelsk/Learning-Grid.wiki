@@ -1,3 +1,5 @@
+## How to's:
+
 ### How to create a new branch?
 
 `git checkout -b feature_branch_name`
@@ -45,6 +47,14 @@ You can also do `git ls-remote [url]` if you don't want to clone the repo firs
 
 Learn more: [https://yangsu.github.io/pull-request-tutorial/](https://yangsu.github.io/pull-request-tutorial/)
 
+
+***
+
+## Writing & Formatting on Github
+
+[Writing Github documentation](https://help.github.com/categories/writing-on-github/) 
+
+[Github Pages](https://pages.github.com/) - Creating websites for you & your projects directly from your github repository.
 
 ***
 
