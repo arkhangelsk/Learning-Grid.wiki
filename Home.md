@@ -9,5 +9,5 @@ Welcome to the STT-Notes wiki!
 * [Node Modules](https://github.com/arkhangelsk/STT-Notes/wiki/Node-Modules)
 * [Debugging Node Applications](https://github.com/arkhangelsk/STT-Notes/wiki/Debugging-Node-Application)
 4. Git & Github
-* [Git How to's](https://github.com/arkhangelsk/STT-Notes/wiki/Git-%26--Github)
+* [Git How to's](https://github.com/arkhangelsk/STT-Notes/wiki/Git-How-to's)
 * [Git commonly used commands](https://github.com/arkhangelsk/STT-Notes/wiki/Git-Common-Commands)
