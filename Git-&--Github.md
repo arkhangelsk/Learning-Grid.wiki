@@ -43,5 +43,12 @@ You can also do `git ls-remote [url]` if you don't want to clone the repo firs
 4. In the base: dropdown, select master . 
 5. In the compare: dropdown, select the branch you recently pushed to the repository. 
 
-
 Learn more: [https://yangsu.github.io/pull-request-tutorial/](https://yangsu.github.io/pull-request-tutorial/)
+
+
+***
+
+## Resources: 
+[Git Tutorial](http://try.github.io/) 
+
+[Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet/)
