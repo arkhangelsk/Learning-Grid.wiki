@@ -2,6 +2,12 @@
 
 `git checkout -b feature_branch_name`
 
+Note: First make sure your repository is up to date with the latest commit on master using `git pull origin master`. git pull does a git fetch followed by a git merge to update the local repo with the remote repo.
+
+### How to create a new brach from an existing branch?
+
+`git checkout -b feature_branch_name base-branch-name`
+
 ### How to commit changes?
 After editing the files, add and commit your changes:
 
@@ -10,6 +16,8 @@ After editing the files, add and commit your changes:
 `git commit -m "Comment text"`
 
 Or `git add <file>` to add only a particular file.
+
+or `git commit -am "Your message"` to add and comment as single action.
 
 ### How to push code to repo?
 
