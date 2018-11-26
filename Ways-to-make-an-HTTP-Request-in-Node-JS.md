@@ -1,7 +1,7 @@
 There are many ways available to send requests to the REST API during acceptance testing:
 
 1. HTTP - The standard library
-* default HTTP module in the standard library.
+* default HTTP module in the standard Node.js library.
 * No need to install any external dependency.
 * It is NOT very user-friendly compared to other solutions.
 * It does not parse the response data manually.
