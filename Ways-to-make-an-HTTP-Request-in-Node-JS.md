@@ -55,6 +55,8 @@ There are many ways available to send requests to the REST API during acceptance
 
 https://www.twilio.com/blog/2017/08/http-requests-in-node-js.html
 
+https://codeburst.io/how-to-make-an-http-request-in-nodejs-http-mechanism-libraries-f25ec990d307
+
 [Why use Promise Libraries while Node.js has added native support for promises?](https://stackoverflow.com/questions/34960886/are-there-still-reasons-to-use-promise-libraries-like-q-or-bluebird-now-that-we)
 
 Learning Promises:
