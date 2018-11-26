@@ -9,7 +9,7 @@
 * [Node: Common Commands](https://github.com/arkhangelsk/STT-Notes/wiki/Node:-Common-Commands)
 * [Node Modules](https://github.com/arkhangelsk/STT-Notes/wiki/Node-Modules)
 * [Debugging Node Applications](https://github.com/arkhangelsk/STT-Notes/wiki/Debugging-Node-Application)
-* [Ways to make an HTTP Request in NodeJS](https://github.com/arkhangelsk/STT-Notes/wiki/Ways-to-make-an-HTTP-Request-in-Node-JS)
+* [Making an HTTP Request in NodeJS](https://github.com/arkhangelsk/STT-Notes/wiki/Making-an-HTTP-Request-or-REST-API-call-in-Node-JS)
 
 **Git & Github**
 
