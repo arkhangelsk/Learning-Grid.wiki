@@ -12,3 +12,8 @@ Welcome to the STT-Notes wiki!
 4. Git & Github
 * [Git How to's](https://github.com/arkhangelsk/STT-Notes/wiki/Git-How-to's)
 * [Git commonly used commands](https://github.com/arkhangelsk/STT-Notes/wiki/Git-Common-Commands)
+
+
+***
+## Resources:
+[Free Public RESTful JSON APIs](https://github.com/arkhangelsk/STT-Notes/wiki/Free-Public-RESTful-JSON-APIs)
