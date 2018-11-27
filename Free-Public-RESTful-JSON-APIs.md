@@ -1,4 +1,4 @@
-**Reqres: **https://reqres.in/
+**Reqres:** https://reqres.in/
 
 **Toddmotto public APIs:** 
 https://github.com/toddmotto/public-apis/blob/master/README.md
