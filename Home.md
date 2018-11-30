@@ -26,5 +26,5 @@ Welcome to the STT-Notes wiki!
 * [Git commonly used commands](https://github.com/arkhangelsk/STT-Notes/wiki/Git-Common-Commands)
 
 ***
-## Resources:
+## REST API:
 [Free Public RESTful JSON APIs](https://github.com/arkhangelsk/STT-Notes/wiki/Free-Public-RESTful-JSON-APIs)
