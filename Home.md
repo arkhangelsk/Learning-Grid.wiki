@@ -1,13 +1,5 @@
 Welcome to the STT-Notes wiki!
 
-## Automation
-**Tools**
-* Codecept
-[Codecept Quick Start](https://codecept.io/quickstart/)
-[Introduction to CodeceptJS - free webinar from founders](https://www.youtube.com/watch?v=LjqMBYLiyC4&t=74s)
-
-***
-
 **CLI**
 * [Common CLI commands](https://github.com/arkhangelsk/STT-Notes/wiki/Common-CLI-Commands)
 * [Working with Z Shell (zsh)](https://github.com/arkhangelsk/STT-Notes/wiki/Working-with-Z-Shell-(zsh))
@@ -38,3 +30,8 @@ Welcome to the STT-Notes wiki!
 **REST API**
 * [Free Public RESTful JSON APIs](https://github.com/arkhangelsk/STT-Notes/wiki/Free-Public-RESTful-JSON-APIs)
 * [Making-an-HTTP-Request-or-REST-API-call-in-Node-JS](https://github.com/arkhangelsk/Learning-Grid/wiki/Making-an-HTTP-Request-or-REST-API-call-in-Node-JS)
+
+**Automation**
+https://github.com/arkhangelsk/Learning-Grid/wiki/Tools-&-Frameworks
+
+
