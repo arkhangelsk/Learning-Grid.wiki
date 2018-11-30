@@ -1,4 +1,7 @@
-**[CLI](https://github.com/arkhangelsk/STT-Notes/wiki/Command-Line-Interface)**
+**CLI**
+
+* [Common CLI commands](https://github.com/arkhangelsk/STT-Notes/wiki/Common-CLI-Commands)
+* [Working with Z Shell (zsh)](https://github.com/arkhangelsk/STT-Notes/wiki/Working-with-Z-Shell-(zsh))
 
 **[JavaScript](https://github.com/arkhangelsk/STT-Notes/wiki/JavaScript)**
 
