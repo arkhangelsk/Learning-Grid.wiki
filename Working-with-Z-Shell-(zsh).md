@@ -36,7 +36,7 @@ nano ~/.zshrc
 ## Folder with ZSH Themes & Templates:
 open ~/.oh-my-zsh
 
-## A video series for web developers on learning a modern command line:
+## A video series on learning modern command line:
 https://commandlinepoweruser.com/
 
 ## ZSH supported Command:
