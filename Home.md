@@ -1,5 +1,3 @@
-Welcome to the STT-Notes wiki!
-
 **CLI**
 * [Common CLI commands](https://github.com/arkhangelsk/STT-Notes/wiki/Common-CLI-Commands)
 * [Working with Z Shell (zsh)](https://github.com/arkhangelsk/STT-Notes/wiki/Working-with-Z-Shell-(zsh))
