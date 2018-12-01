@@ -12,3 +12,4 @@ https://github.com/dreamfactorysoftware/dreamfactory
 
 **Weather API:** https://openweathermap.org/api
 
+**datamuse:** https://www.datamuse.com/api/
