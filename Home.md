@@ -10,8 +10,8 @@
 
 ***
 
-**JavaScript**
-* [JavaScript](https://github.com/arkhangelsk/STT-Notes/wiki/JavaScript)
+**JavaScript Quick Reference**
+* [JavaScript](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript-Quick-Reference)
 
 ***
 
