@@ -10,8 +10,8 @@
 
 ***
 
-**JavaScript Quick Reference**
-* [JavaScript](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript-Quick-Reference)
+**JavaScript**
+* [JavaScript Quick Reference](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript-Quick-Reference)
 
 ***
 
