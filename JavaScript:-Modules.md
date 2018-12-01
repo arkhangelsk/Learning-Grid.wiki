@@ -8,7 +8,7 @@ book.js
 
 `let Book = {};`
 
-`Book.JavaScript = "You Don't knw JS";`
+`Book.JavaScript = "You Don't know JS";`
 
 `module.exports = Book;`
 
