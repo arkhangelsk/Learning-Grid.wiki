@@ -13,3 +13,5 @@ https://github.com/dreamfactorysoftware/dreamfactory
 **Weather API:** https://openweathermap.org/api
 
 **Datamuse:** https://www.datamuse.com/api/
+
+**Random User Generator:** https://randomuser.me/
