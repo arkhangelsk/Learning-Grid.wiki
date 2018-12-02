@@ -1,4 +1,4 @@
-JavaScript Fetch API provides a way to make requests or API calls.
+## Using JavaScript fetch() to make GET and POST requests:
 
 **Get Request:**
 
@@ -13,4 +13,63 @@ fetch('https://api-url-goes-here.com/endpoint').then(response => {
 }).then(jsonResponse => {
   return jsonResponse;
 });
+```
+
+**Post Request:**
+
+Fetch POST call takes two arguments
+1. An endpoint of the API
+2. An object that contains information needed for the POST request
+
+```javascript
+fetch('https://api-url-goes-here.com/endpoint', {
+  method: 'POST',
+  body: JSON.stringify({id: '200'})
+}).then(response => {
+  if(response.ok){
+    return response.json();
+  }
+  throw new Error('Request failed!');
+}, networkError => {
+  console.log(networkError.message);
+}).then(jsonResponse => {
+  return jsonResponse;
+});
+```
+
+**async/await Get Request:**
+
+```javascript
+const getData = async () => {
+   try {
+     const response = await fetch('https://api-url-goes-here.com/endpoint');
+     if(response.ok){
+     const jsonResponse = await response.json();
+       return jsonResponse;
+    }
+     throw new Error('Request failed!');
+  } catch (error){
+    console.log(error);
+  }
+}
+```
+
+**async/await Post Request:**
+
+```javascript
+const getData = async () => {
+  try{
+    const response = await fetch('https://api-url-goes-here.com/endpoint', {
+      method: 'POST',
+      body: JSON.stringify({id: 200}) 
+    });
+    if (response.ok){
+      const jsonResponse = await response.json();
+      return jsonResponse;
+    }
+    throw new Error('Request failed!');
+  } catch (error){
+    console.log(error);
+  }
+}
 ```
