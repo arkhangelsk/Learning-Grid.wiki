@@ -10,7 +10,7 @@ module.exports = Book;
 ```
 
 
-* module.exports can expose the current module as an object
+* module.exports can expose the current module as an object. You can do this by wrapping any collection of data and functions in an object, and exporting the object using module.exports
 
 
 ```javascript
