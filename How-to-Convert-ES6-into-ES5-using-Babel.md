@@ -16,7 +16,11 @@ Use babel npm package to transpile your ES6 to ES5
 
 4. Create a npm build script using the babel command in package.json
 
-` "build": "babel src -d build"` 
+
+```
+"scripts": {
+     "build": "babel src -d build"
+``` 
 
 The babel command takes two arguments: the path to your ES6 code and a path where you want your ES5 code to be placed.
 
