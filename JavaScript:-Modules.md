@@ -22,5 +22,22 @@ module.exports = {
 };
 ```
 
+## export default
+
+When using ES6 syntax, use export default in place of module.exports statement to export JavaScript objects, functions, and primitive data types.
 
 
+```javascript
+let Car = {};
+
+export default Car;
+```
+
+## import
+
+In ES6 syntax, module introduces the import keyword for importing objects.
+
+
+```javascript
+import Car from './car';
+```
