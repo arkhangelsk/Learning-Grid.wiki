@@ -12,6 +12,8 @@
 
 **JavaScript**
 * [JavaScript Quick Reference](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript-Quick-Reference)
+* [How to Convert ES6 into ES5 using Babel](https://github.com/arkhangelsk/Learning-Grid/wiki/How-to-Convert-ES6-into-ES5-using-Babel)
+* [JavaScript: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Learning-Resources)
 
 ***
 
