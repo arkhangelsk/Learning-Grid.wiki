@@ -41,3 +41,5 @@ In ES6 syntax, module introduces the import keyword for importing objects.
 ```javascript
 import Car from './car';
 ```
+
+In the above example Car specifies the name of the variable to store the default export in. If you are working with local files, no extension is required with the name of the file.
