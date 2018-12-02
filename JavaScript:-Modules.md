@@ -59,3 +59,24 @@ function isBlack() {
 
 export { colors, isWhite, isBlack};
 ```
+
+Named exports can also be exported by placing the keyword export in the beginning of the variable declaration statement.
+
+
+```javascript
+export let colors = '';
+
+export function isWhite() {
+}; 
+function isBlack() {
+}; 
+```
+
+## Named Imports
+
+
+```
+import { isWhite, isBlack } from './colors';
+
+console.log(isWhite);
+```
