@@ -1,0 +1,1 @@
+JavaScript has its own built-in way to make requests or call API's. 
