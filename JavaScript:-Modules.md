@@ -75,7 +75,7 @@ function isBlack() {
 ## Named Imports
 
 
-```
+```javascript
 import { isWhite, isBlack } from './colors';
 
 console.log(isWhite);
