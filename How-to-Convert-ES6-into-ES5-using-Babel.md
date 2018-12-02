@@ -3,7 +3,9 @@ Use babel npm package to transpile your ES6 to ES5
 1. Prerequisite: package.json
 2. install babel required packages
 
-`npm install --save-dev @babel/core @babel/cli @babel/preset-env @babel/node`
+```
+npm install --save-dev @babel/core @babel/cli @babel/preset-env @babel/node
+```
 
 3. Create .babelrc file and copy below code into the file:
 
@@ -28,7 +30,11 @@ Add the -d flag to the command to tell Babel to look for directories instead of 
 
 5. Run the npm command
 
-`npm run build` Now you'll see your converted JavaScript files in the build directory. 
+```
+npm run build
+``` 
+
+Now you'll see your converted JavaScript files in the build directory. 
 
 Reference: 
 
