@@ -22,6 +22,14 @@ module.exports = {
 };
 ```
 
+## require
+
+require method imports the module for use in the current program.
+
+```javascript
+const book1 = require('./book1'); 
+const book2 = require('./book2'); 
+```
 ## export default
 
 When using ES6 syntax, use export default in place of module.exports statement to export JavaScript objects, functions, and primitive data types.
