@@ -80,3 +80,67 @@ import { isWhite, isBlack } from './colors';
 
 console.log(isWhite);
 ```
+
+## Export as 
+
+You can also change the name of variables when you export or import them.
+
+
+```javascript
+let colors = '';
+
+function isWhite() {
+}; 
+function isBlack() {
+}; 
+
+export { colors as colorChoices, isWhite, isBlack};
+```
+
+## Import as 
+
+
+```javascript
+import {isWhite as White} from './color';
+```
+
+You can also import the entire module as an alias using 'as':
+
+
+```javascript
+import * as Colors from './color';
+
+Colors.colors;
+Colors.isWhite();
+Colors.isBlack();
+```
+
+## Combining named exports and default export
+
+
+```javascript
+let colors = '';
+
+function isWhite() {
+}; 
+function isBlack() {
+}; 
+
+export {isWhite as White, isBlack as Black};
+export default colors;
+```
+
+Similarly We can also exported some of the variables at declaration time and export others with the export default syntax.
+
+
+```javascript
+let colors = '';
+
+export function isWhite() {
+}; 
+export function isBlack() {
+}; 
+
+export default colors;
+
+```
