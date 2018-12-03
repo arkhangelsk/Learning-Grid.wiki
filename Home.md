@@ -40,6 +40,10 @@
 **Test Automation**
 * [Tools & Frameworks](https://github.com/arkhangelsk/Learning-Grid/wiki/Tools-&-Frameworks)
 
+***
+
+**JavaScript Testing**
+* [An overview of javascript testing](https://medium.com/welldone-software/an-overview-of-javascript-testing-in-2018-f68950900bc3)
 
 ***
 
