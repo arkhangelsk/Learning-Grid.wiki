@@ -1,14 +1,16 @@
 Use babel npm package to transpile your ES6 to ES5
 
-1. Prerequisite: package.json
+1. Setup your project to use npm by running `npm init` command. This will create a package.json file in the root directory
 2. install babel required packages
 
 ```
 npm install --save-dev @babel/core @babel/cli @babel/preset-env @babel/node
 ```
 
-3. Create .babelrc file and copy below code into the file:
+* babel-cli package includes command line Babel tools
+* babel-preset-env package has the code that maps ES6 and above (ES6+), to ES5
 
+3. Create .babelrc file. Inside .babelrc you need to define the preset for your source JavaScript file. To specify that you are transpiling code from an ES6+ source, add the following code into .babelrc:
 
 ```
 {
@@ -26,7 +28,7 @@ npm install --save-dev @babel/core @babel/cli @babel/preset-env @babel/node
 
 The babel command takes two arguments: the path to your ES6 code and a path where you want your ES5 code to be placed.
 
-Add the -d flag to the command to tell Babel to look for directories instead of files. In above example, ES6 code is in src directory and 'build' directory is to put ES5 code.
+Adding the -d flag to the command instructs Babel to write the transpiled code to a directory. In above example, ES6 code is in src directory and babel writes the transpiled code into 'build' directory.
 
 5. Run the npm command
 
