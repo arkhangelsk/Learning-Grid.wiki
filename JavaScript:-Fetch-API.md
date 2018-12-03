@@ -2,7 +2,8 @@
 
 **Get Request:**
 
-* fetch() is a web API that can be used to create requests.
+* Fetch API is a replacement for XMLHttpRequest
+* It is a web API that can be used to create requests.
 * Once fetch is called, it will return promises.
 * To handle promises returned by fetch(), we chain .then() methods
 * The .json() method converts a returned promise to a JSON object.
