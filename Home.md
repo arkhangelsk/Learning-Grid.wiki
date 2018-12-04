@@ -39,6 +39,7 @@
 
 **Test Automation**
 * [Tools & Frameworks](https://github.com/arkhangelsk/Learning-Grid/wiki/Tools-&-Frameworks)
+* [Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
 
 ***
 
