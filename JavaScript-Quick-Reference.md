@@ -62,6 +62,21 @@ console.log(getDate());
 * **Truthy:** Any value that is non-falsy is a truthy value
 * **Falsy:** Falsy values includes: 0, Empty strings like " " or ' ', null (means there is no value at all), undefined (means no value assigned to a declared variable), NaN (Not a Number)
 
+## Short-circuit evaluation
+
+```javascript
+let signInName = username || 'Guest';
+```
+In above example || statements check the left-hand condition first, so the variable signInName will be assigned the value of username if is truthy (or available), and it will be assigned the value of 'Guest' if the username is falsy. This concept is known as short-circuit evaluation.
+
+## Ternary Operator:
+
+```javascript
+let isPass = true;
+
+isPass? console.log('You Passed the exam!') : console.log('oh, you failed. Try Again!');
+```
+
 ## Additional Notes: 
 
 https://softwaretestingtrends.com/es6-quick-reference/
