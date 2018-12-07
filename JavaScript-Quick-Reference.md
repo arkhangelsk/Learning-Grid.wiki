@@ -77,7 +77,7 @@ let isPass = true;
 isPass? console.log('You Passed the exam!') : console.log('oh, you failed. Try Again!');
 ```
 
-## Functions:
+## Function Declarations:
 
 ```javascript
 function getStatus(){
@@ -93,6 +93,64 @@ function getStatus(name){
 }
 
 getStatus('Ambreen');  //output: Ambreen, You have Passed!
+```
+
+## Default Parameters in ES6:
+
+```javascript
+function greeting (name = 'Guest') {
+  console.log(`Hi ${name}!, Welcome to Software Testing Trends.`)
+}
+
+greeting('Ambreen') // Output: Hi Ambreen!, Welcome to Software Testing Trends.!
+greeting() // Output: Hi Guest!, Welcome to Software Testing Trends.
+``` 
+
+NOTE: 
+* When a value of undefined is passed as the value, it is considered invalid and the default value is assigned to the parameter. 
+* If null is passed as the value, it is considered valid and null is assigned to the parameter.
+
+## Function Expressions:
+
+```javascript
+const exerciseDay = function(day){
+  if (day === 'Wednesday'){
+    return 'Get Ready for exercise class...';
+  } else {
+    return 'Enjoy, just relax...';
+  }
+}
+
+console.log(exerciseDay('Tuesday'));
+```
+
+## Arrow Functions:
+* Arrow functions provide a concise syntax for writing function expressions.
+* They utilize a new token, =>, that looks like a fat arrow.
+* Arrow functions are anonymous and simplify function scoping
+* Arrow functions change the way this binds in functions
+* The parenthesis for an argument can be removed if there is a single argument. Curly brackets aren’t required * * if there is only one expression present in the function body.
+* If there is no argument, still we need to have empty parenthesis.
+
+```javascript
+//ES5 Function Syntax
+const sum1 = function(a, b){
+    return a + b;
+}
+
+//ES6 Arrow Function Syntax
+const sum2 = (a, b) => a + b;    //Implicit Return
+
+console.log((sum1(2,5)));
+console.log((sum2(3,6)));
+```
+
+```javascript
+//An arrow function with single argument and single exression in function body 
+const num1 = number => number * 2; 
+
+//If there is no argument, still we need to have empty parenthesis
+const num2 = () => 2+2;
 ```
 
 ## Additional Notes: 
