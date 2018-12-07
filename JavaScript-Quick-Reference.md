@@ -38,6 +38,7 @@ const color = 'Blue';
 
 * Constant variables must be assigned a value at the time of declaration. If we declare a const variable without a value, it will result in SyntaxError.
 * A const variable cannot be reassigned as it is constant. If we try to reassign a const variable, it will result in a TypeError.
+* Elements in an array declared with const remain mutable (i.e. the contents of a const array can be changed, but we cannot reassign a new array or a different value to a const array.)
 
 ## Template Strings/Template Literals:
 
