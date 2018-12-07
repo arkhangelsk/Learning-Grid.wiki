@@ -86,6 +86,15 @@ function getStatus(){
 
 getStatus();  //output: Passed!
 ```
+
+```javascript
+function getStatus(name){
+  console.log(name + ', You have Passed!');
+}
+
+getStatus('Ambreen');  //output: Passed!
+```
+
 ## Additional Notes: 
 
 https://softwaretestingtrends.com/es6-quick-reference/
