@@ -83,6 +83,8 @@ isPass? console.log('You Passed the exam!') : console.log('oh, you failed. Try A
 function getStatus(){
   console.log('Passed!');
 }
+
+getStatus();  //output: Passed!
 ```
 ## Additional Notes: 
 
