@@ -185,9 +185,11 @@ const first = tasks.shift();
 
 * Use unshift() method to add one or more elements to the beginning of an array. This method returns the new length of the array.
 
+```javascript
 const tasks = ['Task 1', 'Task 2', 'Task 3'];
 const total = tasks.unshift('Task 0');
 console.log(total);  //output: 4
+```
 
 ## Additional Notes: 
 
