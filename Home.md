@@ -18,6 +18,7 @@
 * [Browser Compatibility Issues from new ES6 Syntax](https://github.com/arkhangelsk/Learning-Grid/wiki/Browser-Compatibility-Issues-from-new-ES6-Syntax)
 * [How to Convert ES6 into ES5 using Babel](https://github.com/arkhangelsk/Learning-Grid/wiki/How-to-Convert-ES6-into-ES5-using-Babel)
 * [JavaScript: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Learning-Resources)
+* [JavaScript: Tools](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Tools)
 
 ***
 
