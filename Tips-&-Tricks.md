@@ -1,4 +1,4 @@
-* See folder structure as tree on your mac
+## See folder structure as tree on your mac:
 
 Install tree app using Homebrew:
 ```
@@ -13,3 +13,16 @@ tree
 tree -L 2
 ```
 
+## Use ack to search your code
+
+Install ack app using Homebrew:
+```
+brew install ack
+```
+
+**How to use:**
+```
+ack [OPTION]... PATTERN [FILES OR DIRECTORIES]
+
+ack --js sauce
+```
