@@ -56,6 +56,8 @@ Learn more: [https://yangsu.github.io/pull-request-tutorial/](https://yangsu.git
 
 [Github Pages](https://pages.github.com/) - Creating websites for you & your projects directly from your github repository.
 
+[GitBook](https://www.gitbook.com/?t=1) - Creating documentation in book format
+
 ***
 
 ## Resources: 
