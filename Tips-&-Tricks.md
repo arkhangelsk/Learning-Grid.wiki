@@ -8,6 +8,8 @@ brew install tree
 run `tree` on the terminal to see the complete folder structure. You can limit the recursion by passing a -L flag and specifying the maximum depth.
 
 ```
+tree
+
 tree -L 2
 ```
 
