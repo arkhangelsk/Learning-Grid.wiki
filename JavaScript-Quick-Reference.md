@@ -157,19 +157,19 @@ const num2 = () => 2+2;
 ## Working with Arrays:
 
 * Elements in an array declared with const remain mutable (i.e. the contents of a const array can be changed, but we cannot reassign a new array or a different value to a const array.)
-* Use array .length property to determine the number of elements in an array.
+* Use array **.length** property to determine the number of elements in an array.
 ```javascript
 const tasks = ['Task 1', 'Task 2', 'Task 3'];
 tasks.length  //output: 3
 ```
-* Use .push() method to add items to the end of an array. It can take a single argument or multiple arguments that are separated by commas.
+* Use **.push()** method to add items to the end of an array. It can take a single argument or multiple arguments that are separated by commas.
 * .push() is also referred to as a destructive array method since it mutates(changes) the initial array.
 
 ```javascript
 const tasks = ['Task 1', 'Task 2', 'Task 3'];
 tasks.push('Task 4', 'Task 5');
 ```
-* Use .pop() method to remove the last item of an array. This method returns the value of the last element.
+* Use **.pop()** method to remove the last item of an array. This method returns the value of the last element.
 * This method also mutates the original array.
 
 ```javascript
@@ -177,18 +177,36 @@ const tasks = ['Task 1', 'Task 2', 'Task 3'];
 const last = tasks.pop();
 ```
 
-* Use shift() method to remove the first element from an array. This method returns the removed element.
+* Use **shift()** method to remove the first element from an array. This method returns the removed element.
 
 ```javascript
 const tasks = ['Task 1', 'Task 2', 'Task 3'];
 const first = tasks.shift();
+```
 
-* Use unshift() method to add one or more elements to the beginning of an array. This method returns the new length of the array.
+* Use **unshift()** method to add one or more elements to the beginning of an array. This method returns the new length of the array.
 
 ```javascript
 const tasks = ['Task 1', 'Task 2', 'Task 3'];
 const total = tasks.unshift('Task 0');
 console.log(total);  //output: 4
+```
+
+* Use **slice()** method to get a portion of an array into a new array object selected from beginning to end (end not included).
+* Note that .slice() is non-mutating. It does not change elements from the original array.
+
+```javascript
+const tasks = ['Task 1', 'Task 2', 'Task 3', 'Task 4'];
+const total = tasks.slice(1,3);
+console.log(total);  //output: ["Task 2", "Task 3"]
+```
+
+* Use **indexOf()** method to get the first index at which a given element can be found in the array. It will return -1 if the element is not present.
+
+```javascript
+const tasks = ['Task 1', 'Task 2', 'Task 3', 'Task 4'];
+const index = tasks.indexOf('Task 3');
+console.log(index);  //output: 2
 ```
 
 ## Additional Notes: 
