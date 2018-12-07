@@ -169,6 +169,25 @@ tasks.length  //output: 3
 const tasks = ['Task 1', 'Task 2', 'Task 3'];
 tasks.push('Task 4', 'Task 5');
 ```
+* Use .pop() method to remove the last item of an array. This method returns the value of the last element.
+* This method also mutates the original array.
+
+```javascript
+const tasks = ['Task 1', 'Task 2', 'Task 3'];
+const last = tasks.pop();
+```
+
+* Use shift() method to remove the first element from an array. This method returns the removed element.
+
+```javascript
+const tasks = ['Task 1', 'Task 2', 'Task 3'];
+const first = tasks.shift();
+
+* Use unshift() method to add one or more elements to the beginning of an array. This method returns the new length of the array.
+
+const tasks = ['Task 1', 'Task 2', 'Task 3'];
+const total = tasks.unshift('Task 0');
+console.log(total);  //output: 4
 
 ## Additional Notes: 
 
