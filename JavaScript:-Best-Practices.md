@@ -1,0 +1,1 @@
+* Avoid defining variables in the global scope.
