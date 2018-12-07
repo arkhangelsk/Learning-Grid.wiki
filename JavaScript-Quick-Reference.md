@@ -77,6 +77,13 @@ let isPass = true;
 isPass? console.log('You Passed the exam!') : console.log('oh, you failed. Try Again!');
 ```
 
+## Functions:
+
+```javascript
+function getStatus(){
+  console.log('Passed!');
+}
+```
 ## Additional Notes: 
 
 https://softwaretestingtrends.com/es6-quick-reference/
