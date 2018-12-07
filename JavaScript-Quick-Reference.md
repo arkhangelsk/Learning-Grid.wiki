@@ -92,7 +92,7 @@ function getStatus(name){
   console.log(name + ', You have Passed!');
 }
 
-getStatus('Ambreen');  //output: Passed!
+getStatus('Ambreen');  //output: Ambreen, You have Passed!
 ```
 
 ## Additional Notes: 
