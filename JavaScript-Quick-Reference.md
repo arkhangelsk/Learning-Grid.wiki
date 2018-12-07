@@ -129,7 +129,8 @@ console.log(exerciseDay('Tuesday'));
 * They utilize a new token, =>, that looks like a fat arrow.
 * Arrow functions are anonymous and simplify function scoping
 * Arrow functions change the way this binds in functions
-* The parenthesis for an argument can be removed if there is a single argument. Curly brackets aren’t required * * if there is only one expression present in the function body.
+* The parenthesis for an argument can be removed if there is a single argument. 
+* Curly brackets aren’t required if there is only one expression present in the function body.
 * If there is no argument, still we need to have empty parenthesis.
 
 ```javascript
