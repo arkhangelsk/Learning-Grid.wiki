@@ -38,7 +38,6 @@ const color = 'Blue';
 
 * Constant variables must be assigned a value at the time of declaration. If we declare a const variable without a value, it will result in SyntaxError.
 * A const variable cannot be reassigned as it is constant. If we try to reassign a const variable, it will result in a TypeError.
-* Elements in an array declared with const remain mutable (i.e. the contents of a const array can be changed, but we cannot reassign a new array or a different value to a const array.)
 
 ## Template Strings/Template Literals:
 
@@ -153,6 +152,22 @@ const num1 = number => number * 2;
 
 //If there is no argument, still we need to have empty parenthesis
 const num2 = () => 2+2;
+```
+
+## Working with Arrays:
+
+* Elements in an array declared with const remain mutable (i.e. the contents of a const array can be changed, but we cannot reassign a new array or a different value to a const array.)
+* Use array .length property to determine the number of elements in an array.
+```javascript
+const tasks = ['Task 1', 'Task 2', 'Task 3'];
+tasks.length  //output: 3
+```
+* Use .push() method to add items to the end of an array. It can take a single argument or multiple arguments that are separated by commas.
+* .push() is also referred to as a destructive array method since it mutates(changes) the initial array.
+
+```javascript
+const tasks = ['Task 1', 'Task 2', 'Task 3'];
+tasks.push('Task 4', 'Task 5');
 ```
 
 ## Additional Notes: 
