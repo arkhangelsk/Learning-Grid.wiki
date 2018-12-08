@@ -154,6 +154,40 @@ const num1 = number => number * 2;
 const num2 = () => 2+2;
 ```
 
+## Functions are first-class objects
+
+* Functions can be assigned to variables and then reassigned to new variables.
+* JavaScript functions can have properties such as .length and .name and methods like .toString()
+* Functions can be passed as parameters.
+
+```javascript
+const determineGeoLocationOfTheStore = () => {
+  console.log('Inside Geolocation Method...')
+}
+
+// Write your code below
+const geoLoc = determineGeoLocationOfTheStore;
+
+geoLoc();
+
+console.log(geoLoc.name); 
+
+//output:
+
+//"Inside Geolocation Method..."
+//"determineGeoLocationOfTheStore"
+```
+
+## High-order Function:
+
+* A function that either accepts functions as parameters, returns a function, or can do both are called high-order functions.
+* When a function is passed as an argument to another function, then function name is mentioned without the parentheses. (as we dont want to call the function at this stage)
+* Function parameters can also be anonymous functions.
+
+## Call-back Functions:
+
+* Functions that are passed in as parameters and then invoked are called callback functions as they get called during the execution of the higher-order function.
+
 ## Working with Arrays:
 
 * Elements in an array declared with const remain mutable (i.e. the contents of a const array can be changed, but we cannot reassign a new array or a different value to a const array.)
