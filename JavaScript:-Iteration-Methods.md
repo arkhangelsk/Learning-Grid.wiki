@@ -8,11 +8,12 @@ Built-in JavaScript methods that help to iterate through an array are called ite
 6. some
 7. reduce
 
-## 1. forEach
+## 1. The .forEach() method:
 * .forEach() takes an argument of callback function.
 * .forEach() will loop through the array and execute the callback function for each element of the array. 
 * During each iteration, the current element will be passed as an argument to the callback function.
 * The callback function can be in function declaration format, function expression or an arrow function.
+* The return value for .forEach() will be undefined.
 
 ```javascript
 const boxes = [
@@ -33,7 +34,8 @@ console.log(areas);
 [ 300, 1000, 1800 ]
 ```
 
-## 2. map
+## 2. The .map() method:
+* when we call .map() on an array, it takes an argument of a callback function and returns a new array.
 
 ```javascript
 let students = [{id: 1, name: 'Tim', course: 'Java'}, 
@@ -66,4 +68,27 @@ console.log(pluck(students, 'course'));
 [ 1, 2, 3 ]
 [ 'Tim', 'James', 'David' ]
 [ 'Java', 'JavaScript', 'Python' ]
+```
+
+## The .filter() method:
+* The .filter() method returns a new array after filtering out certain elements from the original array.
+* The callback function for the .filter() method returns either true or false depending on the element that is passed to it. 
+* The elements for which the callback function returns true as value is added to the new array.
+
+```javascript
+let employees = [{id: 1, name: 'James', dept: 'IT'},
+                {id: 2, name: 'David', dept: 'Accounts'},
+                {id: 3, name: 'Tim', dept: 'HR'}, 
+                {id: 4, name: 'Vinod', dept: 'IT'}];
+
+const deptCS_Filter = employees.filter(function(employee){
+   return employee.dept === 'IT';
+});
+
+console.log(deptCS_Filter);
+```
+**output:**
+```
+[ { id: 1, name: 'James', dept: 'IT' },
+{ id: 4, name: 'Vinod', dept: 'IT' } ]
 ```
