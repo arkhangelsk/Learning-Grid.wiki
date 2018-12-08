@@ -36,17 +36,17 @@ console.log(areas);
 ## 2. map
 
 ```javascript
-var students = [{id: 1, name: 'Tim', course: 'Java'}, 
+let students = [{id: 1, name: 'Tim', course: 'Java'}, 
                 {id: 2, name: 'James', course: 'JavaScript'}, 
                 {id: 3, name: 'David', course: 'Python'}];
 
 //directly getting a property value from array using map
-var name = students.map(function(student){
+let name = students.map(function(student){
     return student['name'];
 });    
 
 function pluck(array, property){
-    var a2 = array.map(function(obj){
+    let a2 = array.map(function(obj){
         return obj[property];
     });
     return a2;
