@@ -149,3 +149,25 @@ output:
 ```
 2
 ```
+
+## The .reduce() method:
+
+* The .reduce() method returns a single value after iterating through the elements of an array
+* The .reduce() method takes a callback function as first argument. This callback function has two parameters.
+* The .reduce() method can also take an optional second parameter to set an initial value for the first argument in the callback function.
+
+```javascript
+let passed = [{ year: 2016 ,pass: 64 }, { year: 2017 , pass: 42 } , { year: 2018 ,pass: 52 }];
+const totalPassed;
+
+totalPassed = passed.reduce(function(total, student){
+    return student.pass + total;
+},0);
+
+console.log(totalPassed);
+```
+
+**output:**
+```
+158
+```
