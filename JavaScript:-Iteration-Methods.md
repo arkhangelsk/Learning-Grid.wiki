@@ -150,7 +150,52 @@ output:
 2
 ```
 
-## The .reduce() method:
+## 6. The .every() method:
+
+```javascript
+var students = [
+    { id: 1, passed: true },
+    { id: 2, passed: false},
+    { id: 3, passed: true }
+  ];
+  
+const hasPassed;
+
+hasPassed = students.every(function(student){
+    return student.passed === true;
+});
+
+console.log(hasPassed);
+```
+
+output:
+```
+false
+```
+
+## 7. The .some() method:
+
+```javascript
+let students = [
+    { id: 1, passed: true },
+    { id: 2, passed: false},
+    { id: 3, passed: true }
+  ];
+  
+let hasFailed;
+
+hasFailed = students.some(function(student){
+    return student.passed === false;
+});
+
+console.log(hasFailed);
+```
+**output:**
+```
+true
+```
+
+## 8. The .reduce() method:
 
 * The .reduce() method returns a single value after iterating through the elements of an array
 * The .reduce() method takes a callback function as first argument. This callback function has two parameters.
