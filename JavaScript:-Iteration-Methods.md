@@ -8,6 +8,7 @@ Built-in JavaScript methods that help to iterate through an array are called ite
 6. every
 7. some
 8. reduce
+9. for...in
 
 ## 1. The .forEach() method:
 * .forEach() takes an argument of callback function.
@@ -215,4 +216,32 @@ console.log(totalPassed);
 **output:**
 ```
 158
+```
+
+## 9. for...in
+* for...in will execute a given block of code for each property in an object.
+
+```javascript
+let dept = 
+    {
+      finance: {
+      'employee1': {id: 1, age: 35, name: 'James', dept: 'IT', education: 'Masters'},
+      'employee2': {id: 2, age: 25, name: 'David', dept: 'Accounts', education: 'High School'},
+      'employee3': {id: 3, age: 45,name: 'Tim', dept: 'HR', education: 'Graduate'}, 
+      'employee4': {id: 4, age: 50,name: 'Vinod', dept: 'IT', education: 'PHD'}
+    }
+    };
+               
+
+for (let employee in dept.finance) {
+ console.log( employee + ': ' + dept.finance[employee].name);
+};
+```
+
+**output:**
+```
+"employee1: James"
+"employee2: David"
+"employee3: Tim"
+"employee4: Vinod"
 ```
