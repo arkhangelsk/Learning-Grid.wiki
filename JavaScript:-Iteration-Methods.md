@@ -4,9 +4,10 @@ Built-in JavaScript methods that help to iterate through an array are called ite
 2. map
 3. filter
 4. find
-5. every
-6. some
-7. reduce
+5. findIndex
+6. every
+7. some
+8. reduce
 
 ## 1. The .forEach() method:
 * .forEach() takes an argument of callback function.
@@ -70,7 +71,7 @@ console.log(pluck(students, 'course'));
 [ 'Java', 'JavaScript', 'Python' ]
 ```
 
-## The .filter() method:
+## 3. The .filter() method:
 * The .filter() method returns a new array after filtering out certain elements from the original array.
 * The callback function for the .filter() method returns either true or false depending on the element that is passed to it. 
 * The elements for which the callback function returns true as value is added to the new array.
@@ -91,4 +92,60 @@ console.log(deptCS_Filter);
 ```
 [ { id: 1, name: 'James', dept: 'IT' },
 { id: 4, name: 'Vinod', dept: 'IT' } ]
+```
+
+## 4. The .find() method:
+* find() method executes a callback function once for each element in the array until it finds a value that returns as true.
+* find() only returns the **first element** matching the given search criteria.
+* If nothing is found matching the given search criteria, undefined is returned.
+* find() does not mutate or change the original Array.
+
+```javascript
+let employees = [{id: 1, age: 35, name: 'James', dept: 'IT', education: 'Masters'},
+                {id: 2, age: 25, name: 'David', dept: 'Accounts', education: 'High School'},
+                {id: 3, age: 45,name: 'Tim', dept: 'HR', education: 'Graduate'}, 
+                {id: 4, age: 50,name: 'Vinod', dept: 'IT', education: 'PHD'}];
+               
+
+function chooseEmployee(arrEmployee){
+    
+     return arrEmployee.find(function(emp){
+        return emp.name === 'David';     
+    });
+
+}
+
+console.log(chooseEmployee(employees));
+```
+**output:**
+
+```
+{ id: 2, age: 25, name: 'David', dept: 'Accounts', education: 'High School' }
+```
+
+## 5. The .findIndex() method:
+* findIndex() returns the **index** of the first element in the array that satisfies the given search criteria.
+* If nothing is found matching the given search criteria, -1 is returned.
+
+```javascript
+let employees = [{id: 1, age: 35, name: 'James', dept: 'IT', education: 'Masters'},
+                {id: 2, age: 25, name: 'David', dept: 'Accounts', education: 'High School'},
+                {id: 3, age: 45,name: 'Tim', dept: 'HR', education: 'Graduate'}, 
+                {id: 4, age: 50,name: 'Vinod', dept: 'IT', education: 'PHD'}];
+               
+
+function chooseEmployee(arrEmployee){
+    
+     return arrEmployee.findIndex(function(emp){
+        return emp.name === 'Tim';     
+    });
+
+}
+
+console.log(chooseEmployee(employees));
+```
+
+output:
+```
+2
 ```
