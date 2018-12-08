@@ -2,7 +2,7 @@
 
 ```
 const employee = {
-  _name: 'Ambreen',
+  _name: 'Tom',
   _yearOfExp: 20,
   _dept: 'CS',
   get yearOfExp(){
