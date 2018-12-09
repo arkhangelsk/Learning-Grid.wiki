@@ -124,3 +124,70 @@ const {first, last} = employee;
 console.log(first); // Ambreen
 console.log(last); // Khan
 ```
+
+## Built-in Object Methods:
+
+**Object.keys()**
+```javascript
+const employee = {
+    first: 'Ambreen',
+    last: 'Khan',
+    country: 'Canada',
+    city: 'Toronto',
+    twitter: '@ambysan'
+  };
+  
+const employeeKeys = Object.keys(employee);
+console.log(employeeKeys);
+```
+
+output:
+```
+["first", "last", "country", "city", "twitter"]
+```
+
+**Object.entries()**
+```javascript
+const employee = {
+    first: 'Ambreen',
+    last: 'Khan',
+    country: 'Canada',
+    city: 'Toronto',
+    twitter: '@ambysan'
+  };
+  
+const objEntries = Object.entries(employee);
+console.log(objEntries);
+
+```
+output:
+```
+[["first", "Ambreen"], ["last", "Khan"], ["country", "Canada"], ["city", "Toronto"], ["twitter", "@ambysan"]]
+```
+
+## Object.assign()
+```javascript
+const employee = {
+    first: 'Ambreen',
+    last: 'Khan',
+    country: 'Canada',
+    city: 'Toronto',
+    twitter: '@ambysan'
+  };
+  
+const techEmployee = Object.assign({skill1: 'JavaScript', skill2: 'Node.JS'}, employee);
+
+console.log(techEmployee);
+```
+output:
+```
+[object Object] {
+  city: "Toronto",
+  country: "Canada",
+  first: "Ambreen",
+  last: "Khan",
+  skill1: "JavaScript",
+  skill2: "Node.JS",
+  twitter: "@ambysan"
+}
+```
