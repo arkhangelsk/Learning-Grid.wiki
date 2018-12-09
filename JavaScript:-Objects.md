@@ -103,3 +103,24 @@ emp1.task();
 
 ## Destructured Assignment:
 
+It allows extracting data from arrays, objects, maps and sets into their own variables.
+
+```javascript
+const employee = {
+    first: 'Ambreen',
+    last: 'Khan',
+    country: 'Canada',
+    city: 'Toronto',
+    twitter: '@ambysan'
+  };
+  
+//Getting data in old-fashoined way:
+//   const first = person.first;
+//   const last = person.last;
+
+  //This data can be destructured as below; Here curly brackets show new destructuring syntax
+const {first, last} = employee;
+
+console.log(first); // Ambreen
+console.log(last); // Khan
+```
