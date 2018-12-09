@@ -9,6 +9,7 @@
 * [JavaScript: ES6 Functions](https://medium.freecodecamp.org/es6-functions-9f61c72b1e86)
 * [JavaScript: Iteration Methods](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Iteration-Methods)
 * [JavaScript: Objects](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Objects)
+* [JavaScript: Classes](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Classes)
 * [JavaScript: Fetch API](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Fetch-API)
 * [JavaScript: Modules](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Modules)
 * [Browser Compatibility Issues from new ES6 Syntax](https://github.com/arkhangelsk/Learning-Grid/wiki/Browser-Compatibility-Issues-from-new-ES6-Syntax)
