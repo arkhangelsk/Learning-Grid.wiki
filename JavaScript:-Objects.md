@@ -165,7 +165,7 @@ output:
 [["first", "Ambreen"], ["last", "Khan"], ["country", "Canada"], ["city", "Toronto"], ["twitter", "@ambysan"]]
 ```
 
-## Object.assign()
+**Object.assign()**
 ```javascript
 const employee = {
     first: 'Ambreen',
