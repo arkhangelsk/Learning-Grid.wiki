@@ -55,3 +55,28 @@ console.log(employee._yearOfExp);
 ```
 25
 ```
+
+## Factory Functions:
+
+```javascript
+const empFactory = (name, department) => {
+  return {
+    name: name,
+    department: department,
+    task() {
+      console.log('Manufacturing');
+    }
+    
+  }
+};
+
+const emp1 = empFactory('John', 'Finance');
+
+emp1.task();
+
+```
+
+**output:**
+```
+"Manufacturing"
+```
