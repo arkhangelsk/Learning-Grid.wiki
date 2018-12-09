@@ -80,3 +80,26 @@ emp1.task();
 ```
 "Manufacturing"
 ```
+
+We can re-write above code by using the destructuring technique that was introduced in ES6 and is also known as property value shorthand:
+
+```javascript
+const empFactory = (name, department) => {
+  return {
+    name,
+    department,
+    task() {
+      console.log('Manufacturing');
+    }
+    
+  }
+};
+
+const emp1 = empFactory('John', 'Finance');
+
+emp1.task();
+
+```
+
+## Destructured Assignment:
+
