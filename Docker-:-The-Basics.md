@@ -24,3 +24,5 @@ https://github.com/GoogleChrome/puppeteer/blob/master/docs/troubleshooting.md#ru
 ## Resources:
 
 Book: [Docker in Practice](https://www.manning.com/books/docker-in-practice-second-edition?a_aid=zwischenzugs&a_bid=550032fc)
+
+[How to Dockerize your End-to-End acceptance tests](https://medium.freecodecamp.org/how-to-dockerize-your-end-to-end-acceptance-tests-dbb593acb8e0)
