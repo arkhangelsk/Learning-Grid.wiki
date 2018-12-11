@@ -43,3 +43,8 @@ docker image ls
 ```
 docker image rm image-repository
 ```
+
+**Search docker repository for your desired container:
+```
+docker search puppeteer
+```
