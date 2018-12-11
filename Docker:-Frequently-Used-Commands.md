@@ -41,5 +41,5 @@ docker image ls
 
 **Remove docker image:**
 ```
-docker image rm image-name
+docker image rm image-repository
 ```
