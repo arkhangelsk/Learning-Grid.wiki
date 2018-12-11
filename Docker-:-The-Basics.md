@@ -14,3 +14,5 @@ https://www.vultr.com/docs/how-to-use-docker-creating-your-first-docker-containe
 
 ## Setting up puppeteer environment with Docker:
 https://github.com/ebidel/try-puppeteer/tree/master/backend
+
+https://zwischenzugs.com/2017/10/16/puppeteer-headless-chrome-in-a-container/
