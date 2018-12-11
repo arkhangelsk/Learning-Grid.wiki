@@ -17,6 +17,7 @@ https://github.com/ebidel/try-puppeteer/tree/master/backend
 
 https://zwischenzugs.com/2017/10/16/puppeteer-headless-chrome-in-a-container/
 
+https://github.com/GoogleChrome/puppeteer/blob/master/docs/troubleshooting.md#running-puppeteer-in-docker
 
 ***
 
