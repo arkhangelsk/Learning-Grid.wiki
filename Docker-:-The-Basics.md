@@ -19,6 +19,8 @@ https://zwischenzugs.com/2017/10/16/puppeteer-headless-chrome-in-a-container/
 
 https://github.com/GoogleChrome/puppeteer/blob/master/docs/troubleshooting.md#running-puppeteer-in-docker
 
+https://dev.to/ikeryo1182/constracting-puppeteer-environment-with-vagrant-and-docker-5ano
+
 ***
 
 ## Resources:
