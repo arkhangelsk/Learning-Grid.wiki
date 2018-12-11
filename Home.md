@@ -53,3 +53,5 @@
 * [Working with Z Shell (zsh)](https://github.com/arkhangelsk/STT-Notes/wiki/Working-with-Z-Shell-(zsh))
 
 ***
+
+**Miscellaneous**
