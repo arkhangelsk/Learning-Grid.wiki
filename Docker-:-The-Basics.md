@@ -16,3 +16,10 @@ https://www.vultr.com/docs/how-to-use-docker-creating-your-first-docker-containe
 https://github.com/ebidel/try-puppeteer/tree/master/backend
 
 https://zwischenzugs.com/2017/10/16/puppeteer-headless-chrome-in-a-container/
+
+
+***
+
+## Resources:
+
+Book: [Docker in Practice](https://www.manning.com/books/docker-in-practice-second-edition?a_aid=zwischenzugs&a_bid=550032fc)
