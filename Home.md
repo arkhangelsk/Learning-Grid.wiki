@@ -56,4 +56,4 @@
 
 **Miscellaneous**
 * [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
-* [Docker](https://sourabhbajaj.com/mac-setup/Docker/)
+* [Docker: Frequently Used Commands](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker:-Frequently-Used-Commands)
