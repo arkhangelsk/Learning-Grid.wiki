@@ -28,3 +28,15 @@ https://dev.to/ikeryo1182/constracting-puppeteer-environment-with-vagrant-and-do
 Book: [Docker in Practice](https://www.manning.com/books/docker-in-practice-second-edition?a_aid=zwischenzugs&a_bid=550032fc)
 
 Article: [How to Dockerize your End-to-End acceptance tests](https://medium.freecodecamp.org/how-to-dockerize-your-end-to-end-acceptance-tests-dbb593acb8e0)
+
+[Docker Series — What is Docker?](https://medium.com/pintail-labs/docker-series-what-is-docker-9eddca88f434)
+
+[Docker Series — Starting your first container](https://medium.com/pintail-labs/docker-series-starting-your-first-container-92dfd1dc859)
+
+[Docker Series — Creating your first Dockerfile](https://medium.com/pintail-labs/docker-series-creating-your-first-dockerfile-573bfea4991)
+
+[Docker Series — Building your first Docker image](https://medium.com/pintail-labs/docker-series-building-your-first-image-8a6f051ae637)
+
+[Docker Series — Moving past one container with Docker Compose](https://medium.com/pintail-labs/docker-series-moving-past-one-container-bf32b45831d3)
+
+[Docker Series — Cheat Sheet](https://medium.com/pintail-labs/docker-series-cheat-sheet-e1841961c61)
