@@ -1,13 +1,20 @@
 ## What is Docker?
-Docker is a system for creating virtual machines which are lightweight virtual machines.
+Docker is a system to create, deploy, and run applications by using containers.
 
 ## What is a docker image?
-
 A Docker Image is the template (application plus required binaries and libraries) needed to build a running Docker Container (the running instance of that image).
 
 As templates, images are what can be used to share a containerized applications. Collections of images are stored/shared in registries like Docker Hub. When you download an image, it can then be used (as a template) to spin up multiple running Containers in your own environment.
 
-**Reference:** https://www.quora.com/What-are-Docker-Images
+## What is a docker container?
+* A container is a runnable instance of an image.
+* A container is defined by its image as well as any configuration options you provide to it when you create or start it. 
+
+**Reference:** 
+
+https://docs.docker.com/engine/docker-overview/#docker-objects 
+
+https://www.quora.com/What-are-Docker-Images
 
 ## What is the Dockerfile?
 
