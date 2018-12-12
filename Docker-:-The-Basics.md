@@ -1,3 +1,6 @@
+## What is Docker?
+Docker is a system for creating virtual machines which are lightweight virtual machines.
+
 ## What is a docker image?
 
 A Docker Image is the template (application plus required binaries and libraries) needed to build a running Docker Container (the running instance of that image).
@@ -5,6 +8,15 @@ A Docker Image is the template (application plus required binaries and libraries
 As templates, images are what can be used to share a containerized applications. Collections of images are stored/shared in registries like Docker Hub. When you download an image, it can then be used (as a template) to spin up multiple running Containers in your own environment.
 
 **Reference:** https://www.quora.com/What-are-Docker-Images
+
+## What is the Dockerfile?
+
+* A Dockerfile list all the commands that user would normally execute manually in order to build a Docker image.
+* Docker reads the Dockerfile and executes those commands one-by-one and builds the target image.
+* To build an image using a Dockerfile, use below command:
+```
+docker build -f /path/to/Dockerfile
+```
 
 ## Creating your first docker container:
 
