@@ -53,6 +53,10 @@ Book: [Docker in Practice](https://www.manning.com/books/docker-in-practice-seco
 
 Article: [How to Dockerize your End-to-End acceptance tests](https://medium.freecodecamp.org/how-to-dockerize-your-end-to-end-acceptance-tests-dbb593acb8e0)
 
+Quora: [What is docker?](https://www.quora.com/qemail/track_click?al_imp=eyJ0eXBlIjogMzMsICJoYXNoIjogIjB8MTB8MXw2NDc2NDgyMCJ9&al_pri=ReadMoreLinkClickthrough&aoid=1EjNS7gFO2a&aoty=1&aty=4&click_pos=10&ct=1544738197431220&et=130&id=3db5a8fb14274d369619d549556aad9f&source=7&src=1&st=1544738197547871&stories=1_m5m85t9ONMK%7C1_ROMquNe97oK%7C1_qJ3zFPQjWCi%7C1_duVMKaAMwH1%7C1_LAjfv22RpYB%7C1_alUBLFEQmA8%7C1_V7JcvVDQTJi%7C1_IdWComB7OKu%7C1_VTSGzAkbwc2%7C1_1EjNS7gFO2a&ty=1&ty_data=1EjNS7gFO2a&uid=YsTkMQnEFdZ&v=0)
+
+Docker Learning Series:
+
 [Docker Series — What is Docker?](https://medium.com/pintail-labs/docker-series-what-is-docker-9eddca88f434)
 
 [Docker Series — Starting your first container](https://medium.com/pintail-labs/docker-series-starting-your-first-container-92dfd1dc859)
@@ -64,3 +68,4 @@ Article: [How to Dockerize your End-to-End acceptance tests](https://medium.free
 [Docker Series — Moving past one container with Docker Compose](https://medium.com/pintail-labs/docker-series-moving-past-one-container-bf32b45831d3)
 
 [Docker Series — Cheat Sheet](https://medium.com/pintail-labs/docker-series-cheat-sheet-e1841961c61)
+
