@@ -11,12 +11,6 @@ You can access a specific environment variable using below command:
 console.log('PATH: ', process.env.PATH);
 ```
 
-Note: Since process.env is simply a normal object we can set/override the values very easily:
-
-```
-process.env.ENVIRONMENT = 'QA3';
-```
-
 ## Using .env file to specify environment variables for your application
 
 **What is a .env file? **
@@ -40,3 +34,5 @@ Output:
 Your environment variable ENVIRONMENT has the value:  QA2
 ```
 
+## Resources:
+https://www.twilio.com/blog/2017/08/working-with-environment-variables-in-node-js.html
