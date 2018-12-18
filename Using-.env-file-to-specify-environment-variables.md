@@ -18,3 +18,9 @@ Output:
 ```
 Your environment variable ENVIRONMENT has the value:  QA2
 ```
+
+Accessing environment variables in Node.js is supported right out of the box and you can use below command to see what environment variables are available to your node application.
+
+```javascript
+console.log(process.env);
+```
