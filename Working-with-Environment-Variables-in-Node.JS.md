@@ -1,4 +1,6 @@
-## What is an .env file? 
+## Using .env file to specify environment variables
+
+**What is a .env file? **
 
 It’s a file used inside your project to specify environment variables. To read variables from .env file, you need Dotenv that is is a zero-dependency module that loads environment variables from a .env file into process.env.
 
