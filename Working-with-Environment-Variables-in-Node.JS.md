@@ -36,3 +36,6 @@ Your environment variable ENVIRONMENT has the value:  QA2
 
 ## Resources:
 https://www.twilio.com/blog/2017/08/working-with-environment-variables-in-node-js.html
+https://github.com/yatki/read-env
+https://github.com/recursivefunk/good-env
+https://github.com/tkalfigo/dotenvenc
