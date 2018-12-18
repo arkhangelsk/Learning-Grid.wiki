@@ -1,4 +1,23 @@
-## Using .env file to specify environment variables
+## Accessing environment variables in Node.js
+
+Accessing environment variables in Node.js is supported right out of the box and you can use below command to see what environment variables are available to your node application.
+
+```javascript
+console.log(process.env);
+```
+
+You can access a specific environment variable using below command:
+```
+console.log('PATH: ', process.env.PATH);
+```
+
+Note: Since process.env is simply a normal object we can set/override the values very easily:
+
+```
+process.env.ENVIRONMENT = 'QA3';
+```
+
+## Using .env file to specify environment variables for your application
 
 **What is a .env file? **
 
@@ -21,8 +40,3 @@ Output:
 Your environment variable ENVIRONMENT has the value:  QA2
 ```
 
-Accessing environment variables in Node.js is supported right out of the box and you can use below command to see what environment variables are available to your node application.
-
-```javascript
-console.log(process.env);
-```
