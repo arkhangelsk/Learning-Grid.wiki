@@ -1,13 +1,15 @@
-To clear your command line history: `Command + K`
+`echo $SHELL` -> to figure out which shell you are running.
 
-To get to a clear screen without losing command history: `command+R`
+`Command + K` -> to clear your command line history
 
-List all the file details: `ls -l`
+`command+R`-> to get to a clear screen without losing command history
 
-Go to the home directory: `~`
+`ls -l` -> List all the file details
 
-Open a folder: `open JavaScript`
+`~` -> Go to the home directory
 
-Allows to search for recently typed commands: `Ctrl+R`
+`open JavaScript` -> Open a folder
+
+`Ctrl+R` -> Allows to search for recently typed commands
 
 
