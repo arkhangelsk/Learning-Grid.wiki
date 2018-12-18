@@ -12,4 +12,11 @@
 
 `Ctrl+R` -> Allows to search for recently typed commands
 
+## Setting up environment Variable:
 
+In order to set an environment variable, use the export command in the following format:
+
+```
+export KEY=value
+```
+Note: This would only set this for your current session. 
