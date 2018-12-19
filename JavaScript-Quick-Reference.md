@@ -110,6 +110,8 @@ NOTE:
 * When a value of undefined is passed as the value, it is considered invalid and the default value is assigned to the parameter. 
 * If null is passed as the value, it is considered valid and null is assigned to the parameter.
 
+**Learn more:** https://www.sitepoint.com/es6-default-parameters/
+
 ## Function Expressions:
 
 ```javascript
