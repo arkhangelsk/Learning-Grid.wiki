@@ -12,7 +12,10 @@ I.clearCookie();
 I.clearCookie('myCookie');
 ```
 
-**dontSeeCookie:** Checks that cookie with given name does not exist.
+**dontSeeCookie:** Checks that cookie with the given name does not exist.
+```
+I.dontSeeCookie('userID');
+```
 
 **grabCookie:** Gets a cookie object by name. If none provided gets all cookies. 
 ```
@@ -30,10 +33,10 @@ I.seeCookie('userID');
 I.setCookie({name: 'auth', value: true});
 ```
 
-
+Ref: https://codecept.io/helpers/WebDriverIO/
 ***
 
-##References
+## References
 * [Codecept Quick Start](https://codecept.io/quickstart/) 
 * [Introduction to CodeceptJS - free webinar from founders](https://www.youtube.com/watch?v=LjqMBYLiyC4&t=74s)
 * [Acceptance testing with codeceptJS](http://codenroll.it/post/acceptance-testing-with-codecept-js/)
