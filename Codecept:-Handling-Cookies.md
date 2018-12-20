@@ -34,3 +34,4 @@ I.setCookie({name: 'auth', value: true});
 ***
 **References:**
 https://codecept.io/helpers/WebDriverIO/
+https://codecept.io/helpers/
