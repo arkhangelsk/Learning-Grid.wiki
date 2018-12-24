@@ -35,6 +35,11 @@
 
 ***
 
+**VS Code**
+* [Configure TypeScript, TSLint, and Prettier in VS Code for React Native Development](https://medium.com/@sgroff04/configure-typescript-tslint-and-prettier-in-vs-code-for-react-native-development-7f31f0068d2)
+
+***
+
 **Test Automation**
 * [Tools & Frameworks](https://github.com/arkhangelsk/Learning-Grid/wiki/Tools-&-Frameworks)
 * [Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
@@ -59,3 +64,4 @@
 * [Docker: Frequently Used Commands](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker:-Frequently-Used-Commands)
 * [Docker: The Basics](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker-:-The-Basics)
 * [Working with Environment Variables in Node.JS](https://github.com/arkhangelsk/Learning-Grid/wiki/Working-with-Environment-Variables-in-Node.JS)
+
