@@ -2,4 +2,4 @@
 
 [Learning Resources by UltimateQA](https://www.ultimateqa.com/resources/)
 
-[Notes by Flavio](https://flaviocopes.com/)
+[JavaScript, NodeJS & other notes by Flavio](https://flaviocopes.com/)
