@@ -18,8 +18,8 @@
 
 * [JavaScript: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Learning-Resources)
 * [JavaScript: Tools](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Tools)
-* [JavaScript: Libraries & Frameworks]
-- Lodash
+* JavaScript: Libraries & Frameworks
+  - Lodash
 
 ***
 
