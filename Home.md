@@ -72,6 +72,6 @@
 * [Docker: Frequently Used Commands](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker:-Frequently-Used-Commands)
 * [Docker: The Basics](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker-:-The-Basics)
 * [Working with Environment Variables in Node.JS](https://github.com/arkhangelsk/Learning-Grid/wiki/Working-with-Environment-Variables-in-Node.JS)
-* [Creating Documentation](https://github.com/pedronauck/docz)
+* [Creating Documentation](https://github.com/arkhangelsk/Learning-Grid/wiki/Creating-Documentation)
 * [Data Science Beginner](https://alansimpson.me/datascience/beginner/)
 
