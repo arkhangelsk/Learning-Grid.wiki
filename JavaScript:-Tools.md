@@ -2,6 +2,3 @@
 * [Babel REPL](https://babeljs.io/repl/) - Check how your ES6 code transpiles to ES5
 * [Codepen](https://codepen.io/) -  A social development environment for front-end designers and developers for testing and showcasing mixes of HTML, CSS, and JavaScript. 
 
-**Articles:**
-
-* [JavaScript Commonly Used Tools](https://2018.stateofjs.com/other-tools/)
