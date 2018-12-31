@@ -44,7 +44,8 @@
 **VS Code**
 * [Configure TypeScript, TSLint, and Prettier in VS Code for React Native Development](https://medium.com/@sgroff04/configure-typescript-tslint-and-prettier-in-vs-code-for-react-native-development-7f31f0068d2)
 * [Keep Code Consistent Across Developers The Easy Way — With Prettier & ESLint](https://itnext.io/keep-code-consistent-across-developers-the-easy-way-with-prettier-eslint-60bb7e91b76c)
-* [Free Course: Beginners Debugging JavaScript with VS Code and Chrome](http://alansimpson.thinkific.com/courses/beginners-debugging-javascript-with-vs-code-and-chrome)
+* [Free Course: VS Code Beginner by Alan Simpson](http://alansimpson.thinkific.com/courses/beginner-vs-code)
+* [Free Course: Beginners Debugging JavaScript with VS Code and Chrome by Alan Simpson](http://alansimpson.thinkific.com/courses/beginners-debugging-javascript-with-vs-code-and-chrome)
 
 ***
 
