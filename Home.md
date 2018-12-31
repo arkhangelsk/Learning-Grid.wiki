@@ -78,3 +78,7 @@
 * [Creating Documentation](https://github.com/arkhangelsk/Learning-Grid/wiki/Creating-Documentation)
 * [Data Science Beginner](https://alansimpson.me/datascience/beginner/)
 
+
+***
+
+* [Learning Resources That Rocks](https://github.com/arkhangelsk/Learning-Grid/wiki/Learning-Resources-That-Rocks!)
