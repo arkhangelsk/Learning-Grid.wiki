@@ -70,6 +70,7 @@
 * [Unix and Linux commands help](https://www.computerhope.com/unix.htm)
 * [Common CLI commands](https://github.com/arkhangelsk/STT-Notes/wiki/Common-CLI-Commands)
 * [Working with Z Shell (zsh)](https://github.com/arkhangelsk/STT-Notes/wiki/Working-with-Z-Shell-(zsh))
+* [iTerm2](https://github.com/arkhangelsk/Learning-Grid/wiki/iTerm2)
 
 
 ***
