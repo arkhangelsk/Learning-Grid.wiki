@@ -3,3 +3,5 @@
 [Learning Resources by UltimateQA](https://www.ultimateqa.com/resources/)
 
 [JavaScript, NodeJS & other notes by Flavio](https://flaviocopes.com/)
+
+[Book: Automate the Boring Stuff](https://automatetheboringstuff.com/)
