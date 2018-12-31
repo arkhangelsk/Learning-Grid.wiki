@@ -46,6 +46,7 @@
 * [Free Course: Beginners Debugging JavaScript with VS Code and Chrome by Alan Simpson](http://alansimpson.thinkific.com/courses/beginners-debugging-javascript-with-vs-code-and-chrome)
 * [Other Short Courses about VS Code by Alan Simpson](https://alansimpson.me/vscode/index.html)
 * [10 Must-have VS Code Extensions for JavaScript Developers](https://www.sitepoint.com/vs-code-extensions-javascript-developers/)
+* [VS Code can do that! Brought to you by Burke Holland and Sarah Drasner](https://vscodecandothat.com/)
 * [Configure TypeScript, TSLint, and Prettier in VS Code for React Native Development](https://medium.com/@sgroff04/configure-typescript-tslint-and-prettier-in-vs-code-for-react-native-development-7f31f0068d2)
 * [Keep Code Consistent Across Developers The Easy Way — With Prettier & ESLint](https://itnext.io/keep-code-consistent-across-developers-the-easy-way-with-prettier-eslint-60bb7e91b76c)
 
