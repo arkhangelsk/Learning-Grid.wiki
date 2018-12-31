@@ -8,3 +8,4 @@
 * [State of JavaScript 2018 Survey](https://2018.stateofjs.com/introduction)
 * [BestofJS.org](https://bestofjs.org)
 * [30 Day Vanilla JS Coding Challenge](https://javascript30.com/)
+* [Learn JavaScript - Alan Simpson](https://alansimpson.me/javascript/videos/)
