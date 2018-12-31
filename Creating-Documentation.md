@@ -1,2 +1,3 @@
 * [An npm module to create better documentation](https://github.com/pedronauck/docz)
 * [Stack Overflow: Effortless export from github wiki](https://stackoverflow.com/questions/18759738/effortless-export-from-github-wiki)
+* [https://medium.com/@yakivmospan/did-you-ever-try-to-convert-github-wiki-in-pdf-c3078538bf12](https://medium.com/@yakivmospan/did-you-ever-try-to-convert-github-wiki-in-pdf-c3078538bf12)
