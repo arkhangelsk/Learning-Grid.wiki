@@ -62,8 +62,10 @@
 **Mac O/S**
 * [Setting up your MAC Machine](https://github.com/arkhangelsk/Learning-Grid/wiki/Setting-up-you-mac-machine)
 * [Mac: Tips & Tricks](https://github.com/arkhangelsk/Learning-Grid/wiki/Tips-&-Tricks)
+* [Unix and Linux commands help](https://www.computerhope.com/unix.htm)
 * [Common CLI commands](https://github.com/arkhangelsk/STT-Notes/wiki/Common-CLI-Commands)
 * [Working with Z Shell (zsh)](https://github.com/arkhangelsk/STT-Notes/wiki/Working-with-Z-Shell-(zsh))
+
 
 ***
 
