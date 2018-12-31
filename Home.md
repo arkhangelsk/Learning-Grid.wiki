@@ -81,4 +81,5 @@
 
 ***
 
+**Resources**
 * [Learning Resources That Rocks](https://github.com/arkhangelsk/Learning-Grid/wiki/Learning-Resources-That-Rocks!)
