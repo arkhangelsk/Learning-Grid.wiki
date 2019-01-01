@@ -1,5 +1,5 @@
 * [Handling Cookies](https://github.com/arkhangelsk/Learning-Grid/wiki/Codecept:-Handling-Cookies)
-* [Performed Tasks](https://github.com/arkhangelsk/Learning-Grid/wiki/Codecept:-Frequently-Performed-Tasks)
+* [Frequently Performed Tasks](https://github.com/arkhangelsk/Learning-Grid/wiki/Codecept:-Frequently-Performed-Tasks)
 
 ***
 
