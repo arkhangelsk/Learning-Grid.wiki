@@ -1,10 +1,10 @@
-**Git & Github**
+## Git & Github
 * [Git How to's](https://github.com/arkhangelsk/STT-Notes/wiki/Git-How-to's)
 * [Git commonly used commands](https://github.com/arkhangelsk/STT-Notes/wiki/Git-Common-Commands)
 
 ***
 
-**JavaScript**
+## JavaScript
 * [JavaScript: Quick Reference](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript-Quick-Reference)
 * [JavaScript: ES6 Functions](https://medium.freecodecamp.org/es6-functions-9f61c72b1e86)
 * [JavaScript: Iteration Methods](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Iteration-Methods)
@@ -25,7 +25,7 @@
 
 ***
 
-**Node.js**
+## Node.js
 * [Node.js Setup](https://github.com/arkhangelsk/STT-Notes/wiki/Node.js-Setup)
 * [Node Package Manager](https://github.com/arkhangelsk/STT-Notes/wiki/Node-Package-Manager)
 * [Node: Common Commands](https://github.com/arkhangelsk/STT-Notes/wiki/Node:-Common-Commands)
@@ -33,17 +33,18 @@
 * [Debugging Node Applications](https://github.com/arkhangelsk/STT-Notes/wiki/Debugging-Node-Application)
 * [Making an HTTP Request in NodeJS](https://github.com/arkhangelsk/STT-Notes/wiki/Making-an-HTTP-Request-or-REST-API-call-in-Node-JS)
 * [NPM Tips & Tricks](https://blog.usejournal.com/npm-tips-and-tricks-c96356fd1b12)
+* [Working with Environment Variables in Node.JS](https://github.com/arkhangelsk/Learning-Grid/wiki/Working-with-Environment-Variables-in-Node.JS)
 
 ***
 
-**REST API**
+## REST API
 * [Learn REST: A RESTful Tutorial](https://restapitutorial.com/)
 * [Free Public RESTful JSON APIs](https://github.com/arkhangelsk/STT-Notes/wiki/Free-Public-RESTful-JSON-APIs)
 * [Making an HTTP Request or REST API call in NodeJS](https://github.com/arkhangelsk/Learning-Grid/wiki/Making-an-HTTP-Request-or-REST-API-call-in-Node-JS)
 
 ***
 
-**VS Code**
+## VS Code
 * [Free Course: VS Code Beginner by Alan Simpson](http://alansimpson.thinkific.com/courses/beginner-vs-code)
 * [Free Course: Beginners Debugging JavaScript with VS Code and Chrome by Alan Simpson](http://alansimpson.thinkific.com/courses/beginners-debugging-javascript-with-vs-code-and-chrome)
 * [Free Course: Easy Markdown with VS Code by Alan Simpson](http://alansimpson.thinkific.com/courses/easy-markdown-with-vs-code)
@@ -55,7 +56,25 @@
 
 ***
 
-**Test Automation**
+## Test Automation
+
+**Automated Accessibility Testing**
+
+  - [Four Free Tools for Automated Accessibility Testing of Web Apps](https://spin.atomicobject.com/2017/05/30/web-app-accessibility-testing-tools/)
+  -[Automating accessibility testing with Selenium Webdriver and AxeCore](https://marmelab.com/blog/2018/02/22/accessibililty-testing-e2e.html)
+
+**Automated SEO Testing**
+
+  - [SEOLint](https://www.npmjs.com/package/seolint)
+
+**Automated Performance Testing**
+
+   - [Artillery](https://artillery.io/)
+   - [Locust](https://blog.realkinetic.com/load-testing-with-locust-part-1-174040afdf23)
+   - [K6](https://docs.k6.io/docs)
+
+**Miscellaneous**
+
 * [Tools & Frameworks](https://github.com/arkhangelsk/Learning-Grid/wiki/Tools-&-Frameworks)
 * [Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
 
@@ -77,16 +96,19 @@
 
 ***
 
-**Miscellaneous**
-* [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
+**Docker**
 * [Docker: Frequently Used Commands](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker:-Frequently-Used-Commands)
 * [Docker: The Basics](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker-:-The-Basics)
-* [Working with Environment Variables in Node.JS](https://github.com/arkhangelsk/Learning-Grid/wiki/Working-with-Environment-Variables-in-Node.JS)
-* [Creating Documentation](https://github.com/arkhangelsk/Learning-Grid/wiki/Creating-Documentation)
-* [Data Science Beginner](https://alansimpson.me/datascience/beginner/)
 
 
 ***
 
-**Resources**
-* [Learn & Explore](https://github.com/arkhangelsk/Learning-Grid/wiki/Learn-&-Explore!)
+## Scratch Pad
+* [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
+* [Creating Documentation](https://github.com/arkhangelsk/Learning-Grid/wiki/Creating-Documentation)
+* [Data Science Beginner](https://alansimpson.me/datascience/beginner/)
+
+***
+
+## Resources
+* [Learn & Explore!](https://github.com/arkhangelsk/Learning-Grid/wiki/Learn-&-Explore!)
