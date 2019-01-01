@@ -89,4 +89,4 @@
 ***
 
 **Resources**
-* [Learning & Explore](https://github.com/arkhangelsk/Learning-Grid/wiki/Learning-Resources-That-Rocks!)
+* [Learn & Explore](https://github.com/arkhangelsk/Learning-Grid/wiki/Learning-Resources-That-Rocks!)
