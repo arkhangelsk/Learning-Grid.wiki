@@ -58,25 +58,21 @@
 
 ## Test Automation
 
-**Automated Accessibility Testing**
+**Automated UI Testing**
+1. [CodeceptJS](https://github.com/arkhangelsk/Learning-Grid/wiki/Codecept)
+2. [Saucelabs](https://github.com/arkhangelsk/Learning-Grid/wiki/SauceLabs)
 
-  - [Four Free Tools for Automated Accessibility Testing of Web Apps](https://spin.atomicobject.com/2017/05/30/web-app-accessibility-testing-tools/)
-  -[Automating accessibility testing with Selenium Webdriver and AxeCore](https://marmelab.com/blog/2018/02/22/accessibililty-testing-e2e.html)
+**Automated Accessibility Testing**
+* [Four Free Tools for Automated Accessibility Testing of Web Apps](https://spin.atomicobject.com/2017/05/30/web-app-accessibility-testing-tools/)
+* [Automating accessibility testing with Selenium Webdriver and AxeCore](https://marmelab.com/blog/2018/02/22/accessibililty-testing-e2e.html)
 
 **Automated SEO Testing**
-
-  - [SEOLint](https://www.npmjs.com/package/seolint)
+* [SEOLint](https://www.npmjs.com/package/seolint)
 
 **Automated Performance Testing**
-
-   - [Artillery](https://artillery.io/)
-   - [Locust](https://blog.realkinetic.com/load-testing-with-locust-part-1-174040afdf23)
-   - [K6](https://docs.k6.io/docs)
-
-**Miscellaneous**
-
-* [Tools & Frameworks](https://github.com/arkhangelsk/Learning-Grid/wiki/Tools-&-Frameworks)
-* [Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
+* [Artillery](https://artillery.io/)
+* [Locust](https://blog.realkinetic.com/load-testing-with-locust-part-1-174040afdf23)
+* [K6](https://docs.k6.io/docs)
 
 ***
 
@@ -85,7 +81,11 @@
 
 ***
 
-**Mac O/S**
+* [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
+
+***
+
+## Mac O/S
 * [Setting up your MAC Machine](https://github.com/arkhangelsk/Learning-Grid/wiki/Setting-up-you-mac-machine)
 * [Mac: Tips & Tricks](https://github.com/arkhangelsk/Learning-Grid/wiki/Tips-&-Tricks)
 * [Unix and Linux commands help](https://www.computerhope.com/unix.htm)
@@ -93,10 +93,8 @@
 * [Working with Z Shell (zsh)](https://github.com/arkhangelsk/STT-Notes/wiki/Working-with-Z-Shell-(zsh))
 * [iTerm2](https://github.com/arkhangelsk/Learning-Grid/wiki/iTerm2)
 
-
 ***
-
-**Docker**
+## Docker
 * [Docker: Frequently Used Commands](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker:-Frequently-Used-Commands)
 * [Docker: The Basics](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker-:-The-Basics)
 
