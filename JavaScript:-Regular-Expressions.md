@@ -34,3 +34,15 @@ sttStr.match(sttRegex);
 // Returns ["STT"]
 
 ```
+**Search or extract a pattern more than once by using `g` flag**
+
+You can use the `g` flag to search or extract a pattern more than once.
+```
+let searchStr = "Try, Try, & Try Again";
+let matchRegex = /Try/g;
+searchStr.match(matchRegex);
+// Returns ["Try", "Try", "Try"]
+
+```
+
+
