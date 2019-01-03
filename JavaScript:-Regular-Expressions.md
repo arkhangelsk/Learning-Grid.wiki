@@ -45,4 +45,14 @@ searchStr.match(matchRegex);
 
 ```
 
+**Match using Wildcard Period** `.` 
+
+The wildcard character . will match any one character. 
+```
+let searchStr = "Try, Try, & Try Again until you Succeed, ";
+let matchRegex = /.ucceed/; 
+let result = matchRegex.test(searchStr);
+//Return Succeed
+	
+```
 
