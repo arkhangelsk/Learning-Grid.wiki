@@ -56,3 +56,12 @@ let result = matchRegex.test(searchStr);
 	
 ```
 
+**Match using character classes**
+
+Character classes allow you to define a group of characters that you wish to match by placing them inside the square brackets `[`and `]`.
+
+```
+let sampleString = "This is just a try to learn regex expressions.";
+let vowelRegex = /[aeiou]/gi;
+let result = sampleString.match(vowelRegex);
+```
