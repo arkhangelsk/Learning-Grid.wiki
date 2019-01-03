@@ -65,3 +65,10 @@ let sampleString = "This is just a try to learn regex expressions.";
 let vowelRegex = /[aeiou]/gi;
 let result = sampleString.match(vowelRegex);
 ```
+
+**Matching a range of characters by using a hyphen character** `-`
+```
+let quoteSample = "Automation does not make optimism obsolete.";
+let alphabetRegex = /[a-z]gi/; 
+let result = quoteSample.match(alphabetRegex); 
+```
