@@ -57,6 +57,30 @@
 * [Keep Code Consistent Across Developers The Easy Way — With Prettier & ESLint](https://itnext.io/keep-code-consistent-across-developers-the-easy-way-with-prettier-eslint-60bb7e91b76c)
 
 ***
+
+## Mac O/S
+* [Setting up your MAC Machine](https://github.com/arkhangelsk/Learning-Grid/wiki/Setting-up-you-mac-machine)
+* [Mac: Tips & Tricks](https://github.com/arkhangelsk/Learning-Grid/wiki/Tips-&-Tricks)
+* [Unix and Linux commands help](https://www.computerhope.com/unix.htm)
+* [Common CLI commands](https://github.com/arkhangelsk/STT-Notes/wiki/Common-CLI-Commands)
+* [Working with Z Shell (zsh)](https://github.com/arkhangelsk/STT-Notes/wiki/Working-with-Z-Shell-(zsh))
+* [iTerm2](https://github.com/arkhangelsk/Learning-Grid/wiki/iTerm2)
+
+***
+## Docker
+* [Docker: Frequently Used Commands](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker:-Frequently-Used-Commands)
+* [Docker: The Basics](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker-:-The-Basics)
+
+
+***
+
+## Scratch Pad
+* [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
+* [Creating Documentation](https://github.com/arkhangelsk/Learning-Grid/wiki/Creating-Documentation)
+* [Data Science Beginner](https://alansimpson.me/datascience/beginner/)
+
+***
+
 ## Tools for Testers
 * [Check your site’s speed and keep it fast! Google Page Speed tool](https://developers.google.com/speed/)
 * [Check if your site is mobile friendly by using Google Mobile Friendly test tool](https://search.google.com/test/mobile-friendly)
@@ -96,29 +120,6 @@
 ***
 
 * [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
-
-***
-
-## Mac O/S
-* [Setting up your MAC Machine](https://github.com/arkhangelsk/Learning-Grid/wiki/Setting-up-you-mac-machine)
-* [Mac: Tips & Tricks](https://github.com/arkhangelsk/Learning-Grid/wiki/Tips-&-Tricks)
-* [Unix and Linux commands help](https://www.computerhope.com/unix.htm)
-* [Common CLI commands](https://github.com/arkhangelsk/STT-Notes/wiki/Common-CLI-Commands)
-* [Working with Z Shell (zsh)](https://github.com/arkhangelsk/STT-Notes/wiki/Working-with-Z-Shell-(zsh))
-* [iTerm2](https://github.com/arkhangelsk/Learning-Grid/wiki/iTerm2)
-
-***
-## Docker
-* [Docker: Frequently Used Commands](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker:-Frequently-Used-Commands)
-* [Docker: The Basics](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker-:-The-Basics)
-
-
-***
-
-## Scratch Pad
-* [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
-* [Creating Documentation](https://github.com/arkhangelsk/Learning-Grid/wiki/Creating-Documentation)
-* [Data Science Beginner](https://alansimpson.me/datascience/beginner/)
 
 ***
 
