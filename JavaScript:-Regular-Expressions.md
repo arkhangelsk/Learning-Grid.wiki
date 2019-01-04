@@ -1,5 +1,6 @@
 **Search for specific pattern (literal match) by giving exact string**
-```
+
+```javascript
 let myString = "Hello, Welcome to STT!";
 let myRegex = /STT/;
 let result = myRegex.test(myString); 
@@ -8,73 +9,73 @@ let result = myRegex.test(myString);
 
 For example, if you want to match "true" or  "false", the regex youuse is /true|false/
 
-```
+```javascript
 let carString = "Tom has a pet cat.";
 let carRegex = /Honda|Toyota|Nissan/; 
 let result = carRegex.test(carString);
-
 ```
 
 **Ignore Case while matching a pattern by using `i` flag**
-```
+
+```javascript
 let myString = "Software Testing Trends";
 let sttRegex = /testing/i; 
 let result = sttRegex.test(myString);
-
 ```
 
 **How to extract matched value?**
 
 Use .match()method. You need to apply the method on a string and pass in the regex inside the parentheses.
 
-```
+```javascript
 let sttStr = "Welcome to STT";
 let sttRegex = /stt/i;
 sttStr.match(sttRegex);
 // Returns ["STT"]
-
 ```
+
 **Search or extract a pattern more than once by using `g` flag**
 
 You can use the `g` flag to search or extract a pattern more than once.
-```
+
+```javascript
 let searchStr = "Try, Try, & Try Again";
 let matchRegex = /Try/g;
 searchStr.match(matchRegex);
 // Returns ["Try", "Try", "Try"]
-
 ```
 
 **Match using Wildcard Period** `.` 
 
 The wildcard character . will match any one character. 
-```
+
+```javascript
 let searchStr = "Try, Try, & Try Again until you Succeed, ";
 let matchRegex = /.ucceed/; 
 let result = matchRegex.test(searchStr);
 //Return Succeed
-	
 ```
 
 **Match using character classes**
 
 Character classes allow you to define a group of characters that you wish to match by placing them inside the square brackets `[`and `]`.
 
-```
+```javascript
 let sampleString = "This is just a try to learn regex expressions.";
 let vowelRegex = /[aeiou]/gi;
 let result = sampleString.match(vowelRegex);
 ```
 
 **Matching a range of characters by using a hyphen character** `-`
-```
+
+```javascript
 let quoteSample = "Automation does not make optimism obsolete.";
 let alphabetRegex = /[a-z]/gi; 
 let result = quoteSample.match(alphabetRegex); 
 ```
 **Return a collection of both numbers and letters extracted from a string**
 
-```
+```javascript
 let sampleString = "This is just a try to learn regex expressions having numbers and characters yf24rwrwdy2424 .";
 let mixedRegex = /[j-p1-3]/gi;
 let result = sampleString.match(mixedRegex);
@@ -84,7 +85,7 @@ let result = sampleString.match(mixedRegex);
 
 Place a caret character `^` after the opening bracket and before the characters you do not want to match. For example, `/[^aeiou]/gi` matches all characters that are not a vowel. 
 
-```
+```javascript
 let sampleString = "This is just a try to learn regex expressions.";
 let notVowelRegex = /[^aeiou]/gi;
 let result = sampleString.match(notVowelRegex);
@@ -94,7 +95,7 @@ let result = sampleString.match(notVowelRegex);
 
 You can match a letter or sequence of letters that occur one or more times by writing a regex that uses the `+` sign.
 
-```
+```javascript
 let searchString = "Mississauga";
 let matchRegex = /s+/; 
 let result = searchString.match(myRegex);
@@ -104,7 +105,7 @@ let result = searchString.match(myRegex);
 
 You can match a letter or sequence of letters that occurs zero or more times by writing a regex that uses the `*` sign.
 
-```
+```javascript
 let searchStr = "Wooooooooooah!";
 let matchRegex = /Wo*/; 
 let result = searchStr.match(matchRegex);
@@ -118,10 +119,11 @@ A lazy match finds the smallest possible part of the string that satisfies the 
 
 Note: The opposite is a greedy match that finds the longest possible part of a string that fits the regex pattern and returns it as a match. 
 
-```
+```javascript
 let searchStr = "<h1>Testing is fun</h1>";
-let matchRegex = /<.*?>/; // This will find <h1> begining tag instead of matching complete h1 tag statement.
+let matchRegex = /<.*?>/; 
 let result = searchStr.match(matchRegex);
+// This will find <h1> begining tag instead of matching complete h1 tag statement.
 ```
 
 ***
