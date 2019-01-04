@@ -112,6 +112,18 @@ let result = searchStr.match(matchRegex);
 
 ```
 
+**Find Characters with Lazy Matching**
+
+A lazy match finds the smallest possible part of the string that satisfies the regex pattern.  You can use the `?` character to perform lazy matching. 
+
+Note: The opposite is a greedy match that finds the longest possible part of a string that fits the regex pattern and returns it as a match. 
+
+```
+let searchStr = "<h1>Testing is fun</h1>";
+let matchRegex = /<.*?>/; // This will find <h1> begining tag instead of matching complete h1 tag statement.
+let result = searchStr.match(matchRegex);
+```
+
 ***
 
 ## Summary
