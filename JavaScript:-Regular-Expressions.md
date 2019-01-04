@@ -72,3 +72,10 @@ let quoteSample = "Automation does not make optimism obsolete.";
 let alphabetRegex = /[a-z]/gi; 
 let result = quoteSample.match(alphabetRegex); 
 ```
+**Return a collection of both numbers and letters extracted from a string**
+
+```
+let sampleString = "This is just a try to learn regex expressions having numbers and characters yf24rwrwdy2424 .";
+let mixedRegex = /[j-p1-3]/gi;
+let result = sampleString.match(mixedRegex);
+```
