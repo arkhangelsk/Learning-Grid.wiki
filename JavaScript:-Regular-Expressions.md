@@ -92,12 +92,24 @@ let result = sampleString.match(notVowelRegex);
 
 **Find matches when a letter or sequence of letters occurs one or more times in search string**
 
-You can match a letter or sequence of letters that occurs one or more times by writing a regex that uses the `+` sign.
+You can match a letter or sequence of letters that occur one or more times by writing a regex that uses the `+` sign.
 
 ```
 let searchString = "Mississauga";
 let matchRegex = /s+/; 
 let result = searchString.match(myRegex);
+```
+
+**Find matches when a letter or sequence of letters occurs zero or more times in search string**
+
+You can match a letter or sequence of letters that occurs zero or more times by writing a regex that uses the `*` sign.
+
+```
+let searchStr = "Wooooooooooah!";
+let matchRegex = /Wo*/; 
+let result = searchStr.match(matchRegex);
+//Returns Woooooooooo
+
 ```
 
 ***
