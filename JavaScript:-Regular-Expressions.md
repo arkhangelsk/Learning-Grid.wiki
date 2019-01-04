@@ -89,6 +89,17 @@ let sampleString = "This is just a try to learn regex expressions.";
 let notVowelRegex = /[^aeiou]/gi;
 let result = sampleString.match(notVowelRegex);
 ```
+
+**Find matches when a letter or sequence of letters occurs one or more times in search string**
+
+You can match a letter or sequence of letters that occurs one or more times by writing a regex that uses the `+` sign.
+
+```
+let searchString = "Mississauga";
+let matchRegex = /s+/; 
+let result = searchString.match(myRegex);
+```
+
 ***
 
 ## Summary
