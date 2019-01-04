@@ -57,6 +57,11 @@
 * [Keep Code Consistent Across Developers The Easy Way — With Prettier & ESLint](https://itnext.io/keep-code-consistent-across-developers-the-easy-way-with-prettier-eslint-60bb7e91b76c)
 
 ***
+## Tools for Testers
+* [Check your site’s speed and keep it fast! Google Page Speed tool](https://developers.google.com/speed/)
+* [Check if your site is mobile friendly by using Google Mobile Friendly test tool](https://search.google.com/test/mobile-friendly)
+
+***
 
 ## Test Automation
 
