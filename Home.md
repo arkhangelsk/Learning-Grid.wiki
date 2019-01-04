@@ -83,6 +83,7 @@
 ***
 
 * [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
+* [Front-end Performance Checklist](https://github.com/thedaviddias/Front-End-Performance-Checklist)
 
 ***
 
