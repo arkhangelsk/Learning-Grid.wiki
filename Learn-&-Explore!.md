@@ -4,3 +4,4 @@
 * [Computer Hope](https://www.computerhope.com/jargon.htm) - Computer terms, dictionary, and glossary
 * [Front End Design Check list](https://github.com/thedaviddias/Front-End-Design-Checklist) - The Design Checklist for Creative Web Designers and Patient Front-End Developers
 * [Resources for Front End Beginner](https://github.com/thedaviddias/Resources-Front-End-Beginner) - The most essential list of resources for Front-End beginners 
+* [Design Patterns for Humans](https://github.com/thedaviddias/design-patterns-for-humans) - Ultra-simplified explanation to design patterns!
