@@ -71,9 +71,15 @@
 * [SEOLint](https://www.npmjs.com/package/seolint)
 
 **Automated Performance Testing**
-* [Artillery](https://artillery.io/)
-* [Locust](https://blog.realkinetic.com/load-testing-with-locust-part-1-174040afdf23)
-* [K6](https://docs.k6.io/docs)
+
+* [Front-end Performance Checklist](https://github.com/thedaviddias/Front-End-Performance-Checklist)
+* **Tools:**
+
+    - [Artillery](https://artillery.io/) 
+
+    - [Locust](https://blog.realkinetic.com/load-testing-with-locust-part-1-174040afdf23)
+
+    - [K6](https://docs.k6.io/docs)
 
 ***
 
@@ -83,7 +89,6 @@
 ***
 
 * [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
-* [Front-end Performance Checklist](https://github.com/thedaviddias/Front-End-Performance-Checklist)
 
 ***
 
