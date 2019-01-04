@@ -69,6 +69,7 @@
 * [Automating accessibility testing with Selenium Webdriver and AxeCore](https://marmelab.com/blog/2018/02/22/accessibililty-testing-e2e.html)
 
 **Automated SEO Testing**
+* [SEO Checklist](https://github.com/thedaviddias/seo-checklist)
 * [SEOLint](https://www.npmjs.com/package/seolint)
 
 **Automated Performance Testing**
