@@ -89,3 +89,10 @@ let sampleString = "This is just a try to learn regex expressions.";
 let notVowelRegex = /[^aeiou]/gi;
 let result = sampleString.match(notVowelRegex);
 ```
+
+## Summary
+i : Ignores upper and lower case from search/match
+
+g : Retrieves multiple values; default is set to return the first match found.
+
+^ : Negates the matches for pattern following this flag
