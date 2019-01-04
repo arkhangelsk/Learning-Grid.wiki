@@ -123,5 +123,5 @@
 
 ***
 
-## Resources
+## More Resources
 * [Learn & Explore!](https://github.com/arkhangelsk/Learning-Grid/wiki/Learn-&-Explore!)
