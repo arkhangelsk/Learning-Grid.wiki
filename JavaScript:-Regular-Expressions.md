@@ -79,3 +79,13 @@ let sampleString = "This is just a try to learn regex expressions having numbers
 let mixedRegex = /[j-p1-3]/gi;
 let result = sampleString.match(mixedRegex);
 ```
+
+**Handling characters that you don't want to match (aka `negated character sets`)**
+
+Place a caret character `^` after the opening bracket and before the characters you do not want to match. For example, `/[^aeiou]/gi` matches all characters that are not a vowel. 
+
+```
+let sampleString = "This is just a try to learn regex expressions.";
+let notVowelRegex = /[^aeiou]/gi;
+let result = sampleString.match(notVowelRegex);
+```
