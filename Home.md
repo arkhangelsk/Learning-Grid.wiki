@@ -35,6 +35,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [JavaScript: Tools](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Tools)
 * [JavaScript: Utility Libraries](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Utility-Libraries)
 * [JavaScript: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Learning-Resources)
+* [JavaScript: Algorithms with ES6](https://github.com/pedronauck/algorithms-with-es6)
   
 
 ***
