@@ -74,13 +74,6 @@
 
 ***
 
-## Scratch Pad
-* [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
-* [Creating Documentation](https://github.com/arkhangelsk/Learning-Grid/wiki/Creating-Documentation)
-* [Data Science Beginner](https://alansimpson.me/datascience/beginner/)
-
-***
-
 ## Tools for Testers
 * [Check your site’s speed and keep it fast! Google Page Speed tool](https://developers.google.com/speed/)
 * [Check if your site is mobile friendly by using Google Mobile Friendly test tool](https://search.google.com/test/mobile-friendly)
@@ -120,6 +113,13 @@
 ***
 
 * [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
+
+***
+
+## Scratch Pad
+* [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
+* [Creating Documentation](https://github.com/arkhangelsk/Learning-Grid/wiki/Creating-Documentation)
+* [Data Science Beginner](https://alansimpson.me/datascience/beginner/)
 
 ***
 
