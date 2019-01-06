@@ -58,6 +58,11 @@
 
 ***
 
+## TypeScript
+* [Getting Started with TypeScript](https://glebbahmutov.com/blog/trying-typescript/)
+
+***
+
 ## Mac O/S
 * [Setting up your MAC Machine](https://github.com/arkhangelsk/Learning-Grid/wiki/Setting-up-you-mac-machine)
 * [Mac: Tips & Tricks](https://github.com/arkhangelsk/Learning-Grid/wiki/Tips-&-Tricks)
