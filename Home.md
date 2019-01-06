@@ -136,7 +136,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 ## Scratch Pad
 * [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
-* [Creating Documentation](https://github.com/arkhangelsk/Learning-Grid/wiki/Creating-Documentation)
+* [Creating Documentation](https://github.com/arkhangelsk/Learning-Grid/wiki/Creating-Technical-Documentation)
 * [Data Science Beginner](https://alansimpson.me/datascience/beginner/)
 
 ***
