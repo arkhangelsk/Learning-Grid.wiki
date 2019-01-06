@@ -2,7 +2,8 @@
 * [Git How to's](https://github.com/arkhangelsk/STT-Notes/wiki/Git-How-to's)
 * [Git commonly used commands](https://github.com/arkhangelsk/STT-Notes/wiki/Git-Common-Commands)
 * [Creating and Hosting a Personal Site on GitHub](http://jmcglone.com/guides/github-pages/)
-* [Deploy React to GitHub-Pages to create an amazing website!](https://codeburst.io/deploy-react-to-github-pages-to-create-an-amazing-website-42d8b09cd4d)
+* Medium Article: [Deploy React to GitHub-Pages to create an amazing website!](https://codeburst.io/deploy-react-to-github-pages-to-create-an-amazing-website-42d8b09cd4d)
+* Medium Article: [Deploying React Applications to Github Pages](https://medium.com/the-andela-way/how-to-deploy-your-react-application-to-github-pages-in-less-than-5-minutes-8c5f665a2d2a)
 
 ***
 
