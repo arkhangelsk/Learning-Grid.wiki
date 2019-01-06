@@ -3,6 +3,8 @@
 * [Git commonly used commands](https://github.com/arkhangelsk/STT-Notes/wiki/Git-Common-Commands)
 
 ### Github Pages
+* A guide by Thinkful - [A guide to using
+Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * Codecademy Article: [Deploying to GitHub Pages](https://www.codecademy.com/articles/f1-u3-github-pages)
 * Blog Post: [Creating and Hosting a Personal Site on GitHub](http://jmcglone.com/guides/github-pages/)
 * Article: [So you want to host your Single Page React App on GitHub Pages?](https://itnext.io/so-you-want-to-host-your-single-age-react-app-on-github-pages-a826ab01e48)
