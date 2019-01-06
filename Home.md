@@ -3,6 +3,7 @@
 * [Git commonly used commands](https://github.com/arkhangelsk/STT-Notes/wiki/Git-Common-Commands)
 
 ### Github Pages
+* Creating websites from your github repository - [Github Pages](https://pages.github.com/) 
 * A guide by Thinkful - [A guide to using
 Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * Codecademy Article: [Deploying to GitHub Pages](https://www.codecademy.com/articles/f1-u3-github-pages)
