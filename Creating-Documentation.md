@@ -6,6 +6,7 @@
 * [GitBook](https://www.gitbook.com/?t=1) - Creating documentation in book format
 * [Tested live documentation is a thing with MDX, Docz and Cypress](https://glebbahmutov.com/blog/tested-live-documentation/) - Using MDX, Docz & Cypress togather to create tested live documentation
 * [tui.editor](https://github.com/nhnent/tui.editor) - Markdown WYSIWYG Editor
+* [Deploying a React App to GitHub Pages](https://github.com/gitname/react-gh-pages)
 * [How to combine Web Components with Storybook](https://medium.com/storybookjs/how-to-combine-web-components-with-storybook-a-match-made-in-heaven-9d9939eedc76)
 
 ***
