@@ -85,6 +85,7 @@
 **Automated UI Testing**
 * [CodeceptJS](https://github.com/arkhangelsk/Learning-Grid/wiki/Codecept)
 * [Saucelabs](https://github.com/arkhangelsk/Learning-Grid/wiki/SauceLabs)
+* [Cypress](https://glebbahmutov.com/blog/should-i-start-with-cypress/)
 
 **Automated Accessibility Testing**
 * [Four Free Tools for Automated Accessibility Testing of Web Apps](https://spin.atomicobject.com/2017/05/30/web-app-accessibility-testing-tools/)
