@@ -8,6 +8,7 @@
 Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * Codecademy Article: [Deploying to GitHub Pages](https://www.codecademy.com/articles/f1-u3-github-pages)
 * Blog Post: [Creating and Hosting a Personal Site on GitHub](http://jmcglone.com/guides/github-pages/)
+* Blog Post: [Deploy a React App as a Github User Page with Yarn](https://dev.to/javascripterika/deploy-a-react-app-as-a-github-user-page-with-yarn-3fka)
 * Article: [So you want to host your Single Page React App on GitHub Pages?](https://itnext.io/so-you-want-to-host-your-single-age-react-app-on-github-pages-a826ab01e48)
 * Medium Article: [Deploy React to GitHub-Pages to create an amazing website!](https://codeburst.io/deploy-react-to-github-pages-to-create-an-amazing-website-42d8b09cd4d)
 * Medium Article: [Deploying React Applications to Github Pages](https://medium.com/the-andela-way/how-to-deploy-your-react-application-to-github-pages-in-less-than-5-minutes-8c5f665a2d2a)
