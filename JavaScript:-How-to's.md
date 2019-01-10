@@ -15,3 +15,6 @@
     endpoint: baseURI + path 
     }
 ```
+
+## Accessing Nested Objects in JavaScript
+* https://medium.com/javascript-inside/safely-accessing-deeply-nested-values-in-javascript-99bf72a0855a
