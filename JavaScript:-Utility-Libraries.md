@@ -6,3 +6,6 @@
 * [Why You shouldn’t use lodash anymore and use pure JavaScript instead](https://codeburst.io/why-you-shouldnt-use-lodash-anymore-and-use-pure-javascript-instead-c397df51a66)
 
 ***
+
+## Ramda
+* http://zetcode.com/javascript/ramda/
