@@ -9,3 +9,4 @@
 * [BestofJS.org](https://bestofjs.org)
 * [30 Day Vanilla JS Coding Challenge by Wes Bos](https://javascript30.com/)
 * [Learn JavaScript - Alan Simpson](https://alansimpson.me/javascript/videos/)
+* [Git Repo: Modern JS Cheat Sheet](https://github.com/mbeaudru/modern-js-cheatsheet)
