@@ -75,6 +75,9 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 ## TypeScript
 * [Getting Started with TypeScript](https://glebbahmutov.com/blog/trying-typescript/)
+* [Flow vs TypeScript](https://github.com/niieani/typescript-vs-flowtype)
+* [TypeScript Generics & Overloads](https://medium.com/@wittydeveloper/typescript-generics-and-overloads-999679d121cf)
+* [How & why: A guide to using TypeScript with React](https://blog.logrocket.com/how-why-a-guide-to-using-typescript-with-react-fffb76c61614)
 
 ***
 
