@@ -53,6 +53,13 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Working with Environment Variables in Node.JS](https://github.com/arkhangelsk/Learning-Grid/wiki/Working-with-Environment-Variables-in-Node.JS)
 
 ***
+## React (JavaScript Library)
+* [I am learning React – Part 1](https://softwaretestingtrends.com/blog/i-am-learning-react-part-1/)
+* [I am learning React – Part 2](https://softwaretestingtrends.com/blog/i-am-learning-react-part-2/)
+* [I am learning React – Part 3](https://softwaretestingtrends.com/blog/i-am-learning-react-part-3/)
+* [I am learning React – Part 4](https://softwaretestingtrends.com/blog/i-am-learning-react-part-4/)
+
+***
 
 ## REST API
 * [Learn REST: A RESTful Tutorial](https://restapitutorial.com/)
