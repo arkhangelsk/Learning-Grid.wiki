@@ -141,6 +141,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 **JavaScript Testing**
 * [An overview of javascript testing in 2018](https://medium.com/welldone-software/an-overview-of-javascript-testing-in-2018-f68950900bc3)
+* [Generating fake data by using JavaScript library: faker.js](http://zetcode.com/javascript/fakerjs/)
 
 ***
 
