@@ -28,6 +28,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [JavaScript: Modules](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Modules)
 * [Browser Compatibility Issues from new ES6 Syntax](https://github.com/arkhangelsk/Learning-Grid/wiki/Browser-Compatibility-Issues-from-new-ES6-Syntax)
 * [How to Convert ES6 into ES5 using Babel](https://github.com/arkhangelsk/Learning-Grid/wiki/How-to-Convert-ES6-into-ES5-using-Babel)
+* [Webpack Step by Step](https://github.com/mbeaudru/webpack-step-by-step)
 * [Guidelines for setting up JavaScript Projects](https://github.com/thedaviddias/project-guidelines)
 
 ***
