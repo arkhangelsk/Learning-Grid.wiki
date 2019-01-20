@@ -57,6 +57,10 @@ Quora: [What is docker?](https://www.quora.com/qemail/track_click?al_imp=eyJ0eXB
 
 Docker Learning Series:
 
+[Git Repo: Docker Cheat Sheet](https://github.com/wsargent/docker-cheat-sheet)
+
+[GIt Repo: Awesome Docker](https://github.com/veggiemonk/awesome-docker)
+
 [Docker Series — What is Docker?](https://medium.com/pintail-labs/docker-series-what-is-docker-9eddca88f434)
 
 [Docker Series — Starting your first container](https://medium.com/pintail-labs/docker-series-starting-your-first-container-92dfd1dc859)
