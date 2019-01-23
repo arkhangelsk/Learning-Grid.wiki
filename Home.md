@@ -118,7 +118,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Saucelabs](https://github.com/arkhangelsk/Learning-Grid/wiki/SauceLabs)
 * [Cypress](https://glebbahmutov.com/blog/should-i-start-with-cypress/)
 
-**Automated API Testing
+**Automated API Testing**
 * [API Testing Basics](https://github.com/arkhangelsk/Learning-Grid/wiki/API-Testing-Basics)
 
 **Automated Accessibility Testing**
