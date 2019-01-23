@@ -119,7 +119,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Cypress](https://glebbahmutov.com/blog/should-i-start-with-cypress/)
 
 **Automated API Testing
-* [API Testing Basics]()
+* [API Testing Basics](https://github.com/arkhangelsk/Learning-Grid/wiki/API-Testing-Basics)
 
 **Automated Accessibility Testing**
 * [Four Free Tools for Automated Accessibility Testing of Web Apps](https://spin.atomicobject.com/2017/05/30/web-app-accessibility-testing-tools/)
