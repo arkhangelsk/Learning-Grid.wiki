@@ -60,10 +60,10 @@ An API Contract provides details about how the API is designed. The most commo
 Note that POISED is not always linear and usually there are interdependences.
 
 ## Resources:
-**Course offered by Amber Race on https://testautomationu.applitools.com
+* Course offered by Amber Race on https://testautomationu.applitools.com
 
-**Restful Booker: **An API playground created by Mark Winteringham for those wanting to learn more about API testing and tools. Check out: https://restful-booker.herokuapp.com/
+* Restful Booker: An API playground created by Mark Winteringham for those wanting to learn more about API testing and tools. Check out: https://restful-booker.herokuapp.com/
 
-Git Repo: https://github.com/ambertests/explore-with-postman
+* Git Repo: https://github.com/ambertests/explore-with-postman
 
-Git Repo: Danny Dainton's Postman Resources
+* Git Repo: Danny Dainton's Postman Resources
