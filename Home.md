@@ -81,6 +81,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 ***
 
 ## TypeScript
+* [Understanding Static Vs. Dynamic Typing](https://hackernoon.com/i-finally-understand-static-vs-dynamic-typing-and-you-will-too-ad0c2bd0acc7) 
 * [Getting Started with TypeScript](https://glebbahmutov.com/blog/trying-typescript/)
 * [Flow vs TypeScript](https://github.com/niieani/typescript-vs-flowtype)
 * [TypeScript Generics & Overloads](https://medium.com/@wittydeveloper/typescript-generics-and-overloads-999679d121cf)
