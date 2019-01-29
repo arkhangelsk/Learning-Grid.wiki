@@ -51,6 +51,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Making an HTTP Request in NodeJS](https://github.com/arkhangelsk/STT-Notes/wiki/Making-an-HTTP-Request-or-REST-API-call-in-Node-JS)
 * [NPM Tips & Tricks](https://blog.usejournal.com/npm-tips-and-tricks-c96356fd1b12)
 * [Working with Environment Variables in Node.JS](https://github.com/arkhangelsk/Learning-Grid/wiki/Working-with-Environment-Variables-in-Node.JS)
+* [Requiring modules in Node.js: Everything you need to know](https://medium.freecodecamp.org/requiring-modules-in-node-js-everything-you-need-to-know-e7fbd119be8)
 
 ***
 ## React (JavaScript Library)
