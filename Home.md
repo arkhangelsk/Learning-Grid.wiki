@@ -52,6 +52,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [NPM Tips & Tricks](https://blog.usejournal.com/npm-tips-and-tricks-c96356fd1b12)
 * [Working with Environment Variables in Node.JS](https://github.com/arkhangelsk/Learning-Grid/wiki/Working-with-Environment-Variables-in-Node.JS)
 * [Requiring modules in Node.js: Everything you need to know](https://medium.freecodecamp.org/requiring-modules-in-node-js-everything-you-need-to-know-e7fbd119be8)
+* [The definitive Node.js handbook](https://medium.freecodecamp.org/the-definitive-node-js-handbook-6912378afc6e)
 
 ***
 ## React (JavaScript Library)
