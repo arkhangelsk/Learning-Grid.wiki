@@ -11,3 +11,6 @@
 * [Learn JavaScript - Alan Simpson](https://alansimpson.me/javascript/videos/)
 * [Git Repo: Modern JS Cheat Sheet](https://github.com/mbeaudru/modern-js-cheatsheet)
 * [33 JS Concepts](https://github.com/leonardomso/33-js-concepts)
+
+### YouTube Videos
+* [Testing JavaScript Applications Workshop by Kent C Dodds](https://www.youtube.com/watch?v=DdqiXcYDv-8&t=5s)
