@@ -62,6 +62,9 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [I am learning React – Part 4](https://softwaretestingtrends.com/blog/i-am-learning-react-part-4/)
 
 ***
+## Redux
+* [Learn Redux](https://learnredux.com/)
+
 
 ## REST API
 * [Learn REST: A RESTful Tutorial](https://restapitutorial.com/)
