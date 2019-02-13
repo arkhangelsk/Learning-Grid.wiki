@@ -65,7 +65,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 ## Redux
 * [Learn Redux](https://learnredux.com/)
 
-
+***
 ## REST API
 * [Learn REST: A RESTful Tutorial](https://restapitutorial.com/)
 * [Free Public RESTful JSON APIs](https://github.com/arkhangelsk/STT-Notes/wiki/Free-Public-RESTful-JSON-APIs)
