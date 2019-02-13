@@ -157,6 +157,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Generating fake data by using JavaScript library: faker.js](http://zetcode.com/javascript/fakerjs/)
 * [Node.js & JavaScript Testing Best Practices (2019)](https://medium.com/@me_37286/yoni-goldberg-javascript-nodejs-testing-best-practices-2b98924c9347)
 * [Checklist: Best Practices of Node.JS Error Handling (2018)](https://goldbergyoni.com/checklist-best-practices-of-node-js-error-handling/)
+* [React Testing Library](https://testing-library.com/react)
 
 ***
 
