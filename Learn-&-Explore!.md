@@ -7,4 +7,4 @@
 * [Resources for Front End Beginner](https://github.com/thedaviddias/Resources-Front-End-Beginner) - The most essential list of resources for Front-End beginners 
 * [Frontend Dev Bookmarks](https://github.com/pedronauck/frontend-dev-bookmarks) - Manually curated collection of resources for frontend web developers.
 * [Design Patterns for Humans](https://github.com/thedaviddias/design-patterns-for-humans) - Ultra-simplified explanation to design patterns!
-* [Level Up Tutorials - Focused video tutorials for web developers and designers](https://github.com/leveluptuts)
+* [Level Up Tutorials](https://github.com/leveluptuts) - Focused video tutorials for web developers and designers
