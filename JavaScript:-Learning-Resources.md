@@ -14,3 +14,6 @@
 
 ### YouTube Videos
 * [Testing JavaScript Applications Workshop by Kent C Dodds](https://www.youtube.com/watch?v=DdqiXcYDv-8&t=5s)
+
+### Git Repos
+* [EggHead.io](https://github.com/eggheadio-projects)
