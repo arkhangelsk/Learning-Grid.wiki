@@ -9,11 +9,13 @@
 * [BestofJS.org](https://bestofjs.org)
 * [30 Day Vanilla JS Coding Challenge by Wes Bos](https://javascript30.com/)
 * [Learn JavaScript - Alan Simpson](https://alansimpson.me/javascript/videos/)
-* [Git Repo: Modern JS Cheat Sheet](https://github.com/mbeaudru/modern-js-cheatsheet)
-* [33 JS Concepts](https://github.com/leonardomso/33-js-concepts)
+* [Workshops by Kent C. Dodds](https://kentcdodds.com/workshops/)
+
 
 ### YouTube Videos
 * [Testing JavaScript Applications Workshop by Kent C Dodds](https://www.youtube.com/watch?v=DdqiXcYDv-8&t=5s)
 
 ### Git Repos
 * [EggHead.io](https://github.com/eggheadio-projects)
+* [Git Repo: Modern JS Cheat Sheet](https://github.com/mbeaudru/modern-js-cheatsheet)
+* [33 JS Concepts](https://github.com/leonardomso/33-js-concepts)
