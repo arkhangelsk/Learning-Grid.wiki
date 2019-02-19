@@ -58,6 +58,11 @@ This file:
 * Manages dependencies of your project
 * Contains scripts that help in generating builds, running tests and some other stuff
 
+All package.json requires:
+
+* "name" - It must be all in lower case and contain no spaces
+* "vesrion" - This uses semantic versioining. 
+
 Run the command `npm install` to install dependencies from an existing project using Package.JSON
 
 **Adding dependencies to Package.JSON**
@@ -77,9 +82,9 @@ npm help install //to check help for npm install command
 
 **Installing npm packages locally or globally**
 
-`npm install packagename` //installs locally. The command will be available to run from the folder where it is installed.
+`npm install packagename //installs locally`. The command will be available to run from the folder where it is installed.
 
-`npm install -g packagename` //installs globally.The command will be available to run from anywhere.
+`npm install -g packagename //installs globally`.The command will be available to run from anywhere.
 
 npm packages can be installed locally or globally.
 
