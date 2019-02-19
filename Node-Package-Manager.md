@@ -11,7 +11,6 @@ npm install package-name@latest
 This command will install the specific version of given package-name
 ```
 npm install package-name@version
-e.g:
 npm install jest@18.1.0
 ```
 This command will remove or uninstall the package-name from node_modules & package.json
