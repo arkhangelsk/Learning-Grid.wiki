@@ -24,15 +24,19 @@ This command will show all outdated packages in the current folder.
 ```
 npm outdated
 ```
-This command will update the outdated packages in current folder
+This command will update the outdated packages in the current folder
 ```
 npm update
 ```
-This command will install latest version of given package-name
+This command will update the specific packages in the current folder
+```
+npm update jest
+```
+This command will install the latest version of given package-name
 ```
 npm install package-name@latest
 ```
-This command will install the specic version of given package-name
+This command will install the specific version of given package-name
 ```
 npm install package-name@version
 e.g:
@@ -61,7 +65,7 @@ This file:
 All package.json requires:
 
 * "name" - It must be all in lower case and contain no spaces
-* "vesrion" - This uses semantic versioining. 
+* "version" - This uses semantic versioning. 
 
 Run the command `npm install` to install dependencies from an existing project using Package.JSON
 
@@ -73,11 +77,11 @@ npm install packagename --save //install as devDependency
 Note: As of npm 5.0.0, installed modules are added as a dependency by default, so the --save option is no longer needed. 
 
 ```
-npm install -D packagename //install as dependency
+npm install -D packagename //install as a dependency
 ```
 
 ```
-npm help install //to check help for npm install command
+npm help install //to check the help for npm install command
 ```
 
 **Installing npm packages locally or globally**
@@ -90,7 +94,7 @@ npm packages can be installed locally or globally.
 
 ## Package-lock.JSON
 
-* Automatically generated for any operations where npm modifies either the node_modules tree, or package.json.
+* Automatically generated for any operations where npm modifies either the node_modules tree or package.json.
 * As the package-lock specifies a version, location and integrity hash for every module and each of its dependencies, the install it creates will be the same, every single time. 
 
 **References:**
