@@ -4,6 +4,16 @@ This command will install the package-name & add to the package.json
 ```
 npm install package-name
 ``` 
+This command will install the latest version of given package-name
+```
+npm install package-name@latest
+```
+This command will install the specific version of given package-name
+```
+npm install package-name@version
+e.g:
+npm install jest@18.1.0
+```
 This command will remove or uninstall the package-name from node_modules & package.json
 ```
 npm uninstall package-name
@@ -39,16 +49,6 @@ npm update -g
 This command will update the specific packages in the current folder
 ```
 npm update jest
-```
-This command will install the latest version of given package-name
-```
-npm install package-name@latest
-```
-This command will install the specific version of given package-name
-```
-npm install package-name@version
-e.g:
-npm install jest@18.1.0
 ```
 
 ## npm run scripts:
