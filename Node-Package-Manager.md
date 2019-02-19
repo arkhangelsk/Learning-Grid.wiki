@@ -23,7 +23,7 @@ npm help
 ```
 This command will print all top-level installed packages and their dependencies in a tree structure.
 ```
-npm ls
+npm list
 ```
 This command will show all the information about the given package-name 
 ```
@@ -56,6 +56,18 @@ This command will provide information on how npm handles the "scripts" field
 ```
 npm help npm-scripts
 ```
+
+##Aliases
+
+npm uses a number of aliases for common commands:
+
+`i` is an alias for `install`
+
+`un` is an alias for `uninstall`
+
+`up` is an alias for `update`
+
+`ls` is an alias for `list`
 
 ## Package.JSON
 
