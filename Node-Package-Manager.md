@@ -24,9 +24,17 @@ This command will show all outdated packages in the current folder.
 ```
 npm outdated
 ```
+This command will show all globally installed outdated packages.
+```
+npm outdated -g
+```
 This command will update the outdated packages in the current folder
 ```
 npm update
+```
+This command will update the globally installed outdated packages
+```
+npm update -g
 ```
 This command will update the specific packages in the current folder
 ```
