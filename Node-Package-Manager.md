@@ -57,7 +57,7 @@ This command will provide information on how npm handles the "scripts" field
 npm help npm-scripts
 ```
 
-##Aliases
+## Aliases
 
 npm uses a number of aliases for common commands:
 
