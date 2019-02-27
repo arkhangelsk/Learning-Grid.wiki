@@ -118,6 +118,12 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 ***
 
+## Agile Testing
+
+* [How Agile is your testing](http://www.growingagile.co.za/2015/10/assessment-how-agile-is-your-testing/)
+
+***
+
 ## Test Automation
 
 **Automated UI Testing**
