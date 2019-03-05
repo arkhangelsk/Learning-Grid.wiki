@@ -180,6 +180,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
 * [Creating Technical Documentation](https://github.com/arkhangelsk/Learning-Grid/wiki/Creating-Technical-Documentation)
 * [Data Science Beginner](https://alansimpson.me/datascience/beginner/)
+* [An open source machine learning framework for everyone](https://www.tensorflow.org/)
 
 ***
 
