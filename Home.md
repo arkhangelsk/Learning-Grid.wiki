@@ -1,6 +1,7 @@
 ## Git & Github
 * [Git How to's](https://github.com/arkhangelsk/STT-Notes/wiki/Git-How-to's)
 * [Git commonly used commands](https://github.com/arkhangelsk/STT-Notes/wiki/Git-Common-Commands)
+* [Github Issue & PR Template Generator](https://www.talater.com/open-source-templates/#/)
 
 ### Github Pages
 * Creating websites from your github repository - [Github Pages](https://pages.github.com/) 
