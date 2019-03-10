@@ -174,6 +174,11 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 ***
 
+**Visual Regression Testing
+* [Differencify](https://github.com/NimaSoroush/differencify)
+
+***
+
 * [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
 
 ***
