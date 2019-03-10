@@ -8,3 +8,6 @@
 * [Frontend Dev Bookmarks](https://github.com/pedronauck/frontend-dev-bookmarks) - Manually curated collection of resources for frontend web developers.
 * [Design Patterns for Humans](https://github.com/thedaviddias/design-patterns-for-humans) - Ultra-simplified explanation to design patterns!
 * [Level Up Tutorials](https://github.com/leveluptuts) - Focused video tutorials for web developers and designers
+
+## Fun Time
+* [CommitStrip](http://www.commitstrip.com/en/)
