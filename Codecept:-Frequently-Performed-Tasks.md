@@ -10,3 +10,6 @@ TARGET_ENV=prod ./node_modules/.bin/codeceptjs run  tests/restServiceTest.js  --
 //How to use in code
 const apidata = require(`../data/data-${process.env.TARGET_ENV}`);
 ```
+## Debugging CodeceptJS Code
+
+`pause()` and Puppeteer’s `show: true` provide a real-time visual debugging environment.
