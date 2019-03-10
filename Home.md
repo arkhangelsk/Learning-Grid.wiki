@@ -161,6 +161,12 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * **Resources:**
 
     - [A Twitter thread of performance tips(practices and tooling recommendations)](https://twitter.com/joaocunha/status/1087523688013053953?s=19)
+
+***
+
+**Visual Regression Testing**
+* [Differencify](https://github.com/NimaSoroush/differencify)
+
 ***
 
 **JavaScript Testing**
@@ -171,11 +177,6 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Checklist: Best Practices of Node.JS Error Handling (2018)](https://goldbergyoni.com/checklist-best-practices-of-node-js-error-handling/)
 * [React Testing Library](https://testing-library.com/react)
 * [Testing React: An overview](https://medium.com/dailyjs/testing-react-an-overview-56204839cbad)
-
-***
-
-**Visual Regression Testing
-* [Differencify](https://github.com/NimaSoroush/differencify)
 
 ***
 
