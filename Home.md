@@ -175,6 +175,9 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Generating fake data by using JavaScript library: faker.js](http://zetcode.com/javascript/fakerjs/)
 * [Node.js & JavaScript Testing Best Practices (2019)](https://medium.com/@me_37286/yoni-goldberg-javascript-nodejs-testing-best-practices-2b98924c9347)
 * [Checklist: Best Practices of Node.JS Error Handling (2018)](https://goldbergyoni.com/checklist-best-practices-of-node-js-error-handling/)
+
+**React Testing**
+* [Making your UI tests resilient to change](https://kentcdodds.com/blog/making-your-ui-tests-resilient-to-change)
 * [React Testing Library](https://testing-library.com/react)
 * [Testing React: An overview](https://medium.com/dailyjs/testing-react-an-overview-56204839cbad)
 * [Medium Article: Components testing in React: what and how to test with Jest and Enzyme.](https://medium.freecodecamp.org/components-testing-in-react-what-and-how-to-test-with-jest-and-enzyme-7c1cace99de5)
