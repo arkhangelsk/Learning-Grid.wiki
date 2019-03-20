@@ -177,6 +177,8 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Checklist: Best Practices of Node.JS Error Handling (2018)](https://goldbergyoni.com/checklist-best-practices-of-node-js-error-handling/)
 * [React Testing Library](https://testing-library.com/react)
 * [Testing React: An overview](https://medium.com/dailyjs/testing-react-an-overview-56204839cbad)
+* [Medium Article: Components testing in React: what and how to test with Jest and Enzyme.](https://medium.freecodecamp.org/components-testing-in-react-what-and-how-to-test-with-jest-and-enzyme-7c1cace99de5)
+* [Medium Article: The Right Way to Test React Components](https://medium.freecodecamp.org/the-right-way-to-test-react-components-548a4736ab22)
 
 ***
 
