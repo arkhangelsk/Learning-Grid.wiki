@@ -113,6 +113,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 ***
 
 ## Tools for Testers
+* [Test Heuristics Cheat Sheet](http://testobsessed.com/wp-content/uploads/2011/04/testheuristicscheatsheetv1.pdf)
 * [Check your site’s speed and keep it fast! Google Page Speed tool](https://developers.google.com/speed/)
 * [Check if your site is mobile friendly by using Google Mobile Friendly test tool](https://search.google.com/test/mobile-friendly)
 * [Top 9 FREE Application Performance Monitoring (APM) Tools](https://www.joecolantonio.com/apm/)
