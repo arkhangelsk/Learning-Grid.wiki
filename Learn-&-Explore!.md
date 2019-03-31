@@ -9,6 +9,7 @@
 * [Design Patterns for Humans](https://github.com/thedaviddias/design-patterns-for-humans) - Ultra-simplified explanation to design patterns!
 * [Level Up Tutorials](https://github.com/leveluptuts) - Focused video tutorials for web developers and designers
 * [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
+* [Hackr.io](https://hackr.io/)
 
 ## Fun Time
 * [CommitStrip](http://www.commitstrip.com/en/)
