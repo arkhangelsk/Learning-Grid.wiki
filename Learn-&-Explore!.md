@@ -11,7 +11,7 @@
 * [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 * [Hackr.io](https://hackr.io/)
 * [Made with Code by Google](https://www.madewithcode.com/)
-* [CS First by Google](https://csfirst.withgoogle.com/s/en/teachers)
+* [CS First by Google](https://csfirst.withgoogle.com/s/en/home)
 
 ## Fun Time
 * [CommitStrip](http://www.commitstrip.com/en/)
