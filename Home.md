@@ -196,7 +196,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Ace Your Next Job Interview: Answers to Technical Interview Questions
 ](https://angiejones.tech/technical-interviews-for-automation-engineers/)
 * [Book: Cracking the Coding Interview by Gayle Laakmann McDowell](http://www.crackingthecodinginterview.com/)
-* [HackerRank](https://www.hackerrank.com/) - Practice your coding questions
+* [HackerRank - Practice your coding questions](https://www.hackerrank.com/) 
 ***
 ## Scratch Pad
 * [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
