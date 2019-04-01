@@ -33,8 +33,6 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Guidelines for setting up JavaScript Projects](https://github.com/thedaviddias/project-guidelines)
 
 ***
-* [What is a Linter?](https://github.com/arkhangelsk/Learning-Grid/wiki/What-is-a-linter%3F)
-***
 
 * [JavaScript: How to's](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-How-to's)
 * [JavaScript: Tools](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Tools)
@@ -42,6 +40,8 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [JavaScript: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Learning-Resources)
 * [JavaScript: Algorithms with ES6](https://github.com/pedronauck/algorithms-with-es6)
   
+***
+* [What is a Linter?](https://github.com/arkhangelsk/Learning-Grid/wiki/What-is-a-linter%3F)
 
 ***
 
