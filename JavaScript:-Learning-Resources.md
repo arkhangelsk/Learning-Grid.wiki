@@ -10,6 +10,7 @@
 * [30 Day Vanilla JS Coding Challenge by Wes Bos](https://javascript30.com/)
 * [Learn JavaScript - Alan Simpson](https://alansimpson.me/javascript/videos/)
 * [Workshops by Kent C. Dodds](https://kentcdodds.com/workshops/)
+* [Slides: Kent C. Dodds](https://slides.com/kentcdodds/testing-workshop#/)
 * [Free Community Resources by eggdead.io](https://egghead.io/community/resources)
 
 
