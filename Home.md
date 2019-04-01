@@ -195,6 +195,9 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 ## Interview Preparation for AUtomation Developer Position
 * [Ace Your Next Job Interview: Answers to Technical Interview Questions
 ](https://angiejones.tech/technical-interviews-for-automation-engineers/)
+* [Automation Pyramid](http://www.mountaingoatsoftware.com/blog/the-forgotten-layer-of-the-test-automation-pyramid)
+* [RESTful API Methods and Return Codes](https://www.restapitutorial.com/lessons/httpmethods.html)
+* [Firebug, You're Fired](http://angiejones.tech/firebug-youre-fired/)
 * [Book: Cracking the Coding Interview by Gayle Laakmann McDowell](http://www.crackingthecodinginterview.com/)
 * [HackerRank - Practice your coding questions](https://www.hackerrank.com/) 
 
