@@ -63,7 +63,9 @@ ESLint also includes a recommended configuration which can be used with most cod
 
 **Popular Shareable Configs:**
 
-`eslint-config-airbnb` - The Airbnb JavaScript and React Style Guide 
+`eslint-config-airbnb` - The Airbnb JavaScript and React Style Guide
+
 `eslint-config-standard` - JavaScript Standard Style 
+
 `eslint-config-google` - Google javaScript Style Guide
 
