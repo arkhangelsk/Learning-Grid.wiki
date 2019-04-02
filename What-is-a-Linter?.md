@@ -44,7 +44,7 @@ module.exports = {
 
 **Shareable Configs:**
 
-Instead of creating a config file from scratch, ESLint allows the ability to extend an existing ESLint configuration file. These are known as **Shareable Configs** that is just an npm package that exports an ESLint configuration object. The name of the package must begin with eslint-config- then the name of the configuration. Shareable Configurations can be published on npm or shared with others. 
+Instead of creating a config file from scratch, ESLint allows the ability to extend an existing ESLint configuration file. These are known as **Shareable Configs** that is just an npm package that exports an ESLint configuration object. Shareable Configurations can be published on npm or shared with others. The name of the package must begin with eslint-config- then the name of the configuration. 
 
 **How to use Shareable Configs:** 
 1. Add the package to the development dependencies of the project and install it.  For example, extends ESLint config myconfig.
