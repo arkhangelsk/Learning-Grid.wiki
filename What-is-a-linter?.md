@@ -11,11 +11,15 @@
 npm install -g eslint
 ```
 
-**Configure ESLint:
-The config file allows defining what features and rules we want to use. Create a config file by running below command:
+**Configure ESLint:**
+The config file allows defining what features and rules we want to use. There are three formats of config files supported by ESLint i.e. JavaScript, JSON, YAML. The name of the config file is .eslintrc.*
 
-```eslint --init```
+Create a config file by running below command:
 
+```
+eslint --init
+```
+This will create a file in our root folder named .eslintrc.json
 
 
 
