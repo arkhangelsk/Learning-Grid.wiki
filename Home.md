@@ -41,7 +41,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [JavaScript: Algorithms with ES6](https://github.com/pedronauck/algorithms-with-es6)
   
 ***
-* [What is a Linter?](https://github.com/arkhangelsk/Learning-Grid/wiki/What-is-a-linter%3F)
+* [Fixing Code Errors with Linting](https://github.com/arkhangelsk/Learning-Grid/wiki/Fixing-Code-Errors-with-Linting)
 
 ***
 
