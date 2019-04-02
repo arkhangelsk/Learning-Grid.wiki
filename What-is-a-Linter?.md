@@ -56,3 +56,7 @@ Instead of creating a config file from scratch, ESLint allows the ability to ext
 extends: "airbnb-base" 
 ```
 
+ESLint also includes a recommended configuration which can be used with most code bases.
+```
+ extends: "eslint:recommended"
+```
