@@ -114,6 +114,11 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 ***
 
+***
+
+## Mocks & Stubs
+* [TestDouble by Gerard Meszaros](http://xunitpatterns.com/Test%20Double.html)
+
 ## Tools for Testers
 * [Test Heuristics Cheat Sheet](http://testobsessed.com/wp-content/uploads/2011/04/testheuristicscheatsheetv1.pdf)
 * [Check your site’s speed and keep it fast! Google Page Speed tool](https://developers.google.com/speed/)
