@@ -114,6 +114,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 ***
 ## Mocks & Stubs
 * [TestDouble by Gerard Meszaros](http://xunitpatterns.com/Test%20Double.html)
+* [What is the difference between a stub, a mock and a virtual service?](https://www.linkedin.com/pulse/what-difference-between-stub-mock-virtual-service-wojciech-bulaty/)
 
 ***
 ## Tools for Testers
