@@ -1,8 +1,8 @@
 [Test Automation University](https://testautomationu.applitools.com/)
 
-[Test Automation University - Webinar by Angie Jones](https://applitools.com/blog/test-automation-u-sneak-peek-with-angie-jones)
-
 [Learning Resources by UltimateQA](https://www.ultimateqa.com/resources/)
+
+[Perfecto University](http://perfecto.litmos.com/online-courses)
 
 [JavaScript, NodeJS & other notes by Flavio](https://flaviocopes.com/)
 
