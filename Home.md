@@ -129,6 +129,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 ## QA & Testing in DevOps
 * [Testing in DevOps](https://www.testingexcellence.com/testing-in-devops/)
+* [Blog: Testing In DevOps by Lisa Crispin](https://testingindevops.org/)
 
 ***
 
