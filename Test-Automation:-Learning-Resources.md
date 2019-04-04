@@ -7,3 +7,6 @@
 [JavaScript, NodeJS & other notes by Flavio](https://flaviocopes.com/)
 
 [Book: Automate the Boring Stuff](https://automatetheboringstuff.com/)
+
+[Article by Nikolay Advolodkin](Are You Aware of the Best Automation Testing Patterns and How They are Affecting Automation?
+)
