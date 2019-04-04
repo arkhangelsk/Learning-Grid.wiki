@@ -8,4 +8,4 @@
 
 [Book: Automate the Boring Stuff](https://automatetheboringstuff.com/)
 
-[Are You Aware of the Best Automation Testing Patterns and How They are Affecting Automation?](https://www.ultimateqa.com/automation-patterns-antipatterns/?utm_sq=g046j7137i&utm_source=LinkedIn&utm_medium=social&utm_campaign=NikolayAdvolodkin&utm_content=OwnBlogPosts) - Article by Nikolay Advolodkin
+[Are You Aware of the Best Automation Testing Patterns and How They are Affecting Automation?](https://www.ultimateqa.com/automation-patterns-antipatterns/?utm_sq=g046j7137i&utm_source=LinkedIn&utm_medium=social&utm_campaign=NikolayAdvolodkin&utm_content=OwnBlogPosts)
