@@ -6,6 +6,8 @@
 
 [JavaScript, NodeJS & other notes by Flavio](https://flaviocopes.com/)
 
-[Book: Automate the Boring Stuff](https://automatetheboringstuff.com/)
+## Books: 
+[Automate the Boring Stuff](https://automatetheboringstuff.com/)
 
+## Articles: 
 [Are You Aware of the Best Automation Testing Patterns and How They are Affecting Automation?](https://www.ultimateqa.com/automation-patterns-antipatterns/?utm_sq=g046j7137i&utm_source=LinkedIn&utm_medium=social&utm_campaign=NikolayAdvolodkin&utm_content=OwnBlogPosts)
