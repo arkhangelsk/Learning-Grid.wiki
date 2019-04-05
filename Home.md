@@ -201,7 +201,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
 
 ***
-## Test on Multi-browser/devices:
+## Testing on Multi-browser/devices:
 * [BrowserSync](https://www.browsersync.io/)
 * [BrowserSynch – Synchronize Mobile Testing On Multiple Devices](https://www.testingexcellence.com/browsersynch-synchronize-mobile-testing-on-multiple-devices/)
 
