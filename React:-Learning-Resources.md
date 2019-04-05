@@ -13,7 +13,7 @@
 * [State & Lifecycle](https://reactjs.org/docs/state-and-lifecycle.html)
 * [Components & Props](https://reactjs.org/docs/components-and-props.html)
 * [Lists & Keys](https://reactjs.org/docs/lists-and-keys.html)
-* [Virtual DOM](https://evilmartians.com/chronicles/optimizing-react-virtual-dom-explained)
+* [Optimizing React Virtual DOM Explained](https://evilmartians.com/chronicles/optimizing-react-virtual-dom-explained)
 * Shallow Rendering
 * Snapshot Testing
 * Testing Component State
