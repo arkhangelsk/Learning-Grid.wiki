@@ -19,7 +19,7 @@
 * Testing Component State
 
 ## Videos:
-* [https://www.youtube.com/watch?v=sBws8MSXN7A](React JS Crash Course - 2019)
+* [React JS Crash Course - 2019](https://www.youtube.com/watch?v=sBws8MSXN7A])
 
 ## GitHub
 * [Demo React App](https://github.com/iAdramelk/optimizing-react-demo)
