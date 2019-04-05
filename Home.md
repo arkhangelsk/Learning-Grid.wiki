@@ -135,6 +135,11 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Blog: Testing In DevOps by Lisa Crispin](https://testingindevops.org/)
 
 ***
+### Big O Notation
+* [A beginner's guide to Big O notation](https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/)
+* [Know Thy Complexities!](http://bigocheatsheet.com/)
+* [Big-O Cheat Sheet](https://www.packtpub.com/sites/default/files/downloads/4874OS_Appendix_Big_O_Cheat_Sheet.pdf)
+***
 
 ## Test Automation
 
@@ -193,12 +198,13 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Blog Post: Testing React Components](https://www.valentinog.com/blog/testing-react/)
 
 ***
+* [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
+
+***
 ## Test on Multi-browser/devices:
 * [BrowserSync](https://www.browsersync.io/)
 * [BrowserSynch – Synchronize Mobile Testing On Multiple Devices](https://www.testingexcellence.com/browsersynch-synchronize-mobile-testing-on-multiple-devices/)
-***
 
-* [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
 
 ***
 ## Interview Preparation - Automation Developer
@@ -210,11 +216,6 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Book: Cracking the Coding Interview by Gayle Laakmann McDowell](http://www.crackingthecodinginterview.com/)
 * [HackerRank - Practice your coding questions](https://www.hackerrank.com/) 
 
-***
-### Big O Notation
-* [A beginner's guide to Big O notation](https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/)
-* [Know Thy Complexities!](http://bigocheatsheet.com/)
-* [Big-O Cheat Sheet](https://www.packtpub.com/sites/default/files/downloads/4874OS_Appendix_Big_O_Cheat_Sheet.pdf)
 ***
 ## Scratch Pad
 * [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
