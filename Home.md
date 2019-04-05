@@ -196,7 +196,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Medium Article: Components testing in React: what and how to test with Jest and Enzyme.](https://medium.freecodecamp.org/components-testing-in-react-what-and-how-to-test-with-jest-and-enzyme-7c1cace99de5)
 * [Medium Article: The Right Way to Test React Components](https://medium.freecodecamp.org/the-right-way-to-test-react-components-548a4736ab22)
 * [Blog Post: Testing React Components](https://www.valentinog.com/blog/testing-react/)
-* [Why I Never Use Shallow Rendering
+* [Blog Post: Why I Never Use Shallow Rendering
 ](https://kentcdodds.com/blog/why-i-never-use-shallow-rendering)
 
 ***
