@@ -17,3 +17,6 @@
 * Shallow Rendering
 * Snapshot Testing
 * Testing Component State
+
+## GitHub
+* [Demo React App](https://github.com/iAdramelk/optimizing-react-demo)
