@@ -193,6 +193,10 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Blog Post: Testing React Components](https://www.valentinog.com/blog/testing-react/)
 
 ***
+## Test on Multi-browser/devices:
+* [BrowserSync](https://www.browsersync.io/)
+* [BrowserSynch – Synchronize Mobile Testing On Multiple Devices](https://www.testingexcellence.com/browsersynch-synchronize-mobile-testing-on-multiple-devices/)
+***
 
 * [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
 
