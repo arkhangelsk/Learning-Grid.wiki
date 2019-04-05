@@ -6,3 +6,6 @@
 
 ## Concepts:
 * [Virtual DOM](https://evilmartians.com/chronicles/optimizing-react-virtual-dom-explained)
+* Shallow Rendering
+* Snapshot Testing
+* Testing Component State
