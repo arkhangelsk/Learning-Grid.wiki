@@ -16,5 +16,6 @@ https://martinfowler.com/bliki/TestDouble.html
 
 https://martinfowler.com/articles/mocksArentStubs.html 
 
-http://xunitpatterns.com/Test%20Double.html
+http://xunitpatterns.com/Test%20Double.html 
 
+https://blog.pragmatists.com/test-doubles-fakes-mocks-and-stubs-1a7491dfa3da 
