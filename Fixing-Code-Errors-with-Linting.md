@@ -74,6 +74,6 @@ ESLint also includes a recommended configuration which can be used with most cod
 
 ESLint configuration files support a hierarchy. ESLint will recursively look for configuration files in the target folder. If an additional configuration is found, it will be used on that folder and its children. When that happens, ESLint will inherit the existing rules from the parent, then locally override whatever else was specified. 
 
-**Ignoring Files & Directories: **
+**Ignoring Files & Directories:**
 
 Eslint supports ignoring files and directories in a special configuration file named .eslintignore.
