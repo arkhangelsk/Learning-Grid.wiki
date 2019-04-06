@@ -212,6 +212,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 ## Interview Preparation - Automation Developer
 * [Ace Your Next Job Interview: Answers to Technical Interview Questions
 ](https://angiejones.tech/technical-interviews-for-automation-engineers/)
+* [Must Know Concepts/Terminologies for Automation Developers](https://github.com/arkhangelsk/Learning-Grid/wiki/Must-Know-Concepts-for-Automation-Developer)
 * [Automation Pyramid](http://www.mountaingoatsoftware.com/blog/the-forgotten-layer-of-the-test-automation-pyramid)
 * [RESTful API Methods and Return Codes](https://www.restapitutorial.com/lessons/httpmethods.html)
 * [Firebug, You're Fired](http://angiejones.tech/firebug-youre-fired/)
