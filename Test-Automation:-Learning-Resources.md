@@ -14,6 +14,12 @@
 * [Bento](bentobox.io) - A community-sourced curated listing of the best free resources for learning how to program.
 * [Class-Central](www.class-central.com/subject/cs) - In class Central, you can find a list of 250 free online video courses from universities such as Stanford, MIT, Princeton and many more…
 
+## Selenium:
+* [Selenium HQ Wiki](http://www.seleniumhq.org/docs/)
+* [Software Testing Help](http://www.softwaretestinghelp.com/selenium-tutorial-1/)
+* [Guru99](https://www.guru99.com/selenium-tutorial.html)
+* [ToolsQA](http://toolsqa.com/selenium-tutorial/)
+
 ## Books: 
 [Automate the Boring Stuff](https://automatetheboringstuff.com/)
 
