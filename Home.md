@@ -204,6 +204,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 ***
 ## Testing on Multi-browser/devices:
+* [Automation testing on iOS Platform using Appium](https://www.slideshare.net/AmbreenKhan24/automation-testing-on-ios-platform-using-appium?trk=v-feed) - SlideShare by Ambreen Khan
 * [BrowserSync](https://www.browsersync.io/)
 * [BrowserSynch – Synchronize Mobile Testing On Multiple Devices](https://www.testingexcellence.com/browsersynch-synchronize-mobile-testing-on-multiple-devices/)
 
