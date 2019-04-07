@@ -18,6 +18,12 @@
 * [Guru99](https://www.guru99.com/selenium-tutorial.html)
 * [ToolsQA](http://toolsqa.com/selenium-tutorial/)
 
+## BDD:
+* [Dan North & Associates](https://dannorth.net/introducing-bdd/)
+* [ToolsQA](http://toolsqa.com/cucumber/behavior-driven-development/)
+* Book: BDD in Action by John Ferguson Smart
+* Book: The Cucumber Book by Aslak Hellesøy and Matt Wynne
+
 ## DevOps:
 * [DEVOPS.com](https://devops.com/)
 * [Visual Studio Documentation](https://www.visualstudio.com/learn/what-is-devops/)
