@@ -1,10 +1,17 @@
-## Recommended:
+## Recommended Websites & Blogs:
 * [Test Automation University](https://testautomationu.applitools.com/)
+* [My Blog: SoftwareTestingTrends.com :smile:](https://softwaretestingtrends.com/)
+* [Joe Colantonio]() - Discover Automation testing awesomeness.
 * [Learning Resources by UltimateQA](https://www.ultimateqa.com/resources/)
 * [Perfecto University](http://perfecto.litmos.com/online-courses)
+* [Software Testing Help](https://www.softwaretestinghelp.com/) - A software testing blog with good QA testing tutorials. In-depth tutorials on manual and automation testing.
+* [Guru99](https://www.guru99.com/) - A good learning resource with lots of free tutorial.
+* [Tutorial Point](https://www.tutorialspoint.com/) - Learn Software Testing in simple and easy steps starting from basic to advanced concepts.
+* [OnTestAutomation](https://www.ontestautomation.com/) - A blog by Bas Dijkstra who believes that Test automation is a craft and he loves to share what he has done, seen, heard and otherwise learned.
+* [TesterStories.com](TesterStories.com) - Stories from a Software Tester (Jeff Nyman)
 * [JavaScript, NodeJS & other notes by Flavio](https://flaviocopes.com/)
-* [Book: Automate the Boring Stuff](https://automatetheboringstuff.com/)
-* [Other Books you must read to improve your test automation skills](https://softwaretestingtrends.com/blog/books-you-must-read-to-improve-your-test-automation-skills/
+* [SeleniumFramework](http://www.seleniumframework.com/) - A great website to learn about Automation Technologies.
+* [Books you must read to improve your test automation skills](https://softwaretestingtrends.com/blog/books-you-must-read-to-improve-your-test-automation-skills/
 )
 
 ## Learn Programming:
