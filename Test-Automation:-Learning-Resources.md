@@ -4,6 +4,8 @@
 * [Perfecto University](http://perfecto.litmos.com/online-courses)
 * [JavaScript, NodeJS & other notes by Flavio](https://flaviocopes.com/)
 * [Book: Automate the Boring Stuff](https://automatetheboringstuff.com/)
+* [Other Books you must read to improve your test automation skills](https://softwaretestingtrends.com/blog/books-you-must-read-to-improve-your-test-automation-skills/
+)
 
 ## Learn Programming:
 
