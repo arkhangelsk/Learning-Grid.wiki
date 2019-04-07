@@ -13,4 +13,6 @@
 * [Medium: Have you ever tried to convert Github Wiki into PDF?](https://medium.com/@yakivmospan/did-you-ever-try-to-convert-github-wiki-in-pdf-c3078538bf12)
 * [Stack Overflow: Effortless export from github wiki](https://stackoverflow.com/questions/18759738/effortless-export-from-github-wiki)
 
+***
 
+* [EMOJI CHEAT SHEET](https://gist.github.com/roachhd/1f029bd4b50b8a524f3c)
