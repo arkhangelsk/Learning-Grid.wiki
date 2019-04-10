@@ -1,6 +1,6 @@
 ## Recommended Websites & Blogs:
-* [Test Automation University](https://testautomationu.applitools.com/)
-* [My Blog: SoftwareTestingTrends.com :smile:](https://softwaretestingtrends.com/)
+* [Test Automation University](https://testautomationu.applitools.com/) - Thanks Applitools & Angie Jones
+* [SoftwareTestingTrends.com](https://softwaretestingtrends.com/) - My Blog :smile:
 * [Joe Colantonio]() - Discover Automation testing awesomeness.
 * [Learning Resources by UltimateQA](https://www.ultimateqa.com/resources/)
 * [Perfecto University](http://perfecto.litmos.com/online-courses)
