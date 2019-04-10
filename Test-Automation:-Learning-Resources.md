@@ -23,6 +23,7 @@
 
 ## Web Element Locators:
 * [Web Element Locator for Test Automation](https://automationpanda.com/2019/01/15/web-element-locators-for-test-automation/)
+* [Validate Web locators using Chrome Developer Tools](https://yizeng.me/2014/03/23/evaluate-and-validate-xpath-css-selectors-in-chrome-developer-tools/)
 ### Plugins
 * [CSS and XPath checker (Chrome)](https://chrome.google.com/webstore/detail/css-and-xpath-checker/aoinfihhckpkkcpholfhmkeplbhddipe?hl=en)
 
