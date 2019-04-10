@@ -21,6 +21,11 @@
 * [Bento](bentobox.io) - A community-sourced curated listing of the best free resources for learning how to program.
 * [Class-Central](www.class-central.com/subject/cs) - In class Central, you can find a list of 250 free online video courses from universities such as Stanford, MIT, Princeton and many more…
 
+## Web Element Locators:
+* [Web Element Locator for Test Automation](https://automationpanda.com/2019/01/15/web-element-locators-for-test-automation/)
+### Plugins
+* [CSS and XPath checker (Chrome)](https://chrome.google.com/webstore/detail/css-and-xpath-checker/aoinfihhckpkkcpholfhmkeplbhddipe?hl=en)
+
 ## Selenium:
 * [Selenium HQ Wiki](http://www.seleniumhq.org/docs/)
 * [Software Testing Help](http://www.softwaretestinghelp.com/selenium-tutorial-1/)
