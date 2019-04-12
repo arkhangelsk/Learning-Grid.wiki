@@ -19,7 +19,7 @@
 * [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) - Free Programming Books is a Github repository with lists of books, courses, podcasts and other free resources about programming and related topics. 
 * [Bento](bentobox.io) - A community-sourced curated listing of the best free resources for learning how to program.
 * [Class-Central](www.class-central.com/subject/cs) - In class Central, you can find a list of 250 free online video courses from universities such as Stanford, MIT, Princeton and many more…
-* [Hard Coding Concepts Explained with Simple Real-life Analogies](https://medium.freecodecamp.org/hard-coding-concepts-explained-with-simple-real-life-analogies-280635e98e37)
+* [Hard Coding Concepts Explained with Simple Real-life Analogies](https://medium.freecodecamp.org/hard-coding-concepts-explained-with-simple-real-life-analogies-280635e98e37) - explains coding concepts like streams, promises, linting, and declarative programming
 
 ## Web Element Locators:
 * [Web Element Locator for Test Automation](https://automationpanda.com/2019/01/15/web-element-locators-for-test-automation/)
