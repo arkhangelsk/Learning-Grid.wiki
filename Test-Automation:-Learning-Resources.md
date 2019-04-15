@@ -49,5 +49,10 @@
 * [The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html)
 * [Testing Pyramids & Ice-Cream Cones](https://watirmelon.blog/testing-pyramids/)
 
+## Unit Testing:
+* [xUnit Patterns](http://xunitpatterns.com/index.html)
+* [Testing Strategies in a Microservice Architecture: Unit Testing Introduction](https://martinfowler.com/articles/microservice-testing/#testing-unit-introduction)
+* [The Practical Test Pyramid: Unit Tests](https://martinfowler.com/articles/practical-test-pyramid.html#UnitTests)
+
 ## Articles: 
 [Are You Aware of the Best Automation Testing Patterns and How They are Affecting Automation?](https://www.ultimateqa.com/automation-patterns-antipatterns/?utm_sq=g046j7137i&utm_source=LinkedIn&utm_medium=social&utm_campaign=NikolayAdvolodkin&utm_content=OwnBlogPosts)
