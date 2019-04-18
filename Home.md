@@ -184,6 +184,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 **Visual Regression Testing**
 * [Differencify](https://github.com/NimaSoroush/differencify)
+* [AppraiseQA/appraise](https://github.com/AppraiseQA/appraise)
 
 ***
 
