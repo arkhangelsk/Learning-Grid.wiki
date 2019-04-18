@@ -186,6 +186,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
     - [A Twitter thread of performance tips(practices and tooling recommendations)](https://twitter.com/joaocunha/status/1087523688013053953?s=19)
     - [Find and Fix Web App Performance Issues](https://developers.google.com/web/fundamentals/codelabs/web-perf/) 
     - [Udacity course on app/web performance ( ud860)](https://www.udacity.com/course/viewer#!/c-ud860/l-4138328558/m-4157078575)
+    - [Website Performance Optimization](https://www.udacity.com/course/website-performance-optimization--ud884)
 
 ***
 
