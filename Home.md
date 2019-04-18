@@ -184,6 +184,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * **Resources:**
 
     - [A Twitter thread of performance tips(practices and tooling recommendations)](https://twitter.com/joaocunha/status/1087523688013053953?s=19)
+    - [Find and Fix Web App Performance Issues](https://developers.google.com/web/fundamentals/codelabs/web-perf/) 
 
 ***
 
