@@ -181,6 +181,8 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
     - [K6](https://docs.k6.io/docs)
 
+    - [Google's PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
+
 * **Resources:**
 
     - [A Twitter thread of performance tips(practices and tooling recommendations)](https://twitter.com/joaocunha/status/1087523688013053953?s=19)
