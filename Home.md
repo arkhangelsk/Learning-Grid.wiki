@@ -123,6 +123,10 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [What is the difference between a stub, a mock and a virtual service?](https://www.linkedin.com/pulse/what-difference-between-stub-mock-virtual-service-wojciech-bulaty/)
 
 ***
+## Dev Tools
+* [What is the Chrome Dev Tools “Hit Test” timeline entry?](https://stackoverflow.com/questions/33174286/what-is-the-chrome-dev-tools-hit-test-timeline-entry)
+
+***
 ## Tools for Testers
 * [Test Heuristics Cheat Sheet](http://testobsessed.com/wp-content/uploads/2011/04/testheuristicscheatsheetv1.pdf)
 * [Check your site’s speed and keep it fast! Google Page Speed tool](https://developers.google.com/speed/)
