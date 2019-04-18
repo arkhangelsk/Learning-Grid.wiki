@@ -127,6 +127,12 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [What is the Chrome Dev Tools “Hit Test” timeline entry?](https://stackoverflow.com/questions/33174286/what-is-the-chrome-dev-tools-hit-test-timeline-entry)
 
 ***
+## Big O Notation
+* [A beginner's guide to Big O notation](https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/)
+* [Know Thy Complexities!](http://bigocheatsheet.com/)
+* [Big-O Cheat Sheet](https://www.packtpub.com/sites/default/files/downloads/4874OS_Appendix_Big_O_Cheat_Sheet.pdf)
+*** 
+
 ## Tools for Testers
 * [Test Heuristics Cheat Sheet](http://testobsessed.com/wp-content/uploads/2011/04/testheuristicscheatsheetv1.pdf)
 * [Check your site’s speed and keep it fast! Google Page Speed tool](https://developers.google.com/speed/)
@@ -144,11 +150,6 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Testing in DevOps](https://www.testingexcellence.com/testing-in-devops/)
 * [Blog: Testing In DevOps by Lisa Crispin](https://testingindevops.org/)
 
-***
-### Big O Notation
-* [A beginner's guide to Big O notation](https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/)
-* [Know Thy Complexities!](http://bigocheatsheet.com/)
-* [Big-O Cheat Sheet](https://www.packtpub.com/sites/default/files/downloads/4874OS_Appendix_Big_O_Cheat_Sheet.pdf)
 ***
 
 ## Test Automation
@@ -218,7 +219,6 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Automation testing on iOS Platform using Appium](https://www.slideshare.net/AmbreenKhan24/automation-testing-on-ios-platform-using-appium?trk=v-feed) - SlideShare by Ambreen Khan
 * [BrowserSync](https://www.browsersync.io/)
 * [BrowserSynch – Synchronize Mobile Testing On Multiple Devices](https://www.testingexcellence.com/browsersynch-synchronize-mobile-testing-on-multiple-devices/)
-
 
 ***
 ## Interview Preparation - Automation Developer
