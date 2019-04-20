@@ -1,5 +1,3 @@
-![Performance Improvement Strategies](https://github.com/arkhangelsk/Learning-Grid-Notes/blob/master/images/Performance-Improvement.png)
-
 ## How to's:
 
 ### How to create a new branch?
