@@ -253,11 +253,11 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 ## My Online Courses :smile:
 
-Course: Roadmap to become Test Automation Engineer on [Udemy](https://www.udemy.com/road-map-to-become-test-automation-engineer/?couponCode=AUTOMATIONSPECIAL) & [SkillShare](https://skl.sh/2H3KK0g)
+**Course: Roadmap to become Test Automation Engineer on [Udemy](https://www.udemy.com/road-map-to-become-test-automation-engineer/?couponCode=AUTOMATIONSPECIAL) & [SkillShare](https://skl.sh/2H3KK0g)**
 
 ![Roadmap to become Test Automation Engineer](https://github.com/arkhangelsk/Learning-Grid/blob/master/images/course-roadmap-automationdev.png)
 
-Course: Test Automation Foundations Part 1: The Classic Test Automation Pyramid on [SkillShare](https://skl.sh/2XsscxJ)
+**Course: Test Automation Foundations Part 1: The Classic Test Automation Pyramid on [SkillShare](https://skl.sh/2XsscxJ)**
 
 ![Test Automation Foundations Part 1 - The Classic Test Automation Pyramid](https://github.com/arkhangelsk/Learning-Grid/blob/master/images/course-title-agile-pyramid.png)
 
