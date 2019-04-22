@@ -250,3 +250,10 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 ## More Resources
 * [Learn & Explore!](https://github.com/arkhangelsk/Learning-Grid/wiki/Learn-&-Explore!)
+
+## My Online Courses :smile:
+
+![Test Automation Foundations Part 1: The Classic Test Automation Pyramid](https://github.com/arkhangelsk/Learning-Grid/blob/master/images/course-title-agile-pyramid.png)
+
+
+
