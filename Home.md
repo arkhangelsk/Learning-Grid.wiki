@@ -132,6 +132,9 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Know Thy Complexities!](http://bigocheatsheet.com/)
 * [Big-O Cheat Sheet](https://www.packtpub.com/sites/default/files/downloads/4874OS_Appendix_Big_O_Cheat_Sheet.pdf)
 *** 
+## Web Page Performance
+* [General Strategies for improving Page Performance]()
+***
 
 ## Tools for Testers
 * [Test Heuristics Cheat Sheet](http://testobsessed.com/wp-content/uploads/2011/04/testheuristicscheatsheetv1.pdf)
