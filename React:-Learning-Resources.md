@@ -4,6 +4,7 @@
 * [Profiling Components with Chrome Timeline](https://reactjs.org/blog/2016/11/16/react-v15.4.0.html#profiling-components-with-chrome-timeline)
 * [Profiling Components with the Chrome Performance Tab](https://reactjs.org/docs/optimizing-performance.html#profiling-components-with-the-chrome-performance-tab)
 * [Why I Never Use Shallow Rendering](https://kentcdodds.com/blog/why-i-never-use-shallow-rendering)
+* [Getting Started with React by Tania Rascia](https://www.taniarascia.com/getting-started-with-react/)
 
 ## Tools
 * [React Developer Tools](https://github.com/facebook/react-devtools)
