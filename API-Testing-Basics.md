@@ -64,6 +64,8 @@ Note that POISED is not always linear and usually there are interdependences.
 
 * Restful Booker: An API playground created by Mark Winteringham for those wanting to learn more about API testing and tools. Check out: https://restful-booker.herokuapp.com/
 
+* [Medium Article: Acing your API tests](https://medium.com/better-practices/acing-your-apis-what-you-need-to-know-for-test-automation-e3fdba3519b9)
+
 * Git Repo: https://github.com/ambertests/explore-with-postman
 
 * Git Repo: Danny Dainton's Postman Resources
