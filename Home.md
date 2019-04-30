@@ -152,7 +152,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 ***
 ## Microservices Testing
 * [Test Strategy for Microservices](https://www.gocd.org/2018/05/08/continuous-delivery-microservices-test-strategy/)
-* [Testing Strategies in a Microservice Architecture by Martin Fowler](https://martinfowler.com/articles/microservice-testing/)
+* [Testing Strategies in a Microservice Architecture by Toby Clemson](https://martinfowler.com/articles/microservice-testing/)
 
 ***
 
