@@ -32,9 +32,9 @@ An API Contract provides details about how the API is designed. The most commo
 ## POISED API Testing Strategy:
 **P - Parameters ->** 
 * Test by changing parameter values such that:
-* Valid values must work
-* Invalid values must result in an error
-* Check which parameters are mandatory or optional
+  - Valid values must work
+  - Invalid values must result in an error
+  - Check which parameters are mandatory or optional
 
 **O - Output**
 * Change headers and see if output changes accordingly 
@@ -64,7 +64,7 @@ Note that POISED is not always linear and usually there are interdependences.
 
 * Restful Booker: An API playground created by Mark Winteringham for those wanting to learn more about API testing and tools. Check out: https://restful-booker.herokuapp.com/
 
-* [Medium Article: Acing your API tests](https://medium.com/better-practices/acing-your-apis-what-you-need-to-know-for-test-automation-e3fdba3519b9)
+* Medium Article: Acing your API tests: https://medium.com/better-practices/acing-your-apis-what-you-need-to-know-for-test-automation-e3fdba3519b9
 
 * Git Repo: https://github.com/ambertests/explore-with-postman
 
