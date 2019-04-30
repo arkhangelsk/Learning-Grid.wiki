@@ -22,10 +22,10 @@ An API Contract provides details about how the API is designed. The most commo
 ## How to test API?
 1. Select API from the list in Dev Tools under Networks tabs
 2. To get API information from Web Developer Tools, right click on selected API & copy as CURL
-3. Go to Postman -> Import -> Paste Raw Text and copy the content and click import button. You'll see very same request created in Postman tool.
-4. Click on Send button to get the response back.
-5. Try running same request after removing the parameters under header section and see if it still works. This way you can determine the right combination of parameters required for the API to work.
-6. Now you all required information about your API so you can go-ahead & automate this API either using Postman or some other tool of your choice.
+3. Go to Postman -> Import -> Paste Raw Text and copy the content and click the import button. You'll see very same request created in Postman tool.
+4. Click on the Send button to get the response back.
+5. Try running the same request after removing the parameters under the header section and see if it still works. This way you can determine the right combination of parameters required for the API to work.
+6. Now you have all required information about your API so you can go-ahead & automate this API either using Postman or some other tool of your choice.
 
 **TIP:** Click on Bulk Edit to get rid of extra fields quickly by deleting the fields that are not required.
 
@@ -33,18 +33,18 @@ An API Contract provides details about how the API is designed. The most commo
 **P - Parameters ->** 
 * Test by changing parameter values such that:
 * Valid values must work
-* Invalid values must result in error
+* Invalid values must result in an error
 * Check which parameters are mandatory or optional
 
 **O - Output**
 * Change headers and see if output changes accordingly 
-* If error occurs for some parameters, informative message should be returned in addition to status code. This will give clues to the developer when things are not right.
+* If an error occurs for some parameters, an informative message should be returned in addition to the status code. This will give clues to the developer when things are not right.
 
 **I - Interop**
 * See how API interacts with other services. Does changing parameters format breaks consuming application (e.g. Date Format). The information about parameter formats should be clearly indicated in API documentation to avoid such scenarios.
 
 **S - Security**
-* Having security at UI level is good but it doesn't secure your API. If API is not secure it could have cross site scripting attacks. So make sure the parameters doesn't allow html input.
+* Having security at UI level is good but it doesn't secure your API. If API is not secure it could have cross-site scripting attacks. So make sure the parameters don't allow HTML input.
 
 **E - Error**
 * Check error returned & exception handling done by API
