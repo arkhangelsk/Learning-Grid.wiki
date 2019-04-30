@@ -150,6 +150,11 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Blog: Testing In DevOps by Lisa Crispin](https://testingindevops.org/)
 
 ***
+## Microservices Testing
+* [Test Strategy for Microservices](https://www.gocd.org/2018/05/08/continuous-delivery-microservices-test-strategy/)
+* [Testing Strategies in a Microservice Architecture by Martin Fowler](https://martinfowler.com/articles/microservice-testing/)
+
+***
 
 ## Test Automation
 
@@ -217,13 +222,13 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 ](https://kentcdodds.com/blog/why-i-never-use-shallow-rendering)
 
 ***
-* [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
-
-***
 ## Testing on Multi-browser/devices:
 * [Automation testing on iOS Platform using Appium](https://www.slideshare.net/AmbreenKhan24/automation-testing-on-ios-platform-using-appium?trk=v-feed) - SlideShare by Ambreen Khan
 * [BrowserSync](https://www.browsersync.io/)
 * [BrowserSynch – Synchronize Mobile Testing On Multiple Devices](https://www.testingexcellence.com/browsersynch-synchronize-mobile-testing-on-multiple-devices/)
+
+***
+* [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
 
 ***
 ## Interview Preparation - Automation Developer
