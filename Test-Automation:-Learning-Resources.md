@@ -13,6 +13,7 @@
 * [SeleniumFramework](http://www.seleniumframework.com/) - A great website to learn about Automation Technologies.
 * [Books you must read to improve your test automation skills](https://softwaretestingtrends.com/blog/books-you-must-read-to-improve-your-test-automation-skills/
 )
+* [Check out these testing-library projects](https://github.com/testing-library)
 
 ## Learn Programming:
 
