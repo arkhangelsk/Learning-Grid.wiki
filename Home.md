@@ -16,8 +16,6 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * Medium Article: [Deploy create-react-app project to Github Pages](https://medium.com/@_mariacheline/deploy-create-react-app-project-to-github-pages-2eb6deda5b89)
 * (npm)React-gh-pages: [Deploying a React App to GitHub Pages](https://github.com/gitname/react-gh-pages)
 
-***
-
 ## JavaScript
 * [JavaScript: Quick Reference](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript-Quick-Reference)
 * [JavaScript: ES6 Functions](https://medium.freecodecamp.org/es6-functions-9f61c72b1e86)
@@ -31,9 +29,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [How to Convert ES6 into ES5 using Babel](https://github.com/arkhangelsk/Learning-Grid/wiki/How-to-Convert-ES6-into-ES5-using-Babel)
 * [Webpack Step by Step](https://github.com/mbeaudru/webpack-step-by-step)
 * [Guidelines for setting up JavaScript Projects](https://github.com/thedaviddias/project-guidelines)
-
 ***
-
 * [JavaScript: How to's](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-How-to's)
 * [JavaScript: Tools](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Tools)
 * [JavaScript: Utility Libraries](https://github.com/arkhangelsk/Learning-Grid/wiki/JavaScript:-Utility-Libraries)
@@ -42,8 +38,6 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
   
 ***
 * [Fixing Code Errors with Linting](https://github.com/arkhangelsk/Learning-Grid/wiki/Fixing-Code-Errors-with-Linting)
-
-***
 
 ## Node.js
 * [Node.js Setup](https://github.com/arkhangelsk/STT-Notes/wiki/Node.js-Setup)
@@ -57,7 +51,6 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Requiring modules in Node.js: Everything you need to know](https://medium.freecodecamp.org/requiring-modules-in-node-js-everything-you-need-to-know-e7fbd119be8)
 * [The definitive Node.js handbook](https://medium.freecodecamp.org/the-definitive-node-js-handbook-6912378afc6e)
 
-***
 ## React (JavaScript Library)
 * [I am learning React – Part 1](https://softwaretestingtrends.com/blog/i-am-learning-react-part-1/)
 * [I am learning React – Part 2](https://softwaretestingtrends.com/blog/i-am-learning-react-part-2/)
@@ -65,17 +58,13 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [I am learning React – Part 4](https://softwaretestingtrends.com/blog/i-am-learning-react-part-4/)
 * [React: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/React:-Learning-Resources)
 
-***
 ## Redux
 * [Learn Redux](https://learnredux.com/)
 
-***
 ## REST API
 * [Learn REST: A RESTful Tutorial](https://restapitutorial.com/)
 * [Free Public RESTful JSON APIs](https://github.com/arkhangelsk/STT-Notes/wiki/Free-Public-RESTful-JSON-APIs)
 * [Making an HTTP Request or REST API call in NodeJS](https://github.com/arkhangelsk/Learning-Grid/wiki/Making-an-HTTP-Request-or-REST-API-call-in-Node-JS)
-
-***
 
 ## VS Code
 * [Free Course: VS Code Beginner by Alan Simpson](http://alansimpson.thinkific.com/courses/beginner-vs-code)
@@ -87,8 +76,6 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Configure TypeScript, TSLint, and Prettier in VS Code for React Native Development](https://medium.com/@sgroff04/configure-typescript-tslint-and-prettier-in-vs-code-for-react-native-development-7f31f0068d2)
 * [Keep Code Consistent Across Developers The Easy Way — With Prettier & ESLint](https://itnext.io/keep-code-consistent-across-developers-the-easy-way-with-prettier-eslint-60bb7e91b76c)
 
-***
-
 ## TypeScript
 * [Understanding Static Vs. Dynamic Typing](https://hackernoon.com/i-finally-understand-static-vs-dynamic-typing-and-you-will-too-ad0c2bd0acc7) 
 * [Getting Started with TypeScript](https://glebbahmutov.com/blog/trying-typescript/)
@@ -96,15 +83,11 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [TypeScript Generics & Overloads](https://medium.com/@wittydeveloper/typescript-generics-and-overloads-999679d121cf)
 * [How & why: A guide to using TypeScript with React](https://blog.logrocket.com/how-why-a-guide-to-using-typescript-with-react-fffb76c61614)
 
-***
-
 ## Command Line
 * [An interactive shell tutorial available at learnshell.org](http://learnshell.org/)
 * [Learn Command line and get direct access to your computer](https://bento.io/topic/shell)
 * [Unix and Linux commands help](https://www.computerhope.com/unix.htm)
 * [Common CLI commands](https://github.com/arkhangelsk/STT-Notes/wiki/Common-CLI-Commands)
-
-***
 
 ## Mac O/S
 * [Setting up your MAC Machine](https://github.com/arkhangelsk/Learning-Grid/wiki/Setting-up-you-mac-machine)
@@ -112,49 +95,40 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Working with Z Shell (zsh)](https://github.com/arkhangelsk/STT-Notes/wiki/Working-with-Z-Shell-(zsh))
 * [iTerm2](https://github.com/arkhangelsk/Learning-Grid/wiki/iTerm2)
 
-***
 ## Docker
 * [Docker: Frequently Used Commands](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker:-Frequently-Used-Commands)
 * [Docker: The Basics](https://github.com/arkhangelsk/Learning-Grid/wiki/Docker-:-The-Basics)
 
-***
 ## Mocks & Stubs
 * [TestDouble by Gerard Meszaros](http://xunitpatterns.com/Test%20Double.html)
 * [What is the difference between a stub, a mock and a virtual service?](https://www.linkedin.com/pulse/what-difference-between-stub-mock-virtual-service-wojciech-bulaty/)
 
-***
 ## Dev Tools
 * [What is the Chrome Dev Tools “Hit Test” timeline entry?](https://stackoverflow.com/questions/33174286/what-is-the-chrome-dev-tools-hit-test-timeline-entry)
 
-***
 ## Big O Notation
 * [A beginner's guide to Big O notation](https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/)
 * [Know Thy Complexities!](http://bigocheatsheet.com/)
 * [Big-O Cheat Sheet](https://www.packtpub.com/sites/default/files/downloads/4874OS_Appendix_Big_O_Cheat_Sheet.pdf)
-*** 
+
 ## Tools for Testers
 * [Test Heuristics Cheat Sheet](http://testobsessed.com/wp-content/uploads/2011/04/testheuristicscheatsheetv1.pdf)
 * [Check your site’s speed and keep it fast! Google Page Speed tool](https://developers.google.com/speed/)
 * [Check if your site is mobile friendly by using Google Mobile Friendly test tool](https://search.google.com/test/mobile-friendly)
 * [Top 9 FREE Application Performance Monitoring (APM) Tools](https://www.joecolantonio.com/apm/)
 
-***
 
 ## Agile Testing
 * [How Agile is Your Testing?](http://www.growingagile.co.za/2015/10/assessment-how-agile-is-your-testing/)
 
-***
 
 ## QA & Testing in DevOps
 * [Testing in DevOps](https://www.testingexcellence.com/testing-in-devops/)
 * [Blog: Testing In DevOps by Lisa Crispin](https://testingindevops.org/)
 
-***
 ## Microservices Testing
 * [Test Strategy for Microservices](https://www.gocd.org/2018/05/08/continuous-delivery-microservices-test-strategy/)
 * [Testing Strategies in a Microservice Architecture by Toby Clemson](https://martinfowler.com/articles/microservice-testing/)
-
-***
 
 ## Test Automation
 
@@ -175,33 +149,20 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [SEOLint](https://www.npmjs.com/package/seolint)
 
 **Automated Performance Testing**
-
 * [Front-end Performance Checklist](https://github.com/thedaviddias/Front-End-Performance-Checklist)
-* **Tools:**
-
-    - [Artillery](https://artillery.io/) 
-
-    - [Locust](https://blog.realkinetic.com/load-testing-with-locust-part-1-174040afdf23)
-
-    - [K6](https://docs.k6.io/docs)
-
-    - [Google's PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
-
-* **Resources:**
-
-    - [A Twitter thread of performance tips(practices and tooling recommendations)](https://twitter.com/joaocunha/status/1087523688013053953?s=19)
-    - [Find and Fix Web App Performance Issues](https://developers.google.com/web/fundamentals/codelabs/web-perf/) 
-    - [Performance Analysis Reference](https://developers.google.com/web/tools/chrome-devtools/evaluate-performance/reference)
-    - [Udacity course on app/web performance ( ud860)](https://www.udacity.com/course/viewer#!/c-ud860/l-4138328558/m-4157078575)
-    - [Udacity: Website Performance Optimization](https://www.udacity.com/course/website-performance-optimization--ud884)
-
-***
+* [Tool: Artillery](https://artillery.io/) 
+* [Tool: Locust](https://blog.realkinetic.com/load-testing-with-locust-part-1-174040afdf23)
+* [Tool: K6](https://docs.k6.io/docs)
+* [Google's PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
+* [A Twitter thread of performance tips(practices and tooling recommendations)](https://twitter.com/joaocunha/status/1087523688013053953?s=19)
+* [Find and Fix Web App Performance Issues](https://developers.google.com/web/fundamentals/codelabs/web-perf/) 
+* [Performance Analysis Reference](https://developers.google.com/web/tools/chrome-devtools/evaluate-performance/reference)
+* [Udacity course on app/web performance ( ud860)](https://www.udacity.com/course/viewer#!/c-ud860/l-4138328558/m-4157078575)
+* [Udacity: Website Performance Optimization](https://www.udacity.com/course/website-performance-optimization--ud884)
 
 **Visual Regression Testing**
 * [Differencify](https://github.com/NimaSoroush/differencify)
 * [AppraiseQA/appraise](https://github.com/AppraiseQA/appraise)
-
-***
 
 **JavaScript Testing**
 * [JavaScript test automation](https://github.com/atinfo/awesome-test-automation/blob/master/javascript-test-automation.md)
@@ -221,16 +182,14 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Blog Post: Why I Never Use Shallow Rendering
 ](https://kentcdodds.com/blog/why-i-never-use-shallow-rendering)
 
-***
-## Testing on Multi-browser/devices:
+**Testing on Multi-browser/devices**
 * [Automation testing on iOS Platform using Appium](https://www.slideshare.net/AmbreenKhan24/automation-testing-on-ios-platform-using-appium?trk=v-feed) - SlideShare by Ambreen Khan
 * [BrowserSync](https://www.browsersync.io/)
 * [BrowserSynch – Synchronize Mobile Testing On Multiple Devices](https://www.testingexcellence.com/browsersynch-synchronize-mobile-testing-on-multiple-devices/)
 
-***
-* [Automated Testing: Learning Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
+**More Learning Resources**
+* [Explore More Test Automation Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Test-Automation:-Learning-Resources)
 
-***
 ## Interview Preparation - Automation Developer
 * [Ace Your Next Job Interview: Answers to Technical Interview Questions
 ](https://angiejones.tech/technical-interviews-for-automation-engineers/)
@@ -243,19 +202,16 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [Free Udacity Course: Refresh your resume](https://www.udacity.com/course/refresh-your-resume--ud243)
 * [Free Udacity Course: Frontend Interview Prep](https://classroom.udacity.com/courses/ud250)
 
-***
 ## Scratch Pad
 * [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
 * [Creating Technical Documentation](https://github.com/arkhangelsk/Learning-Grid/wiki/Creating-Technical-Documentation)
 * [Data Science Beginner](https://alansimpson.me/datascience/beginner/)
 * [Tensor Flow: An open source machine learning framework for everyone](https://www.tensorflow.org/)
 
-***
-
 ## More Resources
 * [Learn & Explore!](https://github.com/arkhangelsk/Learning-Grid/wiki/Learn-&-Explore!)
 
-## My Online Courses :smile:
+## My Online Courses 😄
 
 **Course: Roadmap to become Test Automation Engineer on [Udemy](https://www.udemy.com/road-map-to-become-test-automation-engineer/?couponCode=AUTOMATIONSPECIAL) & [SkillShare](https://skl.sh/2H3KK0g)**
 
