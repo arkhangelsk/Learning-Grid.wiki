@@ -21,3 +21,4 @@
 * [EggHead.io](https://github.com/eggheadio-projects)
 * [Git Repo: Modern JS Cheat Sheet](https://github.com/mbeaudru/modern-js-cheatsheet)
 * [33 JS Concepts](https://github.com/leonardomso/33-js-concepts)
+* (30 seconds of code)[https://github.com/30-seconds/30-seconds-of-code]
