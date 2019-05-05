@@ -219,7 +219,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 **Course: Test Automation Foundations Part 1: The Classic Test Automation Pyramid on [SkillShare](https://skl.sh/2XsscxJ)**
 
-![Test Automation Foundations Part 1 - The Classic Test Automation Pyramid](https://github.com/arkhangelsk/Learning-Grid/blob/master/images/course-title-agile-pyramid.png)
+![Test Automation Foundations Part 1 - The Classic Test Automation Pyramid](https://github.com/arkhangelsk/Learning-Grid/blob/master/images/course-title-agile-pyramid-2.png)
 
 Work in progress on the next parts 😄 
 
