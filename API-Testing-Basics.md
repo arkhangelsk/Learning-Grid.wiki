@@ -14,6 +14,12 @@ An API Contract provides details about how the API is designed. The most commo
 * Headers
 * Body
 	
+## How to decide what APIs to test?
+* Check what are the APIs that are used the most in your application
+* Determine what APIs are most critical for your application 
+* What APIs you can't afford to go down
+* What APIs take long to respond or consume more system resources 
+
 ## How to view APIs in browser?
 * Chrome (View -> Developer -> Developer Tools)
 * Firefox (Tools -> Web Developer -> Toggle Tools)
@@ -58,6 +64,13 @@ An API Contract provides details about how the API is designed. The most commo
 * Check scalability of API
 
 Note that POISED is not always linear and usually there are interdependences.
+
+## What you need to look for to improve API performance?
+* Check Slow response times (>250 ms)
+* Make sure there are no duplicate calls being made.
+* Check calls frequency, make sure no extra call is being made 
+* Check Calls are being made in the right order  
+* Check how your services are being used in production (ideally using application monitoring tools)
 
 ## Resources:
 * Course offered by Amber Race on https://testautomationu.applitools.com
