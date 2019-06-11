@@ -11,6 +11,7 @@
 * [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 * [Hackr.io](https://hackr.io/)
 * [Size Limit: Make the Web lighter](https://evilmartians.com/chronicles/size-limit-make-the-web-lighter)
+* [Medium: The ultimate guide to learning to code and getting paid](https://medium.com/better-programming/how-to-find-your-first-software-engineering-job-in-2019-the-ultimate-guide-to-learning-code-and-b12289658edd)
 
 ## Resources by Google
 * [Made with Code by Google](https://www.madewithcode.com/)
