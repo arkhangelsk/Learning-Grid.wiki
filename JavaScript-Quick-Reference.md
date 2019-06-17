@@ -29,6 +29,7 @@ let empNumber;
 ```
 
 * If no value is assigned to a variable that is declared using the let keyword, it will automatically have a value of undefined.
+* You cannot redefine a variable that has already been declared using let keyword.
 
 **const:** 
 
@@ -40,6 +41,11 @@ const color = 'Blue';
 * A const variable cannot be reassigned as it is a constant. If we try to reassign a const variable, it will result in a TypeError. Please note that it is applicable only for primitive data types (i.e. Strings, Numbers, Boolean, Null, Undefined & Symbol)
 * You can mutate a const variable if it is an object
 * A const variable cannot be re-declared with the same name.
+
+## Hoisting
+* In JavaScript, all declarations are moved to the top of the current scope (to the top of the current script or the current function). This is known as Hoisting.
+* Variables and constants declared with let or const are not hoisted.
+* JavaScript only hoists declarations, not initializations.
 
 ## Template Strings/Template Literals:
 
