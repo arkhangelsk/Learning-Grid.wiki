@@ -200,8 +200,7 @@ Github Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 * [HackerRank - Practice your coding questions](https://www.hackerrank.com/)
 * [30 Seconds of Interview](https://30secondsofinterviews.org/) - Interview questions quick reference
 * [Book: Cracking the Coding Interview by Gayle Laakmann McDowell](http://www.crackingthecodinginterview.com/)
-* [Free Udacity Course: Refresh your resume](https://www.udacity.com/course/refresh-your-resume--ud243)
-* [Free Udacity Course: Frontend Interview Prep](https://classroom.udacity.com/courses/ud250)
+* [Additional Resources](https://github.com/arkhangelsk/Learning-Grid/wiki/Interview-Preparation:-Additional-Resources)
 
 ## Scratch Pad
 * [cURL](https://github.com/arkhangelsk/Learning-Grid/wiki/cURL)
