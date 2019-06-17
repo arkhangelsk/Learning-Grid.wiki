@@ -164,6 +164,24 @@ const num1 = number => number * 2;
 const num2 = () => 2+2;
 ```
 
+```javascript
+//An arrow function that iterate over an array of numbers and return a new array with each value doubled.
+
+const sampleArray = [1,2,3,4,5];
+const doubleNumber = arr => arr.map(value*2);
+console.log(doubleNumber(sampleArray));
+```
+
+```javascript
+//Write a function called which doubles an array and then only returns the values that are divisible by 5.
+
+const doubleAndFilter = arr => arr.map(value => value*2).filter(num => num % 5 ===0);
+
+const sampleArr = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+console.log(doubleAndFilter(sampleArr));
+
+```
+
 ## Functions are first-class objects
 
 * Functions can be assigned to variables and then reassigned to new variables.
