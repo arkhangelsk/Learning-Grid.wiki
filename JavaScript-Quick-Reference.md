@@ -45,7 +45,7 @@ const color = 'Blue';
 ## Hoisting
 * In JavaScript, all declarations are moved to the top of the current scope (to the top of the current script or the current function). This is known as Hoisting.
 * Variables and constants declared with let or const are not hoisted.
-* JavaScript only hoists declarations, not initializations.
+* JavaScript only hoists declarations, not initializations. (Actually, it does hoist, but it is in a TDZ (Temporal Dead Zone) so we can not access it.
 
 ## Template Strings/Template Literals:
 
