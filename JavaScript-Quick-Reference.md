@@ -68,7 +68,7 @@ console.log(getDate());
 ## Thruthy & Falsy Values
 
 * **Truthy:** Any value that is non-falsy is a truthy value
-* **Falsy:** Falsy values includes: 0, Empty strings like " " or ' ', null (means there is no value at all), undefined (means no value assigned to a declared variable), NaN (Not a Number)
+* **Falsy:** Falsy values include: 0, Empty strings like " " or ' ', null (means there is no value at all), undefined (means no value assigned to a declared variable), NaN (Not a Number)
 
 ## Short-circuit evaluation
 
@@ -137,11 +137,14 @@ console.log(exerciseDay('Tuesday'));
 ## Arrow Functions:
 * Arrow functions provide a concise syntax for writing function expressions.
 * They utilize a new token, =>, that looks like a fat arrow.
-* Arrow functions are anonymous and simplify function scoping
-* Arrow functions change the way this binds in functions
+* Arrow functions are anonymous and simplify function scoping.
 * The parenthesis for an argument can be removed if there is a single argument. 
 * Curly brackets aren’t required if there is only one expression present in the function body.
 * If there is no argument, still we need to have empty parenthesis.
+* Arrow functions change the way this binds in functions. This the value of the keyword this inside of an arrow function is its enclosing context.
+* The arrow function does not get their own keyword arguments.
+* If an arrow function is inside of another function, the arguments keyword can be accessed that will list the outer functions arguments.
+* Arrow functions should never be used as methods in objects as it will result in the incorrect value of this.
 
 ```javascript
 //ES5 Function Syntax
@@ -165,7 +168,7 @@ const num2 = () => 2+2;
 ```
 
 ```javascript
-//An arrow function that iterate over an array of numbers and return a new array with each value doubled.
+//An arrow function that iterates over an array of numbers and returns a new array with each value doubled.
 
 const sampleArray = [1,2,3,4,5];
 const doubleNumber = arr => arr.map(value*2);
@@ -208,8 +211,8 @@ console.log(geoLoc.name);
 
 ## High-order Function:
 
-* A function that either accepts functions as parameters, returns a function, or can do both are called high-order functions.
-* When a function is passed as an argument to another function, then function name is mentioned without the parentheses. (as we dont want to call the function at this stage)
+* A function that either accepts functions as parameters, returns a function or can do both are called high-order functions.
+* When a function is passed as an argument to another function, then function name is mentioned without the parentheses. (as we don't want to call the function at this stage)
 * Function parameters can also be anonymous functions.
 
 ## Call-back Functions:
