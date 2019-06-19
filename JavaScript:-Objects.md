@@ -159,6 +159,23 @@ console.log(c);
 2
 3
 ```
+
+**Example 4: Array Destructuring**
+```
+const arr1 = [12,13];
+
+
+function swap([a,b]){
+    return [a,b] = [b,a];
+}
+
+console.log(swap(arr));
+```
+**Output:**
+```
+ [13, 12]
+```
+
 ## Built-in Object Methods:
 
 **Object.keys()**
