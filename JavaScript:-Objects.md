@@ -105,7 +105,7 @@ emp1.task();
 
 It allows extracting data from arrays, objects, maps and sets into their own variables.
 
-**Example 1:**
+**Example 1: Object Destructuring**
 ```javascript
 const employee = {
     first: 'Ambreen',
@@ -125,7 +125,7 @@ const {first, last} = employee;
 console.log(first); // Ambreen
 console.log(last); // Khan
 ```
-**Example 2:**
+**Example 2: Object Destructuring**
 ```javascript
 const instructor = {
     name: "Ambreen",
@@ -143,6 +143,22 @@ console.log(displayInfo(instructor));
 [ 'Ambreen', 'Blue' ]
 ```
 
+**Example 3: Array Destructuring**
+```javascript
+const arr = [1,2,3];
+
+const [a,b,c] = arr
+
+console.log(a);
+console.log(b);
+console.log(c);
+```
+**output:**
+```
+1
+2
+3
+```
 ## Built-in Object Methods:
 
 **Object.keys()**
