@@ -249,6 +249,9 @@ for (let employee in dept.finance) {
 
 ## 10. for...of
 * The for/of statement loops through the values of iterable objects such as Arrays, Strings, Maps, NodeLists, Set, TypedArray, etc.
+* It can only be used on data structures with a Symbol.iterator method implemented (can't be used on objects)
+* For any data type/structure, you can use `console.dir()` to see whether a Symbol.iterator method is implemented or not. For example, for the below case, you can run command `console.dir(arr)`.  
+**Note:** The Console method dir() displays an interactive list of the properties of the specified JavaScript object
 
 ```javascript
 let arr = [1,2,3,4,5];
