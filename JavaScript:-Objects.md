@@ -105,6 +105,7 @@ emp1.task();
 
 It allows extracting data from arrays, objects, maps and sets into their own variables.
 
+**Example 1:**
 ```javascript
 const employee = {
     first: 'Ambreen',
@@ -123,6 +124,23 @@ const {first, last} = employee;
 
 console.log(first); // Ambreen
 console.log(last); // Khan
+```
+**Example 2:**
+```javascript
+const instructor = {
+    name: "Ambreen",
+    favColor: "Blue"
+}
+
+function displayInfo({name,favColor}){
+    return [name, favColor];
+}
+
+console.log(displayInfo(instructor));
+```
+**Output:**
+```
+[ 'Ambreen', 'Blue' ]
 ```
 
 ## Built-in Object Methods:
