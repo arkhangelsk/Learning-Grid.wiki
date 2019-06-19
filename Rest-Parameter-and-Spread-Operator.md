@@ -20,4 +20,14 @@ printAnArgument(1,2,3,4,5);
 ```
 
 ## Spread operator: 
-Allows iterables( arrays / objects / strings ) to be expanded into single arguments/elements.
+* Allows iterables( arrays / objects / strings ) to be expanded into single arguments/elements.
+
+```javascript
+function sumValues(a,b,c){
+    return a+b+c;
+}
+
+const arr = [1,2,3]
+sumValues(...arr);
+
+```
