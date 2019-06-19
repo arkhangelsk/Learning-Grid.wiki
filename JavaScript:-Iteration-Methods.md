@@ -9,6 +9,7 @@ Built-in JavaScript methods that help to iterate through an array are called ite
 7. some
 8. reduce
 9. for...in
+10. for...of
 
 ## 1. The .forEach() method:
 * .forEach() takes an argument of callback function.
@@ -244,4 +245,23 @@ for (let employee in dept.finance) {
 "employee2: David"
 "employee3: Tim"
 "employee4: Vinod"
+```
+
+## 10. for...of
+* The for/of statement loops through the values of iterable objects such as Arrays, Strings, Maps, NodeLists, Set, TypedArray, etc.
+
+```javascript
+let arr = [1,2,3,4,5];
+
+for (let value of arr){
+    console.log(value);
+}
+```
+**Output:**
+```
+1
+2
+3
+4
+5
 ```
