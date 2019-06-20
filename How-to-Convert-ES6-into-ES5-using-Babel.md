@@ -38,7 +38,10 @@ npm run build
 
 Now you'll see your converted JavaScript files in the build directory. 
 
-Reference: 
+**Tools:**
+* Babel provides an [online tool](https://babeljs.io/repl/) to try out the conversion.
+
+**References:**
 
 [Convert ES6 into ES5 using Babel](https://medium.com/@SunnyB/how-to-convert-es6-into-es5-using-babel-1b533d31a169)
 
