@@ -99,6 +99,7 @@ console.log(newStr);
 [ 'A', 'm', 'b', 'r', 'e', 'e', 'n' ]
 ```
 * Using Spread with Objects
+
 Note: This is not a part of the ES6 spec, so you might need to use an extra plugin in your transpiler for this code to work. 
 ```javascript
 const course1 = {
