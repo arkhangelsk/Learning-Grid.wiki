@@ -29,6 +29,7 @@ printAnArgument(1,2,3,4,5);
 4
 ```
 * Rest parameters help gather any number of arguments into an array and to do what user want with them. 
+
 **Example:**
 ```javascript
 function add(...args){
