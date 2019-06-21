@@ -5,7 +5,6 @@ Rest and spread are powerful syntax additions to the JavaScript language (ES6)an
 * Rest parameter has to be the last argument in the function. 
 * The rest operator always returns an array and allows to use array methods like Array.find e.t.c. on the returned array
 * Define the first few arguments for the function, and the rest of the arguments (parameters, object keys, array items) in the function call will be collected and returned as an array. 
-* The rest parameter gives us an array, we can use array methods like Array.find e.t.c.
 
 In below example, notice that a and b are numbers but c is an array of all the remaining arguments.
 
