@@ -215,6 +215,16 @@ console.log(geoLoc.name);
 * When a function is passed as an argument to another function, then function name is mentioned without the parentheses. (as we don't want to call the function at this stage)
 * Function parameters can also be anonymous functions.
 
+```
+function say(){
+    console.log("Never waste your time!");
+}
+
+setInterval(say, 1000);
+```
+In the above example, setInterval is a high order function. 
+
+Note: When the above code is run, it returns a number. You can use clearInterval() function while passing that number to clear the interval and stop the execution.
 ## Call-back Functions:
 
 * Functions that are passed in as parameters and then invoked are called callback functions as they get called during the execution of the higher-order function.
