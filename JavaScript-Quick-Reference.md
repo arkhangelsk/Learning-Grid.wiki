@@ -224,14 +224,14 @@ setInterval(say, 1000);
 ```
 In the above example, setInterval is a high order function. 
 
-**Note:** When the above code is run, it returns a number. You can use clearInterval() function while passing that number to clear the interval and stop the execution.
-
+Anonymous Function Example:
 ```
-//Anonymous Function Example:
 setInterval(function() {
     console.log("From inside anonymous function");
 }, 1000);
 ```
+
+**Note:** When the above code is run, it returns a number. You can use clearInterval() function while passing that number to clear the interval and stop the execution.
 
 ## Call-back Functions:
 
