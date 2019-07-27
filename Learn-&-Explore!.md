@@ -18,6 +18,10 @@
 * [CS First by Google](https://csfirst.withgoogle.com/s/en/home)
 * [Grow with Google](https://grow.google/) - Free training, tools, and events to help you grow your skills, career, or business.
 
+## MOOCs:
+* [edX](https://www.edx.org/)
+* [Coursera](https://www.coursera.org/)
+* [MIT Open Course Ware](https://ocw.mit.edu/index.htm)
 
 ## Fun Time
 * [CommitStrip](http://www.commitstrip.com/en/)
