@@ -23,5 +23,8 @@
 * [Coursera](https://www.coursera.org/)
 * [MIT Open Course Ware](https://ocw.mit.edu/index.htm)
 
+## Flash cards:
+* [Anki](https://apps.ankiweb.net/)
+
 ## Fun Time
 * [CommitStrip](http://www.commitstrip.com/en/)
