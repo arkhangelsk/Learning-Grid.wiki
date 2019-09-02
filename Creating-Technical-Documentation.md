@@ -12,6 +12,7 @@
 * [Medium: Crowdsourcing the evolution of text parsing with unified](https://medium.com/unifiedjs/collectively-evolving-through-crowdsourcing-22c359ea95cc)
 * [Medium: Have you ever tried to convert Github Wiki into PDF?](https://medium.com/@yakivmospan/did-you-ever-try-to-convert-github-wiki-in-pdf-c3078538bf12)
 * [Stack Overflow: Effortless export from github wiki](https://stackoverflow.com/questions/18759738/effortless-export-from-github-wiki)
+* [Stack Overflow: How do I load a markdown file into a react component?](https://stackoverflow.com/questions/42928530/how-do-i-load-a-markdown-file-into-a-react-component/53975297#53975297)
 
 ***
 
