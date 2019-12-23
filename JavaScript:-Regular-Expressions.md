@@ -1,4 +1,4 @@
-**Search for specific pattern (literal match) by giving exact string**
+**Search for a specific pattern (literal match) by giving exact string**
 
 ```javascript
 let myString = "Hello, Welcome to STT!";
@@ -103,7 +103,7 @@ let result = searchString.match(myRegex);
 
 **Find matches when a letter or sequence of letters occurs zero or more times in search string**
 
-You can match a letter or sequence of letters that occurs zero or more times by writing a regex that uses the `*` sign.
+You can match a letter or sequence of letters that occur zero or more times by writing a regex that uses the `*` sign.
 
 ```javascript
 let searchStr = "Wooooooooooah!";
@@ -209,8 +209,38 @@ console.log(total);
 
 // output: 
 // 47
+```
 
+**Match Whitespace Characters**
 
+\s -  This shortcut is equal to [ \r\t\f\n\v]. This character class matches whitespace, carriage return, tab, form feed, and new line characters
+
+```javaScript
+let sampleString= "Test automation is so fun_Lets start, ready 1,2,3.";
+let regexPattern = /\s/g; 
+let returnedCharacters = sampleString.match(regexPattern);
+let total = sampleString.match(regexPattern).length;
+console.log('Returned characters:', returnedCharacters)
+console.log(total);
+
+//Output:
+//Returned characters: [ ' ', ' ', ' ', ' ', ' ', ' ', ' ' ]
+//7
+
+```
+
+**Match Non-Whitespace Characters**
+
+\S -  This shortcut is equal to [^ \r\t\f\n\v]. This character class matches everything except whitespace, carriage return, tab, form feed, and new line characters
+
+```javascript
+let sampleString= "Test automation is fun;";
+let regexPattern = /\S/g; 
+let total = sampleString.match(regexPattern).length;
+console.log(total);
+
+//Output:
+// 20
 ```
 
 ***
