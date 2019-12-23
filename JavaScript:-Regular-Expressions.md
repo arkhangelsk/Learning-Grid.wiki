@@ -10,7 +10,7 @@ let result = myRegex.test(myString);
 For example, if you want to match "true" or  "false", the regex you use is /true|false/
 
 ```javascript
-let carString = "Tom has a pet Nissan Car.";
+let carString = "Tom has a Nissan Car.";
 let carRegex = /Honda|Toyota|Nissan/; 
 let result = carRegex.test(carString);
 ```
@@ -145,6 +145,72 @@ firstRegex.test(secondSearchStr);// Returns false
 let scenario = "user add the item to the cart";
 let endRegex = /cart$/; 
 let result = endRegex.test(scenario);
+```
+
+### Shorthand Character Classes
+
+**Match letters, numbers & underscore**
+
+\w -  This shortcut is equal to [A-Za-z0-9_]. This character class matches upper and lowercase letters, numbers & the underscore character (_)
+
+```javaScript
+let sampleString= "Test automation is so fun_Lets start, ready 1 2 3.";
+let regexPattern = /\w/g; 
+let total = sampleString.match(regexPattern).length;
+console.log(total);
+
+// output: 39
+```
+
+**Match everything other than Letters and Numbers**
+
+\W - This shortcut is equal to  [^A-Za-z0-9_]
+
+```javaScript
+let sampleString= "Test automation is so fun_Lets start, ready 1,2,3.";
+let regexPattern = /\W/g; 
+let returnedCharacters = sampleString.match(regexPattern);
+let total = sampleString.match(regexPattern).length;
+console.log('Returned characters:', returnedCharacters)
+console.log(total);
+
+// output: 
+// Returned characters: [ ' ', ' ', ' ', ' ', ' ', ',', ' ', ' ', ',', ',', '.' ]
+// 11
+```
+
+**Match all numbers**
+
+\d - This shortcut is equal to the character class [0-9]. It looks for a single character of any number between zero and nine.
+
+```javascript
+let sampleString= "Test automation is so fun_Lets start, ready 1,2,3.";
+let regexPattern = /\d/g; 
+let returnedNumbers = sampleString.match(regexPattern);
+let total = sampleString.match(regexPattern).length;
+console.log('Returned Numbers:', returnedNumbers)
+console.log(total);
+
+// output: 
+// Returned Numbers: [ '1', '2', '3' ]
+// 3
+
+```
+
+**Match all non-numbers**
+
+\D - This shortcut is equal to the character class [^0-9]. It looks for non-digit characters
+
+```javascript
+let sampleString= "Test automation is so fun_Lets start, ready 1,2,3.";
+let regexPattern = /\D/g; 
+let total = sampleString.match(regexPattern).length;
+console.log(total);
+
+// output: 
+// 47
+
+
 ```
 
 ***
