@@ -10,7 +10,7 @@ let result = myRegex.test(myString);
 For example, if you want to match "true" or  "false", the regex youuse is /true|false/
 
 ```javascript
-let carString = "Tom has a pet cat.";
+let carString = "Tom has a pet Nissan Car.";
 let carRegex = /Honda|Toyota|Nissan/; 
 let result = carRegex.test(carString);
 ```
