@@ -125,12 +125,22 @@ let matchRegex = /<.*?>/;
 let result = searchStr.match(matchRegex);
 // This will find <h1> begining tag instead of matching complete h1 tag statement.
 ```
+**Match beginning string Patterns**
 
+When the caret is used outside of a character set, it searches for patterns at the beginning of strings.
+
+```javascript
+let firstSearchStr = "Testing is fun.";
+let firstRegex = /^Testing/;
+firstRegex.test(firstSearchStr);// Returns true
+let secondSearchStr = "Automated Testing is more fun.";
+firstRegex.test(secondSearchStr);// Returns false
+```
 ***
 
 ## Summary
-i : Ignores upper and lower case from search/match
+i: Ignores upper and lower case from search/match
 
-g : Retrieves multiple values; default is set to return the first match found.
+g: Retrieves multiple values; default is set to return the first match found.
 
-^ : Negates the matches for pattern following this flag
+^: Negates the matches for pattern following this flag
