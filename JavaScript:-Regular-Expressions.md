@@ -7,7 +7,7 @@ let result = myRegex.test(myString);
 ```
 **Search for multiple patterns using OR operator `|`**
 
-For example, if you want to match "true" or  "false", the regex youuse is /true|false/
+For example, if you want to match "true" or  "false", the regex you use is /true|false/
 
 ```javascript
 let carString = "Tom has a pet Nissan Car.";
