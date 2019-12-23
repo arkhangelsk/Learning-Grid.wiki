@@ -136,6 +136,17 @@ firstRegex.test(firstSearchStr);// Returns true
 let secondSearchStr = "Automated Testing is more fun.";
 firstRegex.test(secondSearchStr);// Returns false
 ```
+
+**Match Ending String Patterns**
+
+ Use dollar sign character `$` at the end of the regex to search for patterns at the end of strings.
+
+```javascript
+let scenario = "user add the item to the cart";
+let endRegex = /cart$/; 
+let result = endRegex.test(scenario);
+```
+
 ***
 
 ## Summary
