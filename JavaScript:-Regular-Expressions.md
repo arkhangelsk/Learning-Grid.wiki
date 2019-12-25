@@ -243,6 +243,55 @@ console.log(total);
 // 20
 ```
 
+### Quantity Specifiers
+
+**Specify the lower and upper number of patterns**
+* used to specify a lower and upper number of patterns using curly brackets ({ and }) 
+* Use two numbers between the curly brackets - for the lower and upper number of patterns.
+
+```javascript
+let sampleStr = "Pleassssssssse do!";
+let strRegex = /Pleas{3,7}e\sdo!/;
+let result = strRegex.test(sampleStr);
+console.log(result);
+
+```
+
+**Specify only the lower number of matches**
+* Specify the lower number of patterns. Keep the first number followed by a comma.
+
+```javascript
+let sampleStr = "Pleassssse do!";
+let strRegex = /Pleas{4,}e\sdo!/i;
+let result = strRegex.test(sampleStr);
+console.log(result);
+
+```
+
+**Specify the exact number of matches**
+* Specify a certain number of patterns. Use number between the curly brackets.
+
+```javascript
+let sampleStr = "Please do!";
+let strRegex = /Pleas{1}e\sdo!/i;
+let result = strRegex.test(sampleStr);
+console.log(result);
+
+```
+
+**Check for All or None**
+* Specify the possible existence of an element with a question mark `?`
+* checks for zero or one of the preceding element. 
+* previous element is optional.
+
+```javascript
+let spelling = "behavior";
+let spellingRegex = /behaviou?r/; 
+let result = spellingRegex.test(spelling);
+console.log(result);
+
+```
+
 ***
 
 ## Summary
