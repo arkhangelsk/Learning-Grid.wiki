@@ -395,3 +395,37 @@ let updatedText = sampleText.replace(replaceRegex, "fun");
 console.log(updatedText);
 ```
 
+## Summary
+`^` - Beginning of a string
+
+`$` - End of a string
+
+`.` - Any character
+
+`?` - Repeat previous character zero or one time. 
+
+`*` - Repeat the previous character zero or more times. 
+
+`+` - Repeat the previous character one or more times. 
+
+`\` - Escape next character. This is required for any of the special characters that are part of the syntax. For example "\.\*\+\\" matches ".*+\". 
+
+[list] - Any character in the list. For example, "[aeiou]" matches any single vowel character.
+
+[^list] - Any character not in the list. For example, "[^q]" matches any character except `q`.
+
+[A-Z] - Any character between 'A' and 'Z'. For example, 
+
+[0-9] - matches any single digit.
+
+`\d` - Any numeric digit from 0 to 9.
+
+`\D` - Any character that is not a numeric digit from 0 to 9.
+
+`\w` - Any letter, numeric digit, or the underscore character.
+
+`\W` - Any character that is not a letter, numeric digit, or the underscore character.
+
+`\s` - Any space, tab, or newline character. 
+
+`\S` - Any character that is not space, tab, or newline.
