@@ -408,7 +408,7 @@ console.log(updatedText);
 
 `+` - Repeat the previous character one or more times. 
 
-`\` - Escape next character. This is required for any of the special characters that are part of the syntax. For example "\.\*\+\\" matches ".*+\". 
+`\` - Escape next character. This is required for any of the special characters that are part of the syntax. For example, the `\(` and `\)` escape characters match actual parenthesis characters.
 
 `\d` - Any numeric digit from 0 to 9.
 
