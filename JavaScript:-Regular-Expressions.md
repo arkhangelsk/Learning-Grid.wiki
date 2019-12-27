@@ -300,3 +300,6 @@ i: Ignores upper and lower case from search/match
 g: Retrieves multiple values; default is set to return the first match found.
 
 ^: Negates the matches for pattern following this flag
+
+## Useful Resources:
+https://www.rexegg.com/
