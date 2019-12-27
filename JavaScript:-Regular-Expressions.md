@@ -291,17 +291,64 @@ let result = spellingRegex.test(spelling);
 console.log(result);
 
 ```
+###  Lookahead Patterns
 
-## Summary
-i: Ignores upper and lower case from search/match
+Two kinds of lookaheads: 
+positive lookahead 
+negative lookahead.
 
-g: Retrieves multiple values; default is set to return the first match found.
+**Positive Lookahead**
+* A positive lookahead asserts that the element in the search pattern is there, but won't actually match it. 
+* A positive lookahead is written as (?=...), a pair of parentheses, with the opening parenthesis followed by a question mark and an equal sign; the ... is the required part that is not matched.
+* Any valid regular expression can be used inside the lookahead. 
 
-^: Negates the matches for pattern following this flag
+Example: 
+(?=foo)	Lookahead - Asserts that what immediately follows the current position in the string is foo
 
-## Useful Resources:
-https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/regular-expressions/reuse-patterns-using-capture-groups
+**Negative Lookahead**
+* A negative lookahead will assert that the element in the search pattern is not there.  
+* A negative lookahead is used as (?!...) - a pair of parentheses, with the opening parenthesis followed by a question mark and an exclamation point.   
+* Any valid regular expression can be used inside the lookahead.    
 
-https://www.rexegg.com/
+(?!foo)	Negative Lookahead - Asserts that what immediately follows the current position in the string is not foo
 
-***
+### Mixed Grouping of Characters
+
+Use parentheses ()  to check for groups of characters.
+
+```
+let testStr = "Automation";
+let testRegex = /A(utoma|mbi)tion/g;
+const result = testRegex.test(testStr);
+console.log(result);
+
+```
+
+### Capture Groups
+
+**Reuse Patterns Using Capture Groups**
+
+* Search for repeat substrings using capture groups. 
+* Parentheses, ( and ), are used to find repeat substrings. 
+* You put the regex of the pattern that will repeat in between the parentheses.
+
+```javascript
+let repeatStr = "Automation Automation Automation";
+let repeatRegex = /(\w+)(\s)\1\2\1/;
+console.log(repeatRegex.test(repeatStr)); 
+console.log(repeatStr.match(repeatRegex)); 
+```
+
+**Use Capture Groups to Search and Replace** 
+
+* Search and replace text in a string using .replace() on a string.  
+* The inputs for .replace() is first the regex pattern you want to search for.  
+* The second parameter is the string to replace the match or a function to do something.  
+
+```javascript
+let sampleText = "Automation is difficult.";
+let replaceRegex = /difficult/;
+let updatedText = sampleText.replace(replaceRegex, "fun");
+console.log(updatedText);
+```
+
