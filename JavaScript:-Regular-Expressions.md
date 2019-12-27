@@ -302,4 +302,6 @@ g: Retrieves multiple values; default is set to return the first match found.
 ^: Negates the matches for pattern following this flag
 
 ## Useful Resources:
+https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/regular-expressions/reuse-patterns-using-capture-groups
+
 https://www.rexegg.com/
