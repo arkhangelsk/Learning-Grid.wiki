@@ -279,7 +279,7 @@ let result = strRegex.test(sampleStr);
 
 **Specify only the lower (or upper) number of matches**
 * Specify the lower number of patterns. Keep the first number followed by a comma.
-* You can also leave either the first or second number in the curly brackets to leave the minimum or maximum unbounded. 
+* You can also leave either the first or second number in the curly brackets to leave the minimum or maximum unbounded. For example (Hey){,5} will match zero to five instances of text `Hey`.
 
 ```javascript
 let sampleStr = "Pleassssse do!";
@@ -289,15 +289,23 @@ console.log(result);
 
 ```
 
+
 **Specify the exact number of matches**
 * Specify a certain number of patterns. Use number between the curly brackets.
 
 ```javascript
+//Example 1:
 let sampleStr = "Please do!";
 let strRegex = /Pleas{1}e\sdo!/i;
 let result = strRegex.test(sampleStr);
 console.log(result);
 
+```
+```javascript
+//Example 2:
+let sampleStr = "Hey just do it!";
+let strRegex = /(Hey){1}\sjust do it!/;
+let result = strRegex.test(sampleStr);
 ```
 
 **Optional Matching with the Question Mark**
