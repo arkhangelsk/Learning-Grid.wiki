@@ -107,10 +107,18 @@ let result = searchString.match(myRegex);
 You can match a letter or sequence of letters that occur zero or more times by writing a regex that uses the `*` sign.
 
 ```javascript
+//Example 1:
 let searchStr = "Wooooooooooah!";
 let matchRegex = /Wo*/; 
 let result = searchStr.match(matchRegex);
 //Returns Woooooooooo
+
+```
+```javascript
+//Example 2:
+let spelling = "Superwoman";
+let spellingRegex = /Super(wo)*man/; 
+let result = spellingRegex.test(spelling);
 
 ```
 
