@@ -279,7 +279,7 @@ console.log(result);
 
 ```
 
-**Check for All or None**
+**Optional Matching with the Question Mark**
 * Specify the possible existence of an element with a question mark `?`
 * checks for zero or one of the preceding element. 
 * previous element is optional.
