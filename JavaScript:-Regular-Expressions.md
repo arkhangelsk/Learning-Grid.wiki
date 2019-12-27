@@ -138,6 +138,11 @@ let matchRegex = /<.*?>/;
 let result = searchStr.match(matchRegex);
 // This will find <h1> begining tag instead of matching complete h1 tag statement.
 ```
+```javascript
+let sampleStr = "HeyHeyHey just do it";
+let strRegex = /(Hey){1,3}?/;
+let result = strRegex.test(sampleStr);
+```
 **Match beginning string Patterns**
 
 When the caret is used outside of a character set, it searches for patterns at the beginning of strings.
