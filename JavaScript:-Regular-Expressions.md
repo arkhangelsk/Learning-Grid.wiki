@@ -430,3 +430,4 @@ console.log(updatedText);
 
 [0-9] - matches any single digit.
 
+[a-zA-Z0-9] - matches all lowercase letters, uppercase letters, and numbers.
