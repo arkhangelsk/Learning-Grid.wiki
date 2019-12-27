@@ -91,9 +91,11 @@ let notVowelRegex = /[^aeiou]/gi;
 let result = sampleString.match(notVowelRegex);
 ```
 
+### Matching One or More with the Plus `+` sign
 **Find matches when a letter or sequence of letters occurs one or more times in search string**
 
-You can match a letter or sequence of letters that occur one or more times by writing a regex that uses the `+` sign.
+* You can match a letter or sequence of letters that occur one or more times by writing a regex that uses the `+` sign.
+* The group preceding a plus must appear at least once. It is not optional. 
 
 ```javascript
 let searchString = "Mississauga";
@@ -101,7 +103,7 @@ let matchRegex = /s+/;
 let result = searchString.match(myRegex);
 ```
 
-### Matching Zero or More with the Star
+### Matching Zero or More with the Star `*` sign
 **Find matches when a letter or sequence of letters occurs zero or more times in search string**
 * The * (called the star or asterisk) means “match zero or more”.
 * The group that precedes the star can occur any number of times in the text. 
