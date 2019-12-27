@@ -263,11 +263,18 @@ console.log(total);
 * Use two numbers between the curly brackets - for the lower and upper number of patterns.
 
 ```javascript
+//Example 1:
 let sampleStr = "Pleassssssssse do!";
 let strRegex = /Pleas{3,7}e\sdo!/;
 let result = strRegex.test(sampleStr);
 console.log(result);
 
+```
+```javascript
+//Example 2:
+let sampleStr = "HaHaHaHaHa just do it!";
+let strRegex = /(Ha){3,7}\sjust do it!/;
+let result = strRegex.test(sampleStr);
 ```
 
 **Specify only the lower number of matches**
