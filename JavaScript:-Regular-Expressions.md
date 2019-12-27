@@ -285,12 +285,21 @@ console.log(result);
 * previous element is optional.
 
 ```javascript
+//Example !:
 let spelling = "behavior";
 let spellingRegex = /behaviou?r/; 
 let result = spellingRegex.test(spelling);
 console.log(result);
 
 ```
+```javascript
+//Example 2:
+let spelling = "Superwoman";
+let spellingRegex = /Super(wo)?man/; 
+let result = spellingRegex.test(spelling);
+
+```
+
 ###  Lookahead Patterns
 
 Two kinds of lookaheads: 
