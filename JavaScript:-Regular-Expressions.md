@@ -410,14 +410,6 @@ console.log(updatedText);
 
 `\` - Escape next character. This is required for any of the special characters that are part of the syntax. For example "\.\*\+\\" matches ".*+\". 
 
-[list] - Any character in the list. For example, "[aeiou]" matches any single vowel character.
-
-[^list] - Any character not in the list. For example, "[^q]" matches any character except `q`.
-
-[A-Z] - Any character between 'A' and 'Z'. For example, 
-
-[0-9] - matches any single digit.
-
 `\d` - Any numeric digit from 0 to 9.
 
 `\D` - Any character that is not a numeric digit from 0 to 9.
@@ -429,3 +421,12 @@ console.log(updatedText);
 `\s` - Any space, tab, or newline character. 
 
 `\S` - Any character that is not space, tab, or newline.
+
+[list] - Any character in the list. For example, "[aeiou]" matches any single vowel character.
+
+[^list] - Any character not in the list. For example, "[^q]" matches any character except `q`.
+
+[A-Z] - Any character between 'A' and 'Z'. For example, 
+
+[0-9] - matches any single digit.
+
