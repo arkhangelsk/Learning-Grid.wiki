@@ -106,6 +106,7 @@ let result = searchString.match(myRegex);
 * The * (called the star or asterisk) means “match zero or more”.
 * The group that precedes the star can occur any number of times in the text. 
 * It can be completely absent or repeated over and over again.
+* If you need to match an actual star character, prefix the star in the regular expression with a backslash `\*`
 
 ```javascript
 //Example 1:
