@@ -292,8 +292,6 @@ console.log(result);
 
 ```
 
-***
-
 ## Summary
 i: Ignores upper and lower case from search/match
 
@@ -305,3 +303,5 @@ g: Retrieves multiple values; default is set to return the first match found.
 https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/regular-expressions/reuse-patterns-using-capture-groups
 
 https://www.rexegg.com/
+
+***
