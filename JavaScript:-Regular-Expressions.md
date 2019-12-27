@@ -277,8 +277,9 @@ let strRegex = /(Ha){3,7}\sjust do it!/;
 let result = strRegex.test(sampleStr);
 ```
 
-**Specify only the lower number of matches**
+**Specify only the lower (or upper) number of matches**
 * Specify the lower number of patterns. Keep the first number followed by a comma.
+* You can also leave either the first or second number in the curly brackets to leave the minimum or maximum unbounded. 
 
 ```javascript
 let sampleStr = "Pleassssse do!";
