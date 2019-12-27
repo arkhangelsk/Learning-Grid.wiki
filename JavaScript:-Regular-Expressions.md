@@ -103,8 +103,9 @@ let result = searchString.match(myRegex);
 
 ### Matching Zero or More with the Star
 **Find matches when a letter or sequence of letters occurs zero or more times in search string**
-
-You can match a letter or sequence of letters that occur zero or more times by writing a regex that uses the `*` sign.
+* The * (called the star or asterisk) means “match zero or more”.
+* The group that precedes the star can occur any number of times in the text. 
+* It can be completely absent or repeated over and over again.
 
 ```javascript
 //Example 1:
