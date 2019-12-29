@@ -47,7 +47,7 @@ searchStr.match(matchRegex);
 
 **Match using Wildcard Period** `.` 
 
-The wildcard character . will match any one character. 
+* The wildcard character . will match any one character except the newline. 
 
 ```javascript
 let searchStr = "Try, Try, & Try Again until you Succeed, ";
@@ -400,13 +400,17 @@ console.log(updatedText);
 
 `$` - End of a string
 
-`.` - Any character
+`.` - Any single character except the newline. 
 
 `?` - Repeat previous character zero or one time. 
 
-`*` - Repeat the previous character zero or more times. 
+`*` - Zero or more of the preceding character. 
 
 `+` - Repeat the previous character one or more times. 
+
+`.*` - Matching Everything with Dot-Star using a greedy mode.
+
+`.*?` - Match any and all text in a nongreedy fashion.
 
 `\` - Escape next character. This is required for any of the special characters that are part of the syntax. For example, the `\(` and `\)` escape characters match actual parenthesis characters.
 
