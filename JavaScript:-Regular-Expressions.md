@@ -435,3 +435,13 @@ console.log(updatedText);
 [0-9] - matches any single digit.
 
 [a-zA-Z0-9] - matches all lowercase letters, uppercase letters, and numbers.
+
+{n} - matches exactly n of the preceding group.
+
+{n,} - matches n or more of the preceding group.
+
+{,m} - matches 0 to m of the preceding group.
+
+{n,m} - matches at least n and at most m of the preceding group.
+
+{n,m}? or *? or +? - performs a nongreedy match of the preceding group.
