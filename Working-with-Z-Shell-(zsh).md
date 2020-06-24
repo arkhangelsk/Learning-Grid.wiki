@@ -3,6 +3,9 @@ https://iterm2.com/downloads.html
 
 ## Install ZSH:
 https://ohmyz.sh/
+```
+sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+```
  
 ## Setting up custom profile:
 iTerm2 -> Preferences -> Profiles -> Add new profile -> Set as default profile
