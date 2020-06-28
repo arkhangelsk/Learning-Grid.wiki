@@ -1,5 +1,19 @@
 ## How to's:
 
+### How to initialize and upload a local repository to GitHub
+* Create a new empty repository on your GitHub account.
+* Initialize your local folder (new or existing) as Git repository using `git init`
+* add files to staging area using below commands
+```shell
+git add .
+git commit -m "your comments go here"
+```
+push this repository to the new repository on GitHub
+```shell
+git remote add origin https://github.com/<your-github-account>/<new-repo-name>.git
+git push -u origin master
+```
+
 ### How to create a new branch?
 
 `git checkout -b feature_branch_name`
